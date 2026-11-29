@@ -6,7 +6,71 @@
     <atom:link href="https://digitalplumber.ca/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Daily AI-curated briefing for network engineers, NetDevOps and AIOps practitioners.</description>
     <language>en-ca</language>
-    <lastBuildDate>Sat, 28 Nov 2026 18:12:33 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 18:45:31 GMT</lastBuildDate>
+    <item>
+      <title>Pakistan restores connectivity after 11-day SMW5 cable fault</title>
+      <link>https://www.nation.com.pk/29-Nov-2026/pta-announces-internet-services-return-normal-submarine-cable-fault-rectified</link>
+      <guid isPermaLink="true">https://www.nation.com.pk/29-Nov-2026/pta-announces-internet-services-return-normal-submarine-cable-fault-rectified</guid>
+      <pubDate>Sun, 29 Nov 2026 10:00:00 GMT</pubDate>
+      <category>Routing &amp; Internet</category>
+      <description>&lt;p&gt;The SEA-ME-WE 5 (SMW5) submarine cable fault detected on November 18 approximately 11 km off Pakistan's coast was repaired by November 29; Cloudflare Radar showed HTTP traffic dropped 36% during the 11-day outage, with traffic rerouted through alternative international links.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; An 11-day subsea cable outage caused 36% HTTP traffic loss in a region dependent on a single major cable; operators should audit redundancy on SMW5-dependent paths and validate failover capacity on backup cables in Pakistan and downstream regions.&lt;/p&gt;&lt;p&gt;Source: Pakistan Telecommunication Authority / The Nation · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-29.html&quot;&gt;Nov 29, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Attackers exploit hard-coded Erlang cookie for root on Cisco Expressway</title>
+      <link>https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-rce-flaw-as-actively-exploited/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-rce-flaw-as-actively-exploited/</guid>
+      <pubDate>Sun, 29 Nov 2026 10:00:00 GMT</pubDate>
+      <category>Network Security</category>
+      <description>&lt;p&gt;CVE-2026-76466 is a CVSS 9.8 hard-coded credential vulnerability in clustered Cisco Expressway-C and Expressway-E deployments that enables unauthenticated attackers to remotely execute arbitrary operating system commands as root. F6 reported active exploitation with attackers gaining root access on internet-facing devices and reaching internal cluster members.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; CISA added this to the Known Exploited Vulnerabilities catalog with a passed November 23 deadline. Clustered Expressway deployments face immediate root compromise with no workaround—urgent patching to X15.5.20 required.&lt;/p&gt;&lt;p&gt;Source: BleepingComputer · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-29.html&quot;&gt;Nov 29, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Palo Alto firewalls attacked via chained Fragnesia kernel flaw</title>
+      <link>https://www.bleepingcomputer.com/news/security/palo-alto-networks-warns-of-fragnesia-flaw-exploited-in-pan-os-attacks/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/palo-alto-networks-warns-of-fragnesia-flaw-exploited-in-pan-os-attacks/</guid>
+      <pubDate>Sun, 29 Nov 2026 10:00:00 GMT</pubDate>
+      <category>Network Security</category>
+      <description>&lt;p&gt;Palo Alto Networks confirmed active exploitation of CVE-2026-46300 (Fragnesia), a Linux kernel vulnerability in the XFRM ESP-in-TCP subsystem allowing local privilege escalation to root. Threat actors chain this exploit with the previously disclosed PHP2Shell vulnerabilities to compromise PAN-OS devices with internet-exposed management interfaces.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Rated CVSS 9.2, this represents a second major patch cycle in a month for PAN-OS. Organizations using internet-exposed firewall management interfaces are immediately compromised; this requires a two-stage exploit chain but affects PA-Series, VM-Series, and Panorama.&lt;/p&gt;&lt;p&gt;Source: BleepingComputer · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-29.html&quot;&gt;Nov 29, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Azure SRE agents gain power to create cloud resources</title>
+      <link>https://www.storagereview.com/news/microsoft-ignite-2026-azure-agentic-operations-arm-mcp-server-sre-agent</link>
+      <guid isPermaLink="true">https://www.storagereview.com/news/microsoft-ignite-2026-azure-agentic-operations-arm-mcp-server-sre-agent</guid>
+      <pubDate>Sun, 29 Nov 2026 10:00:00 GMT</pubDate>
+      <category>Agentic AI &amp; MCP</category>
+      <description>&lt;p&gt;Microsoft moved Azure SRE Agent from read-only to resource-creating capabilities at Ignite 2026, with ARM MCP Server covering 3,500+ resource types. Internal deployments grew 7x to 11,000 agents; remediation time fell from 100+ minutes to 4 minutes.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Infrastructure teams get a production-tested SRE agent framework with MCP standardization; remediation speed improvements and policy-based guardrails offer a template for scaling agentic operations safely at enterprise scale.&lt;/p&gt;&lt;p&gt;Source: StorageReview.com · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-29.html&quot;&gt;Nov 29, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Asia wins most autonomous network Level 4 certifications</title>
+      <link>https://www.manilatimes.net/2026/11/29/business/sunday-business-it/asia-leads-global-shift-to-autonomous-telecoms/2479382</link>
+      <guid isPermaLink="true">https://www.manilatimes.net/2026/11/29/business/sunday-business-it/asia-leads-global-shift-to-autonomous-telecoms/2479382</guid>
+      <pubDate>Sun, 29 Nov 2026 10:00:00 GMT</pubDate>
+      <category>Telco &amp; Cable AI</category>
+      <description>&lt;p&gt;Asian telecom operators account for 82% of global autonomous network validations and 87% of Level 4 certifications. TM Forum awarded 35+ Autonomous Network Level Assessment Validation certificates to 17 CSPs at Innovate Asia 2026 in Bangkok, with the region poised to exceed Level 4 autonomy.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Network practitioners must understand Asia's operational dominance in AI-driven autonomous networks—the blueprint for scaling Level 4 deployments is being written outside North America and Europe.&lt;/p&gt;&lt;p&gt;Source: Manila Times · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-29.html&quot;&gt;Nov 29, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Paper bounds performance loss from quantized segment routing ratios</title>
+      <link>https://arxiv.org/abs/2611.32838</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.32838</guid>
+      <pubDate>Sun, 29 Nov 2026 10:00:00 GMT</pubDate>
+      <category>Research, Standards &amp; Industry</category>
+      <description>&lt;p&gt;Paper analyzes performance loss from quantizing segment routing splitting ratios to integer multiples of 1/64 using concentration inequalities. Derives upper bounds on performance degradation and validates against real-world topologies and flow statistics.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Segment routing operators need quantitative understanding of hardware constraint trade-offs; provides theoretical bounds to guide implementation decisions on splitting ratio precision.&lt;/p&gt;&lt;p&gt;Source: arXiv · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-29.html&quot;&gt;Nov 29, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Happy Eyeballs v3 draft adds VPN and PvD handling</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-happy-happyeyeballs-v3/</link>
+      <guid isPermaLink="true">https://datatracker.ietf.org/doc/draft-ietf-happy-happyeyeballs-v3/</guid>
+      <pubDate>Sun, 29 Nov 2026 10:00:00 GMT</pubDate>
+      <category>Research, Standards &amp; Industry</category>
+      <description>&lt;p&gt;IETF draft-ietf-happy-happyeyeballs-v3-06 updated November 26, 2026. Version 3 updates the client connection algorithm to handle modern protocol changes, including PvD (Provisioning Domain) handling, VPN split-horizon DNS, and refined endpoint selection logic.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Network operators and application developers implementing dual-stack clients need updated guidance on connection establishment; affects IPv6 adoption, fallback behavior, and user experience across heterogeneous networks.&lt;/p&gt;&lt;p&gt;Source: IETF · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-29.html&quot;&gt;Nov 29, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI takes over 90% of venture funding growth</title>
+      <link>https://wearethefrontier.org/world/2026/11/28/ai-captures-venture-funding-growth-q3-2026</link>
+      <guid isPermaLink="true">https://wearethefrontier.org/world/2026/11/28/ai-captures-venture-funding-growth-q3-2026</guid>
+      <pubDate>Sun, 29 Nov 2026 10:00:00 GMT</pubDate>
+      <category>AI Industry &amp; Policy</category>
+      <description>&lt;p&gt;AI companies captured more than 90% of year-over-year venture funding increase in Q3 2026. Total Q3 funding fell 25% from Q2's $212 billion, with AI's $50 billion share of $55 billion increase driving capital concentration.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Defense technology and fusion energy drawing capital alongside AI signals broader hard-tech shift—affecting your infrastructure spending roadmaps and competitive positioning as capital concentration intensifies.&lt;/p&gt;&lt;p&gt;Source: We Are The Frontier · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-29.html&quot;&gt;Nov 29, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>NetBox ships MCP server updates with new OpenAPI specs</title>
       <link>https://github.com/netboxlabs/netbox-mcp-server/pull/220</link>
@@ -702,110 +766,6 @@
       <pubDate>Mon, 23 Nov 2026 10:00:00 GMT</pubDate>
       <category>AI Industry &amp; Policy</category>
       <description>&lt;p&gt;Amazon announced November 23, 2026 acquisition of Decart AI's Optimization Stack technology for $7.5 billion, bringing founders and engineering team into AWS. Decart's software enables seamless switching of AI models across heterogeneous chip hardware, addressing infrastructure portability in multi-accelerator deployments.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Signals compute infrastructure competition now centers on inference optimization and hardware abstraction, not chip dominance; AWS gains tooling to reduce Nvidia lock-in and differentiate Trainium/Graviton chips—critical as enterprise AI spend shifts to inference-heavy workloads.&lt;/p&gt;&lt;p&gt;Source: Amazon News / Bloomberg · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-23.html&quot;&gt;Nov 23, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Nornir 3.7 alpha adds async tasks and cancellable runs</title>
-      <link>https://opsmill.com/blog/nornir-release-3-7-0a1-async-tasks/</link>
-      <guid isPermaLink="true">https://opsmill.com/blog/nornir-release-3-7-0a1-async-tasks/</guid>
-      <pubDate>Sun, 22 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Network Automation</category>
-      <description>&lt;p&gt;Nornir 3.7.0a1 adds native asyncio runner, async task execution, run cancellation, progress tracking, and async inventory loading. Existing threaded code remains unaffected; ThreadedRunner is still default.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Enables Nornir integration with async applications and modern transports without forcing migration; critical for teams building event-loop-based automation infrastructure.&lt;/p&gt;&lt;p&gt;Source: OpsMill · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-22.html&quot;&gt;Nov 22, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>SCinet staging builds SC26 network from Nautobot source of truth</title>
-      <link>https://sc26.supercomputing.org/2026/11/the-network-doesnt-build-itself-inside-scinet-staging/</link>
-      <guid isPermaLink="true">https://sc26.supercomputing.org/2026/11/the-network-doesnt-build-itself-inside-scinet-staging/</guid>
-      <pubDate>Sun, 22 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Network Automation</category>
-      <description>&lt;p&gt;SC26 DevOps team uses Nautobot as the single source of truth for the annual supercomputing network infrastructure, automating cabling, patching, VM provisioning, and IP schema generation before the first cable is connected.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Real-world example of Nautobot in a high-stakes, time-bound production environment; demonstrates how NSoT discipline enables automation at scale in large ephemeral networks.&lt;/p&gt;&lt;p&gt;Source: SC26 (Supercomputing Conference) · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-22.html&quot;&gt;Nov 22, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Network to Code details SCinet's Nautobot-driven network build</title>
-      <link>https://networktocode.com/blog/</link>
-      <guid isPermaLink="true">https://networktocode.com/blog/</guid>
-      <pubDate>Sun, 22 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Network Automation</category>
-      <description>&lt;p&gt;Network to Code publishes case study of SCinet's use of Nautobot to automate design, planning, deployment, and teardown of the annual supercomputing conference network connecting research institutions and high-performance computing systems.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Production validation of Nautobot in a hyperscale, time-constrained use case; shows NSoT enabling full lifecycle automation from design through operational teardown.&lt;/p&gt;&lt;p&gt;Source: Network to Code · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-22.html&quot;&gt;Nov 22, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Pakistan reroutes traffic after SMW5 submarine cable fault</title>
-      <link>https://digitalpakistan.pk/submarine-cable-repairs-set-for-december-completion/</link>
-      <guid isPermaLink="true">https://digitalpakistan.pk/submarine-cable-repairs-set-for-december-completion/</guid>
-      <pubDate>Sun, 22 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Routing &amp; Internet</category>
-      <description>&lt;p&gt;A fault in the SEA-ME-WE 5 (SMW5) submarine cable system approximately 11 kilometres off Pakistan's coast prompted operators to reroute international traffic through alternative undersea corridors, with repairs expected by December 6. The incident highlighted fragility in Pakistan's external bandwidth infrastructure, which relies on seven undersea cable systems, while interim traffic balancing maintains baseline access but full throughput remains constrained until marine repair completion.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Demonstrates how submarine cable outages force real-time traffic engineering and rerouting decisions, with congestion acute during peak hours despite operator coordination—a critical operational scenario for any network dependent on subsea transit paths.&lt;/p&gt;&lt;p&gt;Source: Digital Pakistan · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-22.html&quot;&gt;Nov 22, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Latent gateway defect and lost capacity caused Microsoft outage</title>
-      <link>https://controlplane.com/blog/post/november-2026-outage-wave-explained</link>
-      <guid isPermaLink="true">https://controlplane.com/blog/post/november-2026-outage-wave-explained</guid>
-      <pubDate>Sun, 22 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Routing &amp; Internet</category>
-      <description>&lt;p&gt;Five widely reported outages hit major organizations between November 12 and November 16, 2026, with no organization or official reporting evidence of a cyberattack. Microsoft's preliminary report identified three factors: a latent defect in a July 2026 update to its networking gateway servers, extra load after Teams traffic shifted onto the gateway used by Exchange Online, and nearly 14% of gateway capacity already offline.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; The outage reveals how latent routing defects interact with traffic failovers and capacity constraints to trigger cascading failures across multiple services—a critical architectural lesson for operators managing complex multi-service, geographically distributed networks.&lt;/p&gt;&lt;p&gt;Source: Control Plane · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-22.html&quot;&gt;Nov 22, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Chinese group exploited vCenter bypass for two months before patch</title>
-      <link>https://www.securityweek.com/newly-patched-vmware-vcenter-flaw-exploited-as-zero-day-by-chinese-apt/</link>
-      <guid isPermaLink="true">https://www.securityweek.com/newly-patched-vmware-vcenter-flaw-exploited-as-zero-day-by-chinese-apt/</guid>
-      <pubDate>Sun, 22 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Network Security</category>
-      <description>&lt;p&gt;A China-linked espionage group exploited a critical VMware vCenter authentication bypass (CVE-2026-123890, CVSS 9.8) in the VMware Directory Service for more than two months before Broadcom released a patch on November 19. Attackers used custom tools Bonesaw and Sawsnake to steal encryption keys, forge SAML tokens, and bypass MFA.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; vCenter is a privileged control plane; patching removes the bypass but does not revoke forged SAML capability or added SSO admins—requiring immediate forensic triage, compromise hunting, and inventory of all vCenter instances for signs of lateral movement into ESXi infrastructure.&lt;/p&gt;&lt;p&gt;Source: SecurityWeek · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-22.html&quot;&gt;Nov 22, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Critical OpenSSL overflow disputed and still unfixed</title>
-      <link>https://itbusinessdigest.com/openssl-encodeblock-9-8-no-patch/</link>
-      <guid isPermaLink="true">https://itbusinessdigest.com/openssl-encodeblock-9-8-no-patch/</guid>
-      <pubDate>Sun, 22 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Network Security</category>
-      <description>&lt;p&gt;A heap buffer overflow in OpenSSL's Base64 encoding function (CVE-2026-121481, published November 18, CVSS 9.8) can corrupt application memory when processing very large inputs. CISA scored it 9.8 on November 19, but OpenSSL's own assessment is Low, and no fixed release exists—only an unmerged pull request.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; For large untrusted input, EVP_EncodeBlock() integer overflow causes writes beyond buffer bounds that crash applications or corrupt memory. No patch is available yet, forcing teams to identify which applications invoke Base64 encoding with external data and plan for rapid deployment once a release appears.&lt;/p&gt;&lt;p&gt;Source: DeployBase · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-22.html&quot;&gt;Nov 22, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CISA flags exploited VMware, Cisco and Apache flaws</title>
-      <link>https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html</guid>
-      <pubDate>Sun, 22 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Network Security</category>
-      <description>&lt;p&gt;CISA added four actively exploited flaws to its Known Exploited Vulnerabilities catalog on November 21: CVE-2026-123890 (VMware vCenter authentication bypass, CVSS 9.8), CVE-2026-129448 (Apache Roller XML-RPC deserialization RCE, CVSS 9.8), CVE-2026-76466 (Cisco Expressway hardcoded credentials and root command execution, CVSS 9.8), and Cisco Expressway hardcoded credentials flaw exploited against Russian organizations.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; All three products are infrastructure-critical and mass-exploitable; CVE-2026-76466 was weaponized to breach a Russian organization after PoC release. Federal agencies must patch by November 23. Network teams running externally accessible VMware vCenter, Cisco Expressway, or Apache Roller instances face immediate active threat and must patch and audit logs for compromise indicators.&lt;/p&gt;&lt;p&gt;Source: The Hacker News · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-22.html&quot;&gt;Nov 22, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Palo Alto Networks buys Applied Compute for $4.5 billion</title>
-      <link>https://www.securityweek.com/palo-alto-networks-to-buy-ai-startup-applied-compute-for-4-5-billion/</link>
-      <guid isPermaLink="true">https://www.securityweek.com/palo-alto-networks-to-buy-ai-startup-applied-compute-for-4-5-billion/</guid>
-      <pubDate>Sun, 22 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Startups &amp; Funding</category>
-      <description>&lt;p&gt;Palo Alto Networks agreed to acquire Applied Compute, an AI infrastructure startup founded by former OpenAI researchers, in an all-stock transaction valued at $4.5 billion. Applied Compute provides a platform for post-training and inference of open-weight AI models, reaching $100M ARR within 18 months of founding.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Infrastructure teams need secure platforms for deploying and governing open-weight models in production; this acquisition signals AI development infrastructure as a core security layer.&lt;/p&gt;&lt;p&gt;Source: SecurityWeek · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-22.html&quot;&gt;Nov 22, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Elastic acquires HoneyHive for AI agent observability</title>
-      <link>https://www.honeyhive.ai/blog/elastic</link>
-      <guid isPermaLink="true">https://www.honeyhive.ai/blog/elastic</guid>
-      <pubDate>Sun, 22 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Startups &amp; Funding</category>
-      <description>&lt;p&gt;Elastic entered into an agreement to acquire HoneyHive, an AI observability and evaluation platform, bringing agent-specific tracing and evaluation workflows into Elastic Observability. The deal addresses the need for production monitoring of autonomous AI agents.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; AIOps and SRE teams need dedicated observability for autonomous agent behavior; integrating agent tracing and offline evaluation into central observability infrastructure closes a critical gap in production monitoring.&lt;/p&gt;&lt;p&gt;Source: Elastic · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-22.html&quot;&gt;Nov 22, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Azure SRE Agent cuts root-cause time by 60 percent</title>
-      <link>https://techcommunity.microsoft.com/blog/azureinfrastructureblog/advancing-agentic-operations-on-azure-at-ignite-2026/4573831</link>
-      <guid isPermaLink="true">https://techcommunity.microsoft.com/blog/azureinfrastructureblog/advancing-agentic-operations-on-azure-at-ignite-2026/4573831</guid>
-      <pubDate>Sun, 22 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Agentic AI &amp; MCP</category>
-      <description>&lt;p&gt;Azure SRE Agent helps teams investigate incidents, identify root causes, and automate operational tasks. Azure SRE Agent identified root causes 60% faster while Azure Copilot observability agent saved 30 minutes per alert across 50+ services.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; More than 11,000 agents powered by Azure SRE Agent have been deployed across Microsoft, 7 times more than when the product became generally available in March 2026, setting enterprise precedent for agentic SRE adoption at scale.&lt;/p&gt;&lt;p&gt;Source: Microsoft Azure Infrastructure Blog · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-22.html&quot;&gt;Nov 22, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Asian telcos move autonomous network flows into production</title>
-      <link>https://www.telecomtv.com/content/network-automation/asia-leads-the-way-towards-the-autonomous-ai-native-telco-56717/</link>
-      <guid isPermaLink="true">https://www.telecomtv.com/content/network-automation/asia-leads-the-way-towards-the-autonomous-ai-native-telco-56717/</guid>
-      <pubDate>Sun, 22 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Telco &amp; Cable AI</category>
-      <description>&lt;p&gt;Asian telcos are setting the pace as operators migrate towards autonomous networks and AI-native operations, with opportunities and challenges especially as AI agents interact with telco systems. The first autonomous flows were being demonstrated live at Innovate Asia 2026, providing a practical illustration of how the concepts discussed by industry leaders are beginning to move from architecture and experimentation into implementation.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Operators need to prepare for a future in which customers expect to interact with telcos through AI agents, potentially within the next 18 months—a critical timeline for practitioners planning network orchestration, service assurance, and customer-facing AI integrations.&lt;/p&gt;&lt;p&gt;Source: TelecomTV · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-22.html&quot;&gt;Nov 22, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Postgres read-replica failure took down ChatGPT for hours</title>
-      <link>https://dev.to/hiroki-ii-ai/ai-daily-digest-november-22-2026-openais-75-outage-oracles-money-loop-genie-4-opens-up-3239</link>
-      <guid isPermaLink="true">https://dev.to/hiroki-ii-ai/ai-daily-digest-november-22-2026-openais-75-outage-oracles-money-loop-genie-4-opens-up-3239</guid>
-      <pubDate>Sun, 22 Nov 2026 10:00:00 GMT</pubDate>
-      <category>AI Model Providers</category>
-      <description>&lt;p&gt;On November 21, ChatGPT experienced a 3.5-hour outage with failure rates peaking at 75%, triggered by scheduled maintenance on a PostgreSQL service that caused both read replicas to fail simultaneously. The Primary API service handles user and service-to-service authentication across OpenAI's entire stack, so read replica failure cascaded across all dependent request paths.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; The postmortem's remediation list clarifies failure modes in distributed auth layers; the outage timing ensures operational lessons reach infrastructure planners beyond ops teams.&lt;/p&gt;&lt;p&gt;Source: DEV Community / OpenAI Status · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-22.html&quot;&gt;Nov 22, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
