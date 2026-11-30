@@ -6,118 +6,126 @@
     <atom:link href="https://digitalplumber.ca/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Daily AI-curated briefing for network engineers, NetDevOps and AIOps practitioners.</description>
     <language>en-ca</language>
-    <lastBuildDate>Mon, 30 Nov 2026 16:07:45 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:24:20 GMT</lastBuildDate>
     <item>
-      <title>Nautobot Cloud listed at up to $540,000 a year</title>
-      <link>https://www.itential.com/resource/guide/network-source-of-truth-platforms/</link>
-      <guid isPermaLink="true">https://www.itential.com/resource/guide/network-source-of-truth-platforms/</guid>
+      <title>Batfish, Containerlab and Nornir anchor the 2026 NetDevOps pipeline</title>
+      <link>https://kestra.io/resources/infrastructure/network-automation-tools</link>
+      <guid isPermaLink="true">https://kestra.io/resources/infrastructure/network-automation-tools</guid>
       <pubDate>Mon, 30 Nov 2026 10:00:00 GMT</pubDate>
       <category>Network Automation</category>
-      <description>&lt;p&gt;Nautobot Cloud is listed on AWS Marketplace at $160,000–$540,000 annually depending on device count (November 2026 pricing). Real-world organizations maintain multiple tools: NetBox for design intent, monitoring systems for operational state, and configuration management for actual device configs, contradicting single-source-of-truth marketing claims.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Practitioners choosing NetBox vs. Nautobot must understand cost trade-offs and accept that true single source of truth is a myth—design intent, operational state, and config state require integration discipline across federated tools.&lt;/p&gt;&lt;p&gt;Source: Itential · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-30.html&quot;&gt;Nov 30, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;Updated 2026 guidance on practical tool stacks for NetDevOps practitioners integrating offline validation (Batfish), disposable testing (Containerlab), and Python automation (Nornir) into production CI/CD workflows. Batfish finds routing loops and ACL mistakes before deployment; Containerlab makes multi-vendor lab topologies reproducible.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Practical stacking of Batfish + Containerlab + Nornir in CI/CD pipelines enables deterministic validation before production deployment—the operational pattern emphasized at AutoCon 6 and AutoCon 5.&lt;/p&gt;&lt;p&gt;Source: Kestra · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-30.html&quot;&gt;Nov 30, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Middleware adds network monitoring to its OpsAI agent</title>
+      <title>Datadog's Bits AI runs detection and remediation autonomously</title>
+      <link>https://investors.datadoghq.com/news-releases/news-release-details/datadog-makes-operations-fully-autonomous-new-bits-ai</link>
+      <guid isPermaLink="true">https://investors.datadoghq.com/news-releases/news-release-details/datadog-makes-operations-fully-autonomous-new-bits-ai</guid>
+      <pubDate>Mon, 30 Nov 2026 10:00:00 GMT</pubDate>
+      <category>AIOps &amp; Network Observability</category>
+      <description>&lt;p&gt;Bits AI is now capable of making detection, investigation and remediation fully autonomous, running on Scout 1.0, Datadog's specialized AI model. Average investigation costs fell to $2.50 from $25 a year earlier, with investigations now taking an average two minutes.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Autonomous monitoring identifies gaps in existing monitor coverage and creates new monitors for emerging issues, reducing manual triage load in production NOCs.&lt;/p&gt;&lt;p&gt;Source: Datadog · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-30.html&quot;&gt;Nov 30, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Middleware adds network monitoring to AI agent observability platform</title>
       <link>https://theinference.org/article/middleware-bundles-network-monitoring-into-its-agent-one-more-category-pitched-against-datadog-and-dynatrace</link>
       <guid isPermaLink="true">https://theinference.org/article/middleware-bundles-network-monitoring-into-its-agent-one-more-category-pitched-against-datadog-and-dynatrace</guid>
       <pubDate>Mon, 30 Nov 2026 10:00:00 GMT</pubDate>
       <category>AIOps &amp; Network Observability</category>
-      <description>&lt;p&gt;Middleware, a Y Combinator W23 startup, integrated network telemetry into its AI-agent observability platform as a billable product category. The move bundles network monitoring into a single subscription competing against Datadog, New Relic, Dynatrace, and Grafana.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Network telemetry consolidation into agentic platforms signals a shift toward multi-domain correlation and reduces tool sprawl for NOC practitioners managing hybrid stacks.&lt;/p&gt;&lt;p&gt;Source: The Inference · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-30.html&quot;&gt;Nov 30, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;A Y Combinator W23 startup folded network telemetry into its AI-agent observability platform on November 25, adding one more billable category to a usage-based subscription sold against Datadog, New Relic, Dynatrace and Grafana.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Consolidation of network monitoring into single-subscription AIOps platforms signals market shift toward integrated telemetry pricing, challenging traditional seat-based models from incumbents.&lt;/p&gt;&lt;p&gt;Source: The Inference · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-30.html&quot;&gt;Nov 30, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>OpenTelemetry Collector release still lacks MQTT and Modbus receivers</title>
-      <link>https://iotdigitaltwinplm.com/opentelemetry-industrial-iot-observability-tutorial-2026/</link>
-      <guid isPermaLink="true">https://iotdigitaltwinplm.com/opentelemetry-industrial-iot-observability-tutorial-2026/</guid>
-      <pubDate>Mon, 30 Nov 2026 10:00:00 GMT</pubDate>
-      <category>AIOps &amp; Network Observability</category>
-      <description>&lt;p&gt;OpenTelemetry Collector v0.166.0 released November 23, 2026 with OTLP spec 1.11.1. Guidance identifies gaps in upstream distributions: no MQTT, Modbus, or metrics-oriented OPC UA receivers; industrial IoT projects advised to leave process data where it is and instrument software layer only.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Practitioners planning edge-to-NOC observability pipelines for operational technology networks need to understand OTel's current coverage gaps and plan custom receivers or vendor-specific solutions for brownfield telemetry.&lt;/p&gt;&lt;p&gt;Source: arXiv/IoT Digital Twin PLM · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-30.html&quot;&gt;Nov 30, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Marvell claims Photonic Fabric triples inference throughput at SC26</title>
-      <link>https://futurumgroup.com/insights/sc26-supercomputing-2026-shows-ai-for-science-will-run-on-right-sized-compute/</link>
-      <guid isPermaLink="true">https://futurumgroup.com/insights/sc26-supercomputing-2026-shows-ai-for-science-will-run-on-right-sized-compute/</guid>
+      <title>Oracle finalises financing for OpenAI data centre buildout</title>
+      <link>https://api.finexus.net/api/news/events/276c164a-9090-4b88-a744-1d04e111e852/html</link>
+      <guid isPermaLink="true">https://api.finexus.net/api/news/events/276c164a-9090-4b88-a744-1d04e111e852/html</guid>
       <pubDate>Mon, 30 Nov 2026 10:00:00 GMT</pubDate>
       <category>Data Center &amp; AI Networking</category>
-      <description>&lt;p&gt;Marvell showcased Photonic Fabric at SC26 claiming 2x to 3x inference throughput improvement. The line between networking and memory is disappearing, with Marvell's Photonic Fabric now integrated inside Penguin's memory appliance.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Marvell's photonic fabric represents a new architectural challenger to InfiniBand and Ethernet RoCE for inference workloads, with claimed 2-3x throughput gains. Infrastructure teams must evaluate this alongside Spectrum-X and open Ethernet when designing inference clusters.&lt;/p&gt;&lt;p&gt;Source: Futurum Group · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-30.html&quot;&gt;Nov 30, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;Oracle confirmed full financing for multi-billion-dollar OpenAI data center project using OCI Supercluster technology with RDMA networking connecting massive AI accelerator clusters. Infrastructure enables modular expansion as OpenAI scales computational capacity.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; RDMA fabric design and modular cluster architecture set operational patterns for ultra-large AI training infrastructure; direct relevance for teams sizing interconnect and planning GPU cluster networking.&lt;/p&gt;&lt;p&gt;Source: FinExus · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-30.html&quot;&gt;Nov 30, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>BGP hijacks divert 1.9 exahashes of Bitcoin mining work</title>
-      <link>https://news.risky.biz/risky-bulletin-bgp-attack-hijacks-bitcoin-mining/</link>
-      <guid isPermaLink="true">https://news.risky.biz/risky-bulletin-bgp-attack-hijacks-bitcoin-mining/</guid>
-      <pubDate>Mon, 30 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Routing &amp; Internet</category>
-      <description>&lt;p&gt;A mysterious threat actor has been using BGP hijack attacks to steal computational work and rewards from Bitcoin miners across the globe since November 20, initially targeting miners in Latin America before moving to other continents. The attack broadcasts incorrect BGP routes that trick mining rig equipment into sending computed work to attacker servers, which then submit it to actual mining pools to collect Bitcoin.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Network operators need visibility into unencrypted plaintext protocol endpoints and should enforce RPKI validation and route filtering to detect and prevent BGP hijacking of critical infrastructure.&lt;/p&gt;&lt;p&gt;Source: Risky.biz · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-30.html&quot;&gt;Nov 30, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Juniper Session Smart Router root flaw exploited in wild</title>
-      <link>https://origami.sa/en/blog/juniper-session-smart-router-flaw-update/</link>
-      <guid isPermaLink="true">https://origami.sa/en/blog/juniper-session-smart-router-flaw-update/</guid>
+      <title>BGP hijack steals 1.9 EH/s from 1,600 mining sites</title>
+      <link>https://www.kucoin.com/news/flash/bitcoin-miners-lose-up-to-1-9-eh-s-in-bgp-hashrate-hijack</link>
+      <guid isPermaLink="true">https://www.kucoin.com/news/flash/bitcoin-miners-lose-up-to-1-9-eh-s-in-bgp-hashrate-hijack</guid>
       <pubDate>Mon, 30 Nov 2026 10:00:00 GMT</pubDate>
       <category>Network Security</category>
-      <description>&lt;p&gt;CISA added CVE-2026-103406 to its Known Exploited Vulnerabilities catalog on November 25, confirming real-world exploitation of an unauthenticated remote code execution flaw in Juniper Session Smart Conductor and Router. The flaw (CVSS 9.8) allows a remote attacker to execute arbitrary commands as root via a specially crafted ID in the AutomatedProvisioner component.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Whoever controls the Conductor can change every branch's settings, redirect traffic, or open a path into each site's internal network. CISA required forensic triage of affected systems with a November 28 deadline for federal agencies.&lt;/p&gt;&lt;p&gt;Source: origami.sa / CISA Known Exploited Vulnerabilities · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-30.html&quot;&gt;Nov 30, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;Bitcoin miners lost up to 1.9 EH/s in a BGP hashrate hijack on November 20, 2026, as attackers redirected mining power across 1,050 to 1,600 sites. Braiins documented earlier waves in Latin America and found that mining firmware widely accepts invalid TLS certificates.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Infrastructure operators must monitor for unexpected BGP route changes and implement route filtering and certificate validation on critical protocols to prevent network-layer theft of computational resources and similar hijacking attacks.&lt;/p&gt;&lt;p&gt;Source: Braiins, SecurityWeek, Cryptonomist · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-30.html&quot;&gt;Nov 30, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Attackers gain root on Cisco Expressway after PoC release</title>
-      <link>https://www.helpnetsecurity.com/2026/11/23/cisco-expressway-vulnerability-exploited-cve-2026-76466/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/23/cisco-expressway-vulnerability-exploited-cve-2026-76466/</guid>
+      <title>CISA adds 16 exploited flaws in one week</title>
+      <link>https://marketintellabs.com/research/cisa-known-exploited-vulnerabilities</link>
+      <guid isPermaLink="true">https://marketintellabs.com/research/cisa-known-exploited-vulnerabilities</guid>
       <pubDate>Mon, 30 Nov 2026 10:00:00 GMT</pubDate>
       <category>Network Security</category>
-      <description>&lt;p&gt;Attackers are actively exploiting CVE-2026-76466, a critical vulnerability in Cisco Expressway, to gain root access and move into internal networks. CISA added the flaw to its Known Exploited Vulnerabilities catalog on November 20, 2026, after finding evidence of active exploitation. The vulnerability stems from persistent cookies and insufficient client-certificate validation.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Cisco Expressway Core and Edge devices give remote workers and external partners secure access to internal voice, video, and messaging systems without VPN, and connect on-premises collaboration infrastructure to Cisco Webex. Exploited devices become a bridge to internal networks. Censys observes nearly 14,900 Cisco Expressway hosts exposed online.&lt;/p&gt;&lt;p&gt;Source: Help Net Security / CISA Known Exploited Vulnerabilities · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-30.html&quot;&gt;Nov 30, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;CISA added 16 vulnerabilities to its Known Exploited Vulnerabilities catalog in the week of November 24, nearly double the prior week. Five are in Mitel MiCollab (command injection CVSS 10.0, XML injection CVSS 9.0); one in Juniper Session Smart; three in Danfoss AK-SM 800A. All are exploitable without authentication.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; KEV entries carry federal patch deadlines and confirm active exploitation in the wild. This week's surge represents a systemic vulnerability spike in network infrastructure vendors; teams must prioritize remediation by deadline, as most are network-exposed services requiring rapid patching.&lt;/p&gt;&lt;p&gt;Source: CISA KEV Catalog, MarketIntelLabs, SecurityWeek, Accenture · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-30.html&quot;&gt;Nov 30, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Five Mitel MiCollab zero-days chained for unauthenticated root</title>
-      <link>https://accenture.github.io/cyber-intelligence/micollab-exploitation/</link>
-      <guid isPermaLink="true">https://accenture.github.io/cyber-intelligence/micollab-exploitation/</guid>
+      <title>iPronics names Torrijos-Morán chief technology officer</title>
+      <link>https://www.globenewswire.com/news-release/2026/11/25/3410202/0/en/ipronics-promotes-luis-torrijos-mor%C3%A1n-to-chief-technology-officer.html</link>
+      <guid isPermaLink="true">https://www.globenewswire.com/news-release/2026/11/25/3410202/0/en/ipronics-promotes-luis-torrijos-mor%C3%A1n-to-chief-technology-officer.html</guid>
       <pubDate>Mon, 30 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Network Security</category>
-      <description>&lt;p&gt;Accenture APEX Labs determined that threat actors exploited five Mitel MiCollab vulnerabilities before Mitel published the advisory on November 16, 2026. The five flaws (CVE-2026-133275, CVE-2026-133303, CVE-2026-133311, CVE-2026-133323, CVE-2026-133324) in the Audio, Web, and Video Conferencing component require no authentication and chain to unauthenticated root access.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Threat actors were active against MiCollab servers from November 9, before any patch existed. Servers patched now may already be compromised. All five flaws require no login and span arbitrary file upload, XML injection, unauthorized access, command injection, and authentication bypass affecting enterprise unified communications.&lt;/p&gt;&lt;p&gt;Source: Accenture APEX Labs / CISA Known Exploited Vulnerabilities · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-30.html&quot;&gt;Nov 30, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <category>People Moves</category>
+      <description>&lt;p&gt;iPronics promoted Luis Torrijos-Morán from head of photonics to Chief Technology Officer. Torrijos-Morán now leads technology strategy and the iPronics ONE optical circuit switching platform roadmap for AI data centers, succeeding co-founder Daniel Pérez-López who moved to CEO in October.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Leadership continuity in optical circuit switching for AI infrastructure; CTO transition reflects focus on scaling silicon photonics for data center interconnect as foundational technology.&lt;/p&gt;&lt;p&gt;Source: Globe Newswire · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-30.html&quot;&gt;Nov 30, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Avicena raises $100M for microLED optical interconnects</title>
-      <link>https://avicena.tech/avicena-raises-100-million-series-c-to-accelerate-commercialization-of-microled-optical-interconnects-for-ai-infrastructure/</link>
-      <guid isPermaLink="true">https://avicena.tech/avicena-raises-100-million-series-c-to-accelerate-commercialization-of-microled-optical-interconnects-for-ai-infrastructure/</guid>
-      <pubDate>Mon, 30 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Startups &amp; Funding</category>
-      <description>&lt;p&gt;Avicena announced November 24, 2026, that it raised over $100 million in Series C funding to accelerate commercialization of its LightBundle microLED optical interconnect platform for AI infrastructure. The funding supports preparation of its first production microLED optical interconnect product for market in 2027.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; AI systems require more data movement between accelerators, memory and switch fabrics; Avicena's disruptive high-speed, low-power micro-LED interconnect technology addresses these constraints, moving AI infrastructure data connectivity from copper-based limits toward optical alternatives with improved bandwidth and energy efficiency.&lt;/p&gt;&lt;p&gt;Source: Avicena official announcement · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-30.html&quot;&gt;Nov 30, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Singtel and GovTech deploy Open Digital Platform in Singapore</title>
+      <title>Singtel and GovTech to run Open Digital Platform in new campus</title>
       <link>https://www.tech.gov.sg/media/singtel-and-govtech-singapore-partner-to-advance-ai-enabled-smart-buildings-with-the-open-digital-platform/</link>
       <guid isPermaLink="true">https://www.tech.gov.sg/media/singtel-and-govtech-singapore-partner-to-advance-ai-enabled-smart-buildings-with-the-open-digital-platform/</guid>
       <pubDate>Mon, 30 Nov 2026 10:00:00 GMT</pubDate>
       <category>Telco &amp; Cable AI</category>
-      <description>&lt;p&gt;Singtel and GovTech Singapore signed an MOU to deploy the Open Digital Platform at One Comcentre and explore AI-enabled smart-building applications. The ODP provides a common platform connecting building infrastructure, sensors and operational systems, with Singtel's 5G+ network slicing supporting applications requiring reliable, low-latency connectivity.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Integration of Singtel's network intelligence and AI expertise with GovTech's smart building platforms creates new operational management approaches, demonstrating how telcos leverage 5G network capabilities to enable autonomous building systems at the edge.&lt;/p&gt;&lt;p&gt;Source: GovTech Singapore · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-30.html&quot;&gt;Nov 30, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;Singtel and GovTech Singapore signed an MOU on November 26, 2026 to deploy the Open Digital Platform at Singtel's new One Comcentre development to enable AI-enabled smart-building applications. The collaboration integrates Singtel's 5G+ connectivity, network intelligence and AI capabilities with an interoperability platform enabling diverse systems and applications to connect through common interfaces.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Integration of Singtel's network intelligence and AI with smart building platforms demonstrates telcos monetizing network slicing and edge AI capabilities beyond traditional connectivity services.&lt;/p&gt;&lt;p&gt;Source: GovTech Singapore / Singtel official announcement · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-30.html&quot;&gt;Nov 30, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Telecom management standards leave semantic gaps for AI agents</title>
-      <link>https://arxiv.org/abs/2611.37761</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.37761</guid>
+      <title>Predictive AIOps hits 92% accuracy on telecom fault prevention</title>
+      <link>https://www.jpost.com/business-and-innovation/tech-and-start-ups/article-916476</link>
+      <guid isPermaLink="true">https://www.jpost.com/business-and-innovation/tech-and-start-ups/article-916476</guid>
+      <pubDate>Mon, 30 Nov 2026 10:00:00 GMT</pubDate>
+      <category>Telco &amp; Cable AI</category>
+      <description>&lt;p&gt;Predictive AIOps systems in telecommunications achieved approximately 92% accuracy in identifying potential device failures and prevented an estimated 45% of prospective service disruptions. Generative AI and autonomous network management demonstrate how AI-driven reliability can support high-demand environments with self-healing capabilities at enterprise scale.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Demonstrates that telco AIOps platforms are operationalizing closed-loop remediation at scale, shifting from manual detection to autonomous fault prevention—establishing concrete operational efficiency metrics that justify AI infrastructure investment.&lt;/p&gt;&lt;p&gt;Source: Jerusalem Post · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-30.html&quot;&gt;Nov 30, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>China Unicom reaches Level 3.8 autonomy in live core network</title>
+      <link>https://www.telecomtv.com/content/ai/the-week-in-ai-native-telco-21-27-nov-2026-56785/</link>
+      <guid isPermaLink="true">https://www.telecomtv.com/content/ai/the-week-in-ai-native-telco-21-27-nov-2026-56785/</guid>
+      <pubDate>Mon, 30 Nov 2026 10:00:00 GMT</pubDate>
+      <category>Telco &amp; Cable AI</category>
+      <description>&lt;p&gt;China Unicom became the first telco globally to achieve a commercial live-network autonomous network assessment at Level 3.8 on the TM Forum's six-step taxonomy, with evaluation focused on core network fault management. The assessment marks the first production validation of Level 3+ autonomy in mission-critical network domains.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; China Unicom's Level 3.8 autonomy score on TM Forum's taxonomy provides operators a benchmarked reference for autonomous fault management deployment patterns; core network autonomy signals AIOps maturity is moving from RAN trials into service-critical production domains.&lt;/p&gt;&lt;p&gt;Source: TelecomTV · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-30.html&quot;&gt;Nov 30, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>RFC 10090 defines BGP control plane for SD-WAN overlays</title>
+      <link>https://www.rfc-editor.org/info/rfc10090/</link>
+      <guid isPermaLink="true">https://www.rfc-editor.org/info/rfc10090/</guid>
       <pubDate>Mon, 30 Nov 2026 10:00:00 GMT</pubDate>
       <category>Research, Standards &amp; Industry</category>
-      <description>&lt;p&gt;Paper identifies semantic gaps in telecommunications management standards where aligned concepts across business, operations, and network domains are misaligned. Same entity (e.g., base station cell) is named differently across standards (3GPP, IETF, TM Forum). Authors argue a shared semantic layer should replace hidden integration logic.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Network operations teams deploying AI agents for automation expose fundamental issue: standardized interfaces don't align data models, forcing agents to maintain hidden integration logic and preventing knowledge reuse across automation workflows.&lt;/p&gt;&lt;p&gt;Source: arXiv · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-30.html&quot;&gt;Nov 30, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;RFC 10090 published November 2026 focuses on BGP as the SD-WAN overlay control plane, distinguishing the BGP control plane for SD-WAN overlay from BGP instances governing underlay networks. Publishing this material as an RFC establishes shared understanding of the SD-WAN problem space and deployment assumptions for protocol development.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Standardizes how to leverage a standards-based BGP control plane to dynamically distribute edge service reachability, WAN port attributes, and underlay path details—replacing reliance on proprietary SD-WAN mechanisms.&lt;/p&gt;&lt;p&gt;Source: RFC Editor · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-30.html&quot;&gt;Nov 30, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Unannounced Claude Opus 5.6 appears in limited testing</title>
-      <link>https://emergent.sh/news/claude-opus-5-6-release-date</link>
-      <guid isPermaLink="true">https://emergent.sh/news/claude-opus-5-6-release-date</guid>
+      <title>ReGeNet adds topology-level verification to LLM intent-based networking</title>
+      <link>https://arxiv.org/abs/2611.36629</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.36629</guid>
+      <pubDate>Mon, 30 Nov 2026 10:00:00 GMT</pubDate>
+      <category>Research, Standards &amp; Industry</category>
+      <description>&lt;p&gt;This paper addresses how automation research has historically targeted textual, device-level configuration with less attention to topology updates. It proposes ReGeNet, a framework where intent-based networking approaches using LLMs include automated verification at topology level, not just device-config syntax checking, to reduce erroneous or hallucinated outputs.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; For NetDevOps practitioners adopting LLM-based intent-driven network automation, this framework addresses a critical gap: holistic topology-level verification of LLM outputs, not just device-config syntax validation.&lt;/p&gt;&lt;p&gt;Source: arXiv · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-30.html&quot;&gt;Nov 30, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>DeepSeek V4 Pro benchmark claims diverge from reference harness</title>
+      <link>https://deepinfra.com/blog/deepseek-v4-pro-model-overview</link>
+      <guid isPermaLink="true">https://deepinfra.com/blog/deepseek-v4-pro-model-overview</guid>
       <pubDate>Mon, 30 Nov 2026 10:00:00 GMT</pubDate>
       <category>AI Model Providers</category>
-      <description>&lt;p&gt;Since November 24, 2026, some Claude Code and Claude chat users report a stronger, unannounced model answering their requests. As of November 27, Anthropic's newest official Opus model is Claude Opus 5.5, released September 22, 2026, at $4 per million input tokens and $20 per million output tokens.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Anthropic shipped Opus 5 on July 24 and Opus 5.5 on September 22 (60-day gap); 66 days have passed since Opus 5.5, suggesting the next model is already behind that rhythm.&lt;/p&gt;&lt;p&gt;Source: emergent.sh · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-30.html&quot;&gt;Nov 30, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;DeepSeek released V4 Pro 0813 on November 27, 2026 as a 1.6T sparse MoE model. It ties Claude Opus 4.7 on SWE-bench Verified (80.6% vs 80.8%) and leads on LiveCodeBench (93.5%), but internal Terminal-Bench claims (87.9%) diverge sharply from reference-harness results (54.68%)—a critical variance for terminal-agentic workloads.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; 33-point benchmark divergence between vendor and reference harness on terminal tasks means you must independent-test before betting agentic-automation workloads on V4 Pro; competitive $0.66/$1.98/M pricing only pays if reasoning tradeoffs match your latency and accuracy SLAs.&lt;/p&gt;&lt;p&gt;Source: DeepInfra · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-30.html&quot;&gt;Nov 30, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Japan to add penalties to its AI law</title>
-      <link>https://samonai.substack.com/p/ai-brief-november-28-2026</link>
-      <guid isPermaLink="true">https://samonai.substack.com/p/ai-brief-november-28-2026</guid>
+      <title>China, Japan and France move AI rules toward enforcement</title>
+      <link>https://purplemirror.substack.com/p/eu-asia-pacific-ai-governance-and</link>
+      <guid isPermaLink="true">https://purplemirror.substack.com/p/eu-asia-pacific-ai-governance-and</guid>
       <pubDate>Mon, 30 Nov 2026 10:00:00 GMT</pubDate>
       <category>AI Industry &amp; Policy</category>
-      <description>&lt;p&gt;Japan's AI strategy panel outlined a draft bill to amend the country's AI law, strengthening state authority and introducing penalties. The 2025 law mainly promoted AI use; the new amendment obliges providers of advanced AI services to prevent cyberattacks, targeting OpenAI and Anthropic.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; If you sell AI services in Japan, you must document your cyberattack defenses before any penalties take effect.&lt;/p&gt;&lt;p&gt;Source: Sam on AI · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-30.html&quot;&gt;Nov 30, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;China fast-tracks a unified AI law, Japan studies amendments to add binding orders and fines for high-risk AI, and France publishes healthcare AI guidance. Major jurisdictions shift from permissive to enforcement-based regulation.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Major jurisdictions are shifting from permissive to enforcement-based AI regulation, requiring enterprises to prepare for stricter compliance obligations across APAC and EU regions.&lt;/p&gt;&lt;p&gt;Source: Purple Mirror (Substack) · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-30.html&quot;&gt;Nov 30, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Australia passes digital duty of care covering AI chatbots</title>
-      <link>https://mindandmachineweekly.substack.com/p/mind-and-machine-weekly-29-november</link>
-      <guid isPermaLink="true">https://mindandmachineweekly.substack.com/p/mind-and-machine-weekly-29-november</guid>
+      <title>Sierra raises $1.75B as Amazon acquires Decart</title>
+      <link>https://i10x.ai/news/ai-funding-deals-this-week-sierra-marlowe-embo-nov-23-29-2026</link>
+      <guid isPermaLink="true">https://i10x.ai/news/ai-funding-deals-this-week-sierra-marlowe-embo-nov-23-29-2026</guid>
       <pubDate>Mon, 30 Nov 2026 10:00:00 GMT</pubDate>
       <category>AI Industry &amp; Policy</category>
-      <description>&lt;p&gt;Australia passed a Digital Duty of Care covering AI chatbots, New York banned AI chatbot toys, and the Bank of England warned that AI financing has passed $4 trillion with risks if revenue expectations are revised downward.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Bank of England's warning signals systemic risk in AI financing; raises enterprise risk exposure across capital allocation and vendor viability for organizations dependent on sustained capital flows.&lt;/p&gt;&lt;p&gt;Source: Mind &amp;amp; Machine Weekly · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-30.html&quot;&gt;Nov 30, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;Sierra raised $1.75B at $30B valuation with $400M+ ARR at 75x revenue. Embo raised $110M seed for robot world models. Amazon acquired Decart to accelerate Trainium chips away from NVIDIA GPU dependency.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Late-stage AI valuations signal maturation and enterprise monetization, while chip/infrastructure deals show cloud providers aggressively diversifying compute sourcing away from NVIDIA dominance.&lt;/p&gt;&lt;p&gt;Source: i10x.ai · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-30.html&quot;&gt;Nov 30, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Pakistan restores connectivity after 11-day SMW5 cable fault</title>
