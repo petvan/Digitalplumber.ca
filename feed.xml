@@ -6,7 +6,87 @@
     <atom:link href="https://digitalplumber.ca/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Daily AI-curated briefing for network engineers, NetDevOps and AIOps practitioners.</description>
     <language>en-ca</language>
-    <lastBuildDate>Wed, 02 Dec 2026 01:19:41 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 07:55:16 GMT</lastBuildDate>
+    <item>
+      <title>LogicMonitor's Edwin AI passes SOC 2 Type I audit</title>
+      <link>https://www.logicmonitor.com/blog/edwin-ai-soc-2-type-1-attestation</link>
+      <guid isPermaLink="true">https://www.logicmonitor.com/blog/edwin-ai-soc-2-type-1-attestation</guid>
+      <pubDate>Wed, 02 Dec 2026 10:00:00 GMT</pubDate>
+      <category>AIOps &amp; Network Observability</category>
+      <description>&lt;p&gt;Edwin AI completed SOC 2 Type I examination with zero control deviations, providing independent assurance of security controls for agentic AI operations in enterprise environments.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; SOC 2 Type I certification removes procurement friction for NOC teams deploying governed AI automation and addresses governance requirements for agentic incident response at scale.&lt;/p&gt;&lt;p&gt;Source: LogicMonitor · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-02.html&quot;&gt;Dec 2, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>BGP hijack diverted Bitcoin mining at 1,000 sites</title>
+      <link>https://mallory.ai/stories/01a213e6-dcf8-7793-aeb8-88a2837b666b</link>
+      <guid isPermaLink="true">https://mallory.ai/stories/01a213e6-dcf8-7793-aeb8-88a2837b666b</guid>
+      <pubDate>Wed, 02 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Routing &amp; Internet</category>
+      <description>&lt;p&gt;Bitcoin mining pool operator Braiins reported a BGP hijacking campaign that redirected miners at more than 1,000 sites simultaneously on November 20, with one episode reaching 1.9 EH/s. Attackers announced more-specific IP routes to intercept unencrypted Stratum V1 connections, impersonated the intended pool, and submitted miners' work under their own account at another pool.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Stratum V1 lacks native encryption and certificate verification, exposing unencrypted protocol users to prefix hijack attacks that bypass encryption-based defenses at the routing layer.&lt;/p&gt;&lt;p&gt;Source: Braiins security disclosure · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-02.html&quot;&gt;Dec 2, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Juniper Session Smart Conductor flaw exploited and added to KEV</title>
+      <link>https://www.esecurityplanet.com/cybersecurity-threats/news-juniper-session-smart-conductor-cve-2026-103406-exploited/</link>
+      <guid isPermaLink="true">https://www.esecurityplanet.com/cybersecurity-threats/news-juniper-session-smart-conductor-cve-2026-103406-exploited/</guid>
+      <pubDate>Wed, 02 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Network Security</category>
+      <description>&lt;p&gt;CISA added CVE-2026-103406 to its Known Exploited Vulnerabilities catalog on Nov. 25, setting a Nov. 28 remediation deadline for affected US federal civilian agencies. CVE-2026-103406 is an OS command-injection vulnerability in Session Smart Conductor's AutomatedProvisioner component; an attacker can manipulate a Salt minion ID to execute arbitrary OS commands with root privileges.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; The Conductor manages every Session Smart Router in its authority, so root on the Conductor reaches the network it runs. All Juniper Session Smart Conductor and Router versions before 7.0.5, 7.1.7, and 7.2.3 require immediate upgrade; no workaround exists.&lt;/p&gt;&lt;p&gt;Source: SecurityWeek / CISA · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-02.html&quot;&gt;Dec 2, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Weak random number generator lets attackers forge HFS admin sessions</title>
+      <link>https://www.rescana.com/post/rejetto-hfs-cve-2026-61500-exploited-and-in-cisa-kev-forged-admin-sessions-lead-to-rce-update-now</link>
+      <guid isPermaLink="true">https://www.rescana.com/post/rejetto-hfs-cve-2026-61500-exploited-and-in-cisa-kev-forged-admin-sessions-lead-to-rce-update-now</guid>
+      <pubDate>Wed, 02 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Network Security</category>
+      <description>&lt;p&gt;CISA added CVE-2026-61500, a flaw in Rejetto HFS (HTTP File Server) that lets an attacker with no account forge an administrator session and execute code on the server, to its Known Exploited Vulnerabilities catalog on November 30, 2026. The issue affects versions 3.0.0 to 3.2.0 and stems from use of a cryptographically weak pseudo-random number generator (PRNG) to generate the session cookie signing key.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Rejetto HFS derives its session-cookie signing key from the non-cryptographic Math.random() generator and discloses outputs to unauthenticated clients during login. A remote attacker can collect login responses, reconstruct the generator's state, recover the signing key, and forge an administrator session cookie, leading to full administrative access and remote code execution via the server_code configuration feature. Organizations must upgrade to 3.2.1 by December 3.&lt;/p&gt;&lt;p&gt;Source: CISA / Risky.biz · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-02.html&quot;&gt;Dec 2, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Loren Jarrett becomes Progress Software chief executive</title>
+      <link>https://www.sec.gov/Archives/edgar/data/0000876167/000155278126000571/e26461_ex99-1.htm</link>
+      <guid isPermaLink="true">https://www.sec.gov/Archives/edgar/data/0000876167/000155278126000571/e26461_ex99-1.htm</guid>
+      <pubDate>Wed, 02 Dec 2026 10:00:00 GMT</pubDate>
+      <category>People Moves</category>
+      <description>&lt;p&gt;Progress Software appointed Loren Jarrett as President &amp;amp; CEO effective December 1, 2026, succeeding Yogesh Gupta who is retiring after a decade leading the AI infrastructure software vendor. Jarrett, an internal promotion from EVP and GM of Digital Experience, has spent ten years at Progress managing large global teams and leading major growth initiatives.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Internal CEO succession at an AI infrastructure software provider signals continuity during market consolidation; Jarrett's decade-long tenure and P&amp;amp;L leadership across product, sales, and engineering teams establish operational credibility for navigating enterprise AI platform competition.&lt;/p&gt;&lt;p&gt;Source: Progress Software (SEC Filing &amp;amp; Press Release) · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-02.html&quot;&gt;Dec 2, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Only 13% of firms ready for agentic network operations</title>
+      <link>https://www.cybersecurityinstitute.com/blog/?p=6353</link>
+      <guid isPermaLink="true">https://www.cybersecurityinstitute.com/blog/?p=6353</guid>
+      <pubDate>Wed, 02 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Agentic AI &amp; MCP</category>
+      <description>&lt;p&gt;Industry analysis of agentic NetOps adoption showing Cisco positioning agentic operations as a margin story for channel partners, Extreme Networks declaring a network refresh super cycle, and Auvik extending automation to MSPs. Only 13% of organizations report infrastructure readiness despite 83% planning agent deployment within a year.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Reveals the operational readiness gap: most network teams lack the infrastructure and governance maturity for agent deployment, creating a critical planning window for observability, policy, and integration work before go-live.&lt;/p&gt;&lt;p&gt;Source: Cybersecurity Institute · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-02.html&quot;&gt;Dec 2, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Verizon deploys Ericsson Intelligent Controller across US network</title>
+      <link>https://tecknexus.com/verizon-ericsson-ai-ran-intelligent-controller-rollout/</link>
+      <guid isPermaLink="true">https://tecknexus.com/verizon-ericsson-ai-ran-intelligent-controller-rollout/</guid>
+      <pubDate>Wed, 02 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Telco &amp; Cable AI</category>
+      <description>&lt;p&gt;Verizon is rolling out the Ericsson Intelligent Controller across its US network to host AI-native rApps from both companies. Field deployments of closed-loop cell shaping reported downlink throughput gains of up to 8.9%.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; This transitions RAN automation from limited pilots to production-scale platform deployment affecting millions of devices, accelerating progress toward Level 4 network autonomy.&lt;/p&gt;&lt;p&gt;Source: TecKNexus · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-02.html&quot;&gt;Dec 2, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Generative AI traffic is three times more uplink heavy</title>
+      <link>https://finance.yahoo.com/technology/ai/articles/ericsson-sees-590-million-6g-111219405.html</link>
+      <guid isPermaLink="true">https://finance.yahoo.com/technology/ai/articles/ericsson-sees-590-million-6g-111219405.html</guid>
+      <pubDate>Wed, 02 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Telco &amp; Cable AI</category>
+      <description>&lt;p&gt;Generative AI app usage grew fivefold in a measured network, with AI traffic showing a 30% uplink split versus ~10% for conventional mobile traffic, making it significantly more uplink-intensive.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; This fundamentally changes network dimensioning assumptions for operators accustomed to downlink-heavy traffic patterns; fronthaul and backhaul networks may become bottlenecks before core capacity.&lt;/p&gt;&lt;p&gt;Source: Ericsson · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-02.html&quot;&gt;Dec 2, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>T-Mobile tests AI-RAN economics with Nvidia, Nokia and Ericsson</title>
+      <link>https://tecknexus.com/telecom-wireless-insights-november-2026/</link>
+      <guid isPermaLink="true">https://tecknexus.com/telecom-wireless-insights-november-2026/</guid>
+      <pubDate>Wed, 02 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Telco &amp; Cable AI</category>
+      <description>&lt;p&gt;T-Mobile is planning an AI-RAN update before year-end while testing NVIDIA GPUs with Nokia and Ericsson AI features in the RAN, evaluating deployment economics and silicon requirements for production AI-RAN.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Testing deployment economics before 6G launch reveals operator focus on cost-benefit validation for AI-RAN infrastructure; GPU requirements and vendor platform choices will shape capex and opex for infrastructure teams.&lt;/p&gt;&lt;p&gt;Source: TecKNexus · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-02.html&quot;&gt;Dec 2, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Anthropic rewrites Messages API in Rust, cutting CPU 70%</title>
+      <link>https://aiweekly.co/ai-news-today/anthropic-news</link>
+      <guid isPermaLink="true">https://aiweekly.co/ai-news-today/anthropic-news</guid>
+      <pubDate>Wed, 02 Dec 2026 10:00:00 GMT</pubDate>
+      <category>AI Model Providers</category>
+      <description>&lt;p&gt;Anthropic rewrote its Messages API in Rust with Claude Agents support, achieving 70% CPU and 80% memory reduction. The refactor improves infrastructure efficiency for agentic workloads without breaking the existing API contract.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Infrastructure practitioners building Claude-based agents get immediate cost and resource benefits; production deployments will see sharply lower compute requirements and faster response times under load.&lt;/p&gt;&lt;p&gt;Source: AIWeekly · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-02.html&quot;&gt;Dec 2, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>NVIDIA networking tops $21 billion as Arista chases inference routing</title>
       <link>https://www.thecodew.com/2026/12/networking-watch-december1.html</link>
@@ -590,134 +670,6 @@
       <pubDate>Thu, 26 Nov 2026 10:00:00 GMT</pubDate>
       <category>AI Industry &amp; Policy</category>
       <description>&lt;p&gt;Nine governments have drawn up an AI protection list focused on 'super intelligence,' shaping hardware sales and deployment. The EU Commission plans to push AI governance through G7, G20, and UN channels, citing competitive pressure and insufficient model testing.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Export controls and multilateral AI governance frameworks directly constrain enterprise AI infrastructure procurement and deployment strategies across jurisdictions.&lt;/p&gt;&lt;p&gt;Source: Automating Government Insights · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-26.html&quot;&gt;Nov 26, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Fidelity, Microsoft and NVIDIA to detail production Nautobot deployments</title>
-      <link>https://networktocode.com/resources/events/nautocon/tucson-2026/</link>
-      <guid isPermaLink="true">https://networktocode.com/resources/events/nautocon/tucson-2026/</guid>
-      <pubDate>Wed, 25 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Network Automation</category>
-      <description>&lt;p&gt;NautoCon (co-located with AutoCon 6, November 18, Tucson) brings network engineers from Fidelity Investments, Microsoft, ONEOK, and NVIDIA to discuss production Nautobot deployments, federation patterns, and integration with Ansible/AWX and AI factory networks.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Direct practitioner testimony from enterprises operating Nautobot at scale: how to connect Nautobot as source of truth to Ansible inventory, implement dynamic groups and config contexts, trigger workflows from events, integrate with approval gating, and deploy NVIDIA's AI factory networks—patterns applicable to any team building governance into NetDevOps.&lt;/p&gt;&lt;p&gt;Source: Network to Code · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-25.html&quot;&gt;Nov 25, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>First co-packaged optics switches ship in volume</title>
-      <link>https://www.insidedeeptech.com/co-packaged-optics-cpo-full-guide/</link>
-      <guid isPermaLink="true">https://www.insidedeeptech.com/co-packaged-optics-cpo-full-guide/</guid>
-      <pubDate>Wed, 25 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Data Center &amp; AI Networking</category>
-      <description>&lt;p&gt;First production CPO switches are shipping: Broadcom Bailly 51.2T CPO Ethernet and NVIDIA Quantum-X Photonics Q3450-LD 144×800G InfiniBand deployed; TSMC Compact Universal Photonic Engine entering CoWoS-based production; LPO remains the 2026-2027 bridge technology for teams requiring field-replaceable modules.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; CPO production ramp directly reduces data center power consumption by 30% at cluster level by eliminating 3-4x copper-to-optical conversions per link; LPO remains the mainstream 2026-2027 choice for teams wanting field-replaceable modules while CPO qualification catches up.&lt;/p&gt;&lt;p&gt;Source: InsideDeepTech · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-25.html&quot;&gt;Nov 25, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Chinese APT roots 25 Palo Alto firewalls via exploit chain</title>
-      <link>https://www.decryptiondigest.com/blog/pan-os-fragnesia-php2shell-chinese-apt-firewall-rootkit</link>
-      <guid isPermaLink="true">https://www.decryptiondigest.com/blog/pan-os-fragnesia-php2shell-chinese-apt-firewall-rootkit</guid>
-      <pubDate>Wed, 25 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Network Security</category>
-      <description>&lt;p&gt;A Chinese-linked threat actor has compromised 25 Palo Alto Networks PAN-OS firewalls by chaining PHP2Shell RCE with Fragnesia (CVE-2026-46300) kernel LPE to achieve unauthenticated root access on internet-exposed management interfaces. Twenty-four devices were perimeter firewalls.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Internet-exposed PAN-OS management interfaces are under active attack with no workaround; every organization must patch all five supported PAN-OS branches immediately to prevent root compromise of perimeter security infrastructure.&lt;/p&gt;&lt;p&gt;Source: SecurityWeek / Cyber Security News · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-25.html&quot;&gt;Nov 25, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>OpenSSL patches critical heap overflow and QUIC memory exhaustion</title>
-      <link>https://cvebrief.com/archive/2026/11/22/</link>
-      <guid isPermaLink="true">https://cvebrief.com/archive/2026/11/22/</guid>
-      <pubDate>Wed, 25 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Network Security</category>
-      <description>&lt;p&gt;OpenSSL published two critical vulnerabilities on November 24: CVE-2026-121481 (CVSS 9.8) is a heap buffer overflow in EVP_EncodeBlock() due to integer overflow on large inputs; CVE-2026-84785 (CVSS 9.1) enables memory exhaustion via unbounded QUIC stream fragment reassembly.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Both vulnerabilities affect OpenSSL embedded across TLS terminators, appliances, and applications; patch assessment and deployment planning required for base64 encoding and QUIC transport services.&lt;/p&gt;&lt;p&gt;Source: OpenSSL / CVE Brief · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-25.html&quot;&gt;Nov 25, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Cisco Expressway root flaw exploited through hard-coded Erlang cookie</title>
-      <link>https://www.theregister.com/security/2026/11/23/critical-cisco-remote_code_execution_bug_under_attack/5311722</link>
-      <guid isPermaLink="true">https://www.theregister.com/security/2026/11/23/critical-cisco-remote_code_execution_bug_under_attack/5311722</guid>
-      <pubDate>Wed, 25 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Network Security</category>
-      <description>&lt;p&gt;CISA added CVE-2026-76466 to Known Exploited Vulnerabilities catalog on November 20 after F6 security firm reported active exploitation. Russian cybersecurity firm F6 documented compromises of four clustered Cisco Expressway X15.5.3 devices via public proof-of-concept code released November 5.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Clustered Cisco Expressway systems are under active attack with unauthenticated root RCE; organizations must patch immediately to X15.5.20 or migrate to fixed releases; no workaround exists.&lt;/p&gt;&lt;p&gt;Source: CISA / SecurityWeek / Infosecurity Magazine · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-25.html&quot;&gt;Nov 25, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CrowdStrike to buy Zscaler for $43.9 billion</title>
-      <link>https://techcrunch.com/2026/11/23/crowdstrike-to-acquire-zscaler-for-44-billion/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/11/23/crowdstrike-to-acquire-zscaler-for-44-billion/</guid>
-      <pubDate>Wed, 25 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Startups &amp; Funding</category>
-      <description>&lt;p&gt;CrowdStrike agreed to acquire cloud security company Zscaler in a $43.9 billion all-stock deal, combining endpoint protection with zero-trust network security. Combined entity projects $10B+ ARR at close; deal expected mid-FY2028 pending regulatory approval.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Creates single unified platform bridging endpoint and network security layers with integrated AI agent protection; fundamentally reshapes procurement and architecture patterns for enterprise security operations.&lt;/p&gt;&lt;p&gt;Source: TechCrunch · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-25.html&quot;&gt;Nov 25, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>NVIDIA board reinstates Jensen Huang as chief executive</title>
-      <link>https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm</link>
-      <guid isPermaLink="true">https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm</guid>
-      <pubDate>Wed, 25 Nov 2026 10:00:00 GMT</pubDate>
-      <category>People Moves</category>
-      <description>&lt;p&gt;NVIDIA's board voted unanimously on November 23 to reinstate Jensen Huang as President and CEO after a brief interim period led by CFO Colette Kress, following discussions with Huang. The board confirmed the reinstatement posed no national security risk based on input from senior U.S. government officials.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Huang's return stabilizes NVIDIA's AI infrastructure leadership; his prior support for AI developers and financing deals for companies like CoreWeave and partnerships with OpenAI and Anthropic resume.&lt;/p&gt;&lt;p&gt;Source: NVIDIA SEC Filing (8-K) · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-25.html&quot;&gt;Nov 25, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Attackers target agent config files, MCP servers and OAuth tokens</title>
-      <link>https://curieously.substack.com/p/tuesday-112426-environmental-scan</link>
-      <guid isPermaLink="true">https://curieously.substack.com/p/tuesday-112426-environmental-scan</guid>
-      <pubDate>Wed, 25 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Agentic AI &amp; MCP</category>
-      <description>&lt;p&gt;Environmental scan of agent-driven security threats in November 2026. Attackers now target agent config files, MCP server injection, and OAuth token theft; ARTEX framework linked across government and finance intrusions involving rapid exploitation chains.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Infrastructure and SRE teams must harden agent configuration storage, audit MCP server sources, and implement agent-specific identity governance before widespread deployment.&lt;/p&gt;&lt;p&gt;Source: Curiously (Christopher Wu) · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-25.html&quot;&gt;Nov 25, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AWS Bedrock AgentCore adds long-lived agents and identity tracing</title>
-      <link>https://dev.to/hiroki-ii-ai/ai-daily-digest-november-25-2026-jensen-huang-returns-to-lead-nvidia-walmart-opens-its-aisles-jgn</link>
-      <guid isPermaLink="true">https://dev.to/hiroki-ii-ai/ai-daily-digest-november-25-2026-jensen-huang-returns-to-lead-nvidia-walmart-opens-its-aisles-jgn</guid>
-      <pubDate>Wed, 25 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Agentic AI &amp; MCP</category>
-      <description>&lt;p&gt;AWS upgraded Amazon Bedrock AgentCore runtime layer (Nov 24) to support long-lived agents; published Cognito token-exchange feature (launched Nov 12) enabling derived tokens that preserve identity while recording agent actions in an 'act' claim for audit and cost accountability.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Infrastructure and SRE practitioners can now run agents as persistent components with traceable delegated access, solving the cost-attribution and compliance gap that has blocked wide production agent adoption.&lt;/p&gt;&lt;p&gt;Source: AI Daily Digest / AWS · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-25.html&quot;&gt;Nov 25, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>VodafoneThree trials AI-RAN with Nokia and Nvidia</title>
-      <link>https://www.telecomtv.com/content/ai/the-week-in-ai-native-telco-14-20-nov-2026-56733/</link>
-      <guid isPermaLink="true">https://www.telecomtv.com/content/ai/the-week-in-ai-native-telco-14-20-nov-2026-56733/</guid>
-      <pubDate>Wed, 25 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Telco &amp; Cable AI</category>
-      <description>&lt;p&gt;Week of Nov 14-20 saw operator announcements on sovereign AI platforms, AI-RAN trials, and aggressive AI infrastructure buildout. VodafoneThree began lab and field trials of AI-RAN technology with Nokia and Nvidia; du launched National HyperAI for regional sovereign AI inference.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Operators are moving from vendor-specific AI solutions to open, interoperable AI-RAN platforms; trials signal near-term production deployments of AI-driven spectrum optimization and resource allocation in 2027.&lt;/p&gt;&lt;p&gt;Source: TelecomTV · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-25.html&quot;&gt;Nov 25, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>RFC 10057 standardises YANG model for traffic engineering tunnels</title>
-      <link>https://www.rfc-editor.org/info/rfc10057/</link>
-      <guid isPermaLink="true">https://www.rfc-editor.org/info/rfc10057/</guid>
-      <pubDate>Wed, 25 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Research, Standards &amp; Industry</category>
-      <description>&lt;p&gt;RFC 10057 defines a comprehensive YANG data model for provisioning and managing Traffic Engineering (TE) tunnels, Label Switched Paths (LSPs), and interfaces. This standardizes TE management across vendor implementations with common YANG types and device models.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Provides operators a standard method to automate TE provisioning and management across heterogeneous equipment, reducing configuration variance and enabling programmatic control via NETCONF/RESTCONF.&lt;/p&gt;&lt;p&gt;Source: IETF RFC Editor · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-25.html&quot;&gt;Nov 25, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>RFC 10094 clarifies SRv6 segment identifier list processing</title>
-      <link>https://datatracker.ietf.org/doc/search?name=&amp;rfcs=on&amp;sort=ipr</link>
-      <guid isPermaLink="true">https://datatracker.ietf.org/doc/search?name=&amp;rfcs=on&amp;sort=ipr</guid>
-      <pubDate>Wed, 25 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Research, Standards &amp; Industry</category>
-      <description>&lt;p&gt;RFC 10094 clarifies Segment Routing over IPv6 (SRv6) Segment Identifier (SID) List Processing, resolving ambiguities in how SRv6 implementations must interpret and process SID lists to address interoperability issues in multi-vendor deployments.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Eliminates implementation ambiguities in SRv6 that cause interoperability failures, reducing troubleshooting burden and enabling more reliable segment routing deployments across vendor boundaries.&lt;/p&gt;&lt;p&gt;Source: IETF RFC Editor · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-25.html&quot;&gt;Nov 25, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>LLM-driven xApp turns natural language into 5G RAN configs</title>
-      <link>https://arxiv.org/abs/2611.25736</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.25736</guid>
-      <pubDate>Wed, 25 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Research, Standards &amp; Industry</category>
-      <description>&lt;p&gt;LLM-driven xApp enables runtime deployment of traffic-control functions in programmable RANs by grounding free-form natural-language inputs in RAN configuration parameters. Approach uses LLMs to translate dynamic service intents into configurations without predefined action spaces.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Demonstrates practical path for intent-based RAN management via LLMs; operationally significant for telco operators building self-adaptive 5G systems that respond to changing traffic patterns and business requirements without manual intervention.&lt;/p&gt;&lt;p&gt;Source: arXiv · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-25.html&quot;&gt;Nov 25, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Anthropic guarantees one-year minimum lifespan for its models</title>
-      <link>https://dev.to/tokely/how-long-do-ai-models-live-release-to-shutdown-days-for-64-openai-anthropic-and-google-models-4m1a</link>
-      <guid isPermaLink="true">https://dev.to/tokely/how-long-do-ai-models-live-release-to-shutdown-days-for-64-openai-anthropic-and-google-models-4m1a</guid>
-      <pubDate>Wed, 25 Nov 2026 10:00:00 GMT</pubDate>
-      <category>AI Model Providers</category>
-      <description>&lt;p&gt;A data-driven study of 83 text-generation models from OpenAI, Anthropic and Google deprecation pages (read Nov 24, 2026) analyzing 64 retired models and 19 with announced future shutdowns. Finds Anthropic enforces a one-year minimum model lifespan with 60 days' notice; Claude Opus 4.5 was announced for retirement Jan 22, 2027.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Understanding deprecation patterns—Anthropic mandates 60+ days' notice for public models—helps ops teams plan API migrations and versioning strategies.&lt;/p&gt;&lt;p&gt;Source: DEV Community · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-25.html&quot;&gt;Nov 25, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>EU delays high-risk AI Act compliance to December 2027</title>
-      <link>https://www.originbrief.app/en/reports/ai-regulation-policy/2026-11-23/weekly</link>
-      <guid isPermaLink="true">https://www.originbrief.app/en/reports/ai-regulation-policy/2026-11-23/weekly</guid>
-      <pubDate>Wed, 25 Nov 2026 10:00:00 GMT</pubDate>
-      <category>AI Industry &amp; Policy</category>
-      <description>&lt;p&gt;The EU Digital Omnibus amendments to the AI Act shifted the compliance deadline for high-risk AI systems in Annex III, including recruitment and HR tools, from August 2026 to December 2, 2027. Prohibitions, AI literacy obligations, and transparency rules remain in effect now.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Organizations using AI in recruitment and HR must now account for a 16-month extension, but cannot delay implementation of transparency and literacy requirements, reshaping compliance priorities for enterprise AI deployments.&lt;/p&gt;&lt;p&gt;Source: AI Regulation &amp;amp; Policy Weekly Report · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-25.html&quot;&gt;Nov 25, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Autonomous weapons talks end without binding rules, UN chief warns</title>
-      <link>https://news.un.org/en/story/2026/11/1168866</link>
-      <guid isPermaLink="true">https://news.un.org/en/story/2026/11/1168866</guid>
-      <pubDate>Wed, 25 Nov 2026 10:00:00 GMT</pubDate>
-      <category>AI Industry &amp; Policy</category>
-      <description>&lt;p&gt;Artificial intelligence is already assisting in targeting and drones are reshaping warfare, fuelling record levels of conflict. The Security Council is weighing these changes, with UN chief António Guterres telling ambassadors that killer robots must have no place in the future.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Failed autonomous weapons negotiations and accelerating AI military deployment signal that geopolitical competition now outpaces governance frameworks, directly affecting enterprise AI supply chain security and regulatory fragmentation.&lt;/p&gt;&lt;p&gt;Source: UN News · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-25.html&quot;&gt;Nov 25, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
