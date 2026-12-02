@@ -6,7 +6,63 @@
     <atom:link href="https://digitalplumber.ca/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Daily AI-curated briefing for network engineers, NetDevOps and AIOps practitioners.</description>
     <language>en-ca</language>
-    <lastBuildDate>Mon, 30 Nov 2026 23:24:20 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 01:19:41 GMT</lastBuildDate>
+    <item>
+      <title>NVIDIA networking tops $21 billion as Arista chases inference routing</title>
+      <link>https://www.thecodew.com/2026/12/networking-watch-december1.html</link>
+      <guid isPermaLink="true">https://www.thecodew.com/2026/12/networking-watch-december1.html</guid>
+      <pubDate>Tue, 01 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Data Center &amp; AI Networking</category>
+      <description>&lt;p&gt;NVIDIA's networking business topped $21 billion, HPE booked record $1.2 billion AI networking orders, and Arista moved into distributed-inference routing. Market share: Celestica and NVIDIA tied for top Ethernet AI back-end switch sales, Arista third and gaining, Cisco fourth.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Cisco is the only major vendor selling both its own Silicon One merchant-class silicon and NVIDIA Spectrum-X switches into AI back-end, with $9B hyperscaler forecast, positioning it uniquely against Arista and NVIDIA for AI networking dominance across customer architectures.&lt;/p&gt;&lt;p&gt;Source: The CODEW · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-01.html&quot;&gt;Dec 1, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>BGP hijacks steal Bitcoin mining work across Latin America</title>
+      <link>https://news.risky.biz/risky-bulletin-bgp-attack-hijacks-bitcoin-mining/</link>
+      <guid isPermaLink="true">https://news.risky.biz/risky-bulletin-bgp-attack-hijacks-bitcoin-mining/</guid>
+      <pubDate>Tue, 01 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Routing &amp; Internet</category>
+      <description>&lt;p&gt;A mysterious threat actor has been using BGP hijack attacks to steal computational work and rewards from Bitcoin miners globally since November 20, with attacks initially targeting Latin America before spreading to other continents. The attack broadcasts incorrect BGP routes to redirect mining rig traffic to attacker servers; it works on rigs using the older unencrypted Stratum v1 protocol because attackers can intercept and rewrite work distribution messages in plaintext.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Practical BGP hijack techniques working at scale expose risk in systems relying on unencrypted protocols; network operators managing infrastructure supporting Bitcoin and other high-value services should audit peer route validation and demand encryption on application-layer protocols.&lt;/p&gt;&lt;p&gt;Source: Risky.biz · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-01.html&quot;&gt;Dec 1, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Juniper Session Smart Conductor command injection exploited in the wild</title>
+      <link>https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/</guid>
+      <pubDate>Tue, 01 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Network Security</category>
+      <description>&lt;p&gt;Threat actors are exploiting CVE-2026-103406, a critical remotely exploitable OS command injection flaw in Juniper Session Smart Conductor allowing arbitrary command execution as root. CISA added the vulnerability to its Known Exploited Vulnerabilities catalog with a federal remediation deadline of November 28.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Session Smart Conductor manages Juniper router fleets across networks; unauthenticated root-level compromise of network management infrastructure requires immediate patching regardless of infrastructure scale.&lt;/p&gt;&lt;p&gt;Source: CISA · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-01.html&quot;&gt;Dec 1, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Megaport to acquire Aryaka Networks for SASE capabilities</title>
+      <link>https://www.morningstar.com/news/business-wire/20261130836356/megaport-to-acquire-aryaka-networks-extending-its-platform-further-into-the-enterprise-edge</link>
+      <guid isPermaLink="true">https://www.morningstar.com/news/business-wire/20261130836356/megaport-to-acquire-aryaka-networks-extending-its-platform-further-into-the-enterprise-edge</guid>
+      <pubDate>Tue, 01 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Startups &amp; Funding</category>
+      <description>&lt;p&gt;Megaport agreed to acquire Aryaka Networks, adding integrated SASE and security capabilities to its network-as-a-service platform. The deal expands Megaport's addressable market and integrates Aryaka's unified SASE platform with Megaport's automated connectivity and observability stack.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Consolidates network connectivity and security in a single pane, reducing operational complexity for teams managing hybrid cloud and AI workloads with branch/remote access.&lt;/p&gt;&lt;p&gt;Source: Business Wire / Morningstar · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-01.html&quot;&gt;Dec 1, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Claude produces verified proof of the Riemann hypothesis</title>
+      <link>https://riorundown.substack.com/p/ai-news-nov-29-2026-ai-infrastructure</link>
+      <guid isPermaLink="true">https://riorundown.substack.com/p/ai-news-nov-29-2026-ai-infrastructure</guid>
+      <pubDate>Tue, 01 Dec 2026 10:00:00 GMT</pubDate>
+      <category>AI Model Providers</category>
+      <description>&lt;p&gt;Anthropic's Claude model generated a verified proof for the 167-year-old Riemann hypothesis describing prime number distribution. Mathematicians verified the 17-million-line code using non-AI systems, expressing high confidence in its validity.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Demonstrates frontier reasoning capability—AI-assisted mathematical proof at scale with human validation; signals potential for applied research acceleration in infrastructure optimization and fault analysis.&lt;/p&gt;&lt;p&gt;Source: Rio Rundown · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-01.html&quot;&gt;Dec 1, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Anthropic delays next model and moves 100 staff to safety</title>
+      <link>https://samonai.substack.com/p/ai-brief-december-1-2026</link>
+      <guid isPermaLink="true">https://samonai.substack.com/p/ai-brief-december-1-2026</guid>
+      <pubDate>Tue, 01 Dec 2026 10:00:00 GMT</pubDate>
+      <category>AI Industry &amp; Policy</category>
+      <description>&lt;p&gt;Anthropic moved over 100 technical employees from reinforcement learning, pretraining and inference to alignment, security, monitoring and safeguards, delaying its next model by at least six weeks. OpenAI calls for evolving caps on AI capability relative to people, with each step gated by proof of safeguards.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Infrastructure and security teams now face a stabilization window in model deployment cycles and must prepare governance frameworks for capability-gated capability thresholds.&lt;/p&gt;&lt;p&gt;Source: Sam on AI / The Neuron · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-01.html&quot;&gt;Dec 1, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>EU AI Act obligations take effect December 2</title>
+      <link>https://automatinggovernmentinsights.substack.com/p/ai-in-government-policy-brief-wc-3b1</link>
+      <guid isPermaLink="true">https://automatinggovernmentinsights.substack.com/p/ai-in-government-policy-brief-wc-3b1</guid>
+      <pubDate>Tue, 01 Dec 2026 10:00:00 GMT</pubDate>
+      <category>AI Industry &amp; Policy</category>
+      <description>&lt;p&gt;EU Regulation (EU) 2026/1744 applies December 2, 2026 with two binding AI Act lines hitting that date. Japan's government outlined a draft amendment to its AI Promotion Act requiring providers of advanced AI services to take measures against cyberattacks; the US Commerce rule that took effect November 19 requires licenses for advanced AI chips to Malaysia, Singapore, Thailand, Indonesia and Brazil.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Infrastructure operators must immediately implement EU AI Act compliance controls and prepare for fragmented national licensing regimes for chip access and service deployment.&lt;/p&gt;&lt;p&gt;Source: AI in Government Policy Brief / Vorplabs · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-01.html&quot;&gt;Dec 1, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Batfish, Containerlab and Nornir anchor the 2026 NetDevOps pipeline</title>
       <link>https://kestra.io/resources/infrastructure/network-automation-tools</link>
@@ -662,110 +718,6 @@
       <pubDate>Wed, 25 Nov 2026 10:00:00 GMT</pubDate>
       <category>AI Industry &amp; Policy</category>
       <description>&lt;p&gt;Artificial intelligence is already assisting in targeting and drones are reshaping warfare, fuelling record levels of conflict. The Security Council is weighing these changes, with UN chief António Guterres telling ambassadors that killer robots must have no place in the future.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Failed autonomous weapons negotiations and accelerating AI military deployment signal that geopolitical competition now outpaces governance frameworks, directly affecting enterprise AI supply chain security and regulatory fragmentation.&lt;/p&gt;&lt;p&gt;Source: UN News · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-25.html&quot;&gt;Nov 25, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AppNeta tracked user impact during November Microsoft outage</title>
-      <link>https://networkobservability.broadcom.com/blog/defending-against-ai-driven-disruption</link>
-      <guid isPermaLink="true">https://networkobservability.broadcom.com/blog/defending-against-ai-driven-disruption</guid>
-      <pubDate>Tue, 24 Nov 2026 10:00:00 GMT</pubDate>
-      <category>AIOps &amp; Network Observability</category>
-      <description>&lt;p&gt;AppNeta delivered real-time clarity during the November 2026 Microsoft outage by isolating root causes and user impact through continuous active monitoring and hop-by-hop performance tracking to validate security patches and detect outages faster.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Real-world outage detection capability—validating changes with continuous path monitoring cuts mean time to attribution during widespread cloud disruptions, critical for NOC teams managing hybrid infrastructure.&lt;/p&gt;&lt;p&gt;Source: Broadcom Network Observability Blog · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-24.html&quot;&gt;Nov 24, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AppNeta separated internal faults from upstream failure in Microsoft outage</title>
-      <link>https://networkobservability.broadcom.com/blog/navigating-complex-cloud-ecosystems</link>
-      <guid isPermaLink="true">https://networkobservability.broadcom.com/blog/navigating-complex-cloud-ecosystems</guid>
-      <pubDate>Tue, 24 Nov 2026 10:00:00 GMT</pubDate>
-      <category>AIOps &amp; Network Observability</category>
-      <description>&lt;p&gt;AppNeta isolated the November 2026 Microsoft outage root cause by providing real-time path performance metrics and step-by-step timeline showing how to separate internal network issues from upstream provider failures during widespread cloud service disruption.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Practical outage triage methodology for NOC teams: active path monitoring reveals whether degradation originates inside corporate networks, transit paths, or SaaS vendor infrastructure—reducing MTTA and eliminating cross-team finger-pointing.&lt;/p&gt;&lt;p&gt;Source: Broadcom Network Observability Blog · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-24.html&quot;&gt;Nov 24, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Kentik adds agentic AI that investigates network problems autonomously</title>
-      <link>https://www.networkworld.com/article/4092276/kentik-bolsters-network-observability-platform-with-autonomous-investigation.html</link>
-      <guid isPermaLink="true">https://www.networkworld.com/article/4092276/kentik-bolsters-network-observability-platform-with-autonomous-investigation.html</guid>
-      <pubDate>Tue, 24 Nov 2026 10:00:00 GMT</pubDate>
-      <category>AIOps &amp; Network Observability</category>
-      <description>&lt;p&gt;Kentik launched AI Advisor on November 18 as an agentic AI system that formulates network investigation plans, executes queries across telemetry sources, and presents findings with supporting evidence to automate root cause analysis.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Agentic autonomous network investigation reduces NOC triage time by replacing manual query iteration with AI-driven RCA: system formulates investigation plans, queries data, and validates findings—turning raw telemetry into structured JSON recommendations.&lt;/p&gt;&lt;p&gt;Source: Network World · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-24.html&quot;&gt;Nov 24, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Nscale puts first Vera Rubin NVL72 rack into production</title>
-      <link>https://www.datacenterdynamics.com/en/news/nscale-brings-nvidia-vera-rubin-nvl72-rack-online/</link>
-      <guid isPermaLink="true">https://www.datacenterdynamics.com/en/news/nscale-brings-nvidia-vera-rubin-nvl72-rack-online/</guid>
-      <pubDate>Tue, 24 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Data Center &amp; AI Networking</category>
-      <description>&lt;p&gt;Nscale deployed its first NVIDIA Vera Rubin NVL72 rack-scale system built on Dell PowerEdge XE9812 with factory-integrated liquid-cooled networking via Dell's PowerRack L11, marking the first production deployment of fully factory-validated multi-rack networking and cooling integration.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Factory-integrated networking, cooling, and power validation reduces on-site integration time from weeks to days and eliminates late-stage cabling errors and thermal surprises, accelerating time-to-revenue for neocloud operators scaling to hundreds of racks.&lt;/p&gt;&lt;p&gt;Source: Data Center Dynamics · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-24.html&quot;&gt;Nov 24, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Latent gateway defect and capacity shortfall caused 24-hour Microsoft 365 outage</title>
-      <link>https://www.365fanatic.com/m365-outage-12-november-2026/</link>
-      <guid isPermaLink="true">https://www.365fanatic.com/m365-outage-12-november-2026/</guid>
-      <pubDate>Tue, 24 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Routing &amp; Internet</category>
-      <description>&lt;p&gt;Microsoft released final post-incident report for 12-13 November outage: latent defect in July gateway fix combined with Teams failover logic and 14% capacity shortage caused 24-hour global Exchange and 365 services loss.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Classic infrastructure cascade demonstrates how dormant code defects, failover behavior, and thin capacity margins align to cause global outage. Ops teams should audit gateway failover assumptions and capacity reserves.&lt;/p&gt;&lt;p&gt;Source: 365Fanatic · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-24.html&quot;&gt;Nov 24, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Attackers exploit hard-coded credentials in Cisco Expressway</title>
-      <link>https://cybersecuritynews.com/cisco-expressway-vulnerability-exploited/</link>
-      <guid isPermaLink="true">https://cybersecuritynews.com/cisco-expressway-vulnerability-exploited/</guid>
-      <pubDate>Tue, 24 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Network Security</category>
-      <description>&lt;p&gt;CISA added CVE-2026-76466, a critical CVSS 9.8 vulnerability in Cisco Expressway that allows unauthenticated remote code execution as root, to its Known Exploited Vulnerabilities catalog on November 20, 2026; attackers compromised four devices and attempted lateral movement in a Russian organization.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Expressway sits between internal collaboration systems and the internet, holding trust relationships and credentials that reach well past the device; exploitation enables full UC infrastructure compromise and lateral movement into internal networks.&lt;/p&gt;&lt;p&gt;Source: CISA Known Exploited Vulnerabilities catalog · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-24.html&quot;&gt;Nov 24, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Dante Security launches with $10M to assign owners to AI agents</title>
-      <link>https://app.fundz.net/fundings/dante-security-funding-round-seed-947e3d</link>
-      <guid isPermaLink="true">https://app.fundz.net/fundings/dante-security-funding-round-seed-947e3d</guid>
-      <pubDate>Tue, 24 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Startups &amp; Funding</category>
-      <description>&lt;p&gt;Dante Security emerged from stealth with $10 million in seed funding to develop a platform that assigns human owners to AI agents operating within organizations. The startup develops a platform to establish human accountability for AI agents operating across corporate systems.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; As autonomous agents proliferate across infrastructure and security operations, enforcement of human oversight and agent ownership becomes a critical operational control—now a funded category with dedicated tooling.&lt;/p&gt;&lt;p&gt;Source: Fundz · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-24.html&quot;&gt;Nov 24, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>MCP SDK downloads reach 700 million a month</title>
-      <link>https://blog.modelcontextprotocol.io/posts/mcp-turns-two/</link>
-      <guid isPermaLink="true">https://blog.modelcontextprotocol.io/posts/mcp-turns-two/</guid>
-      <pubDate>Tue, 24 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Agentic AI &amp; MCP</category>
-      <description>&lt;p&gt;The Model Context Protocol reaches its second anniversary with 700+ million monthly SDK downloads as of late November 2026, up from 90 million a year earlier. Major conferences including AGNTCon and MCPCon occurred in September 2026.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; MCP is now the de facto integration layer for agentic AI, natively supported by Anthropic, OpenAI, Google, and Microsoft. Network and operations practitioners need MCP fluency for infrastructure-as-code and agent workflows.&lt;/p&gt;&lt;p&gt;Source: Model Context Protocol Blog · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-24.html&quot;&gt;Nov 24, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>MCP adoption outpaces governance and ownership models</title>
-      <link>https://itbrief.asia/story/addressing-the-infrastructure-gap-when-mcp-goes-mainstream</link>
-      <guid isPermaLink="true">https://itbrief.asia/story/addressing-the-infrastructure-gap-when-mcp-goes-mainstream</guid>
-      <pubDate>Tue, 24 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Agentic AI &amp; MCP</category>
-      <description>&lt;p&gt;Model Context Protocol transitions from emerging technology to embedded operational infrastructure, requiring organizations to establish standards, ownership models, and governance frameworks as adoption spreads across teams.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Infrastructure and operations teams deploying agentic AI must now establish governance frameworks and policy around MCP server discovery, access control, and audit logging—shifting from point solutions to standardized infrastructure practices.&lt;/p&gt;&lt;p&gt;Source: IT Brief Asia · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-24.html&quot;&gt;Nov 24, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Telus drops two Vancouver AI data centre projects</title>
-      <link>https://www.cbc.ca/news/canada/british-columbia/ai-data-centre-telus-vancouver-9.7424536</link>
-      <guid isPermaLink="true">https://www.cbc.ca/news/canada/british-columbia/ai-data-centre-telus-vancouver-9.7424536</guid>
-      <pubDate>Tue, 24 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Telco &amp; Cable AI</category>
-      <description>&lt;p&gt;Telus announced it will no longer co-develop two AI data centres with Westbank in Vancouver and will instead focus on expanding an existing data centre in Kamloops, B.C. The pullout comes amid uncertainty over Telus's future, including a pending C$31 billion takeover proposal from Quebecor.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; For infrastructure engineers: signals telco shifts in AI/compute strategy priorities—consolidated capex focus rather than multi-site expansion, and strategic uncertainty affecting infrastructure deployment planning.&lt;/p&gt;&lt;p&gt;Source: CBC · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-24.html&quot;&gt;Nov 24, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Big US carriers build joint AI threat detection framework</title>
-      <link>https://tech.yahoo.com/cybersecurity/articles/telecom-giants-preparing-era-ai-cyberattacks-204748047.html</link>
-      <guid isPermaLink="true">https://tech.yahoo.com/cybersecurity/articles/telecom-giants-preparing-era-ai-cyberattacks-204748047.html</guid>
-      <pubDate>Tue, 24 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Telco &amp; Cable AI</category>
-      <description>&lt;p&gt;AT&amp;amp;T, Verizon, and Comcast are using AI to coordinate real-time threat detection and response as part of a new joint defense framework. In May 2026, eight major American communications companies announced the formation of the Communications Cybersecurity Information Sharing and Analysis Center (C2 ISAC), with founding members including AT&amp;amp;T, Charter, Comcast, Cox, Lumen Technologies, T-Mobile, Verizon and Zayo.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Network security operations: AI-driven collective defense at machine speed is shifting how telcos respond to coordinated attacks; implications for SOC playbooks, threat data sharing protocols, and automation thresholds across carrier networks.&lt;/p&gt;&lt;p&gt;Source: Yahoo Cybersecurity · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-24.html&quot;&gt;Nov 24, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Hong Kong regulator wants kill switches for banking AI agents</title>
-      <link>https://www.bloomberg.com/professional/insights/regulation/november-2026-global-regulatory-brief-agentic-ai-stablecoins-and-digital-money/</link>
-      <guid isPermaLink="true">https://www.bloomberg.com/professional/insights/regulation/november-2026-global-regulatory-brief-agentic-ai-stablecoins-and-digital-money/</guid>
-      <pubDate>Tue, 24 Nov 2026 10:00:00 GMT</pubDate>
-      <category>AI Industry &amp; Policy</category>
-      <description>&lt;p&gt;The Hong Kong Monetary Authority launched the ART (Accountability, Resilience, and Trust) Framework establishing supervisory expectations for AI adoption and agentic AI workflows in banking. The HKMA will release a discussion paper proposing intent-anchored accountability, an industry registry for material AI agents, and intervention mechanisms such as automated kill switches.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Banks must designate clear business owners for each AI use case and maintain centralized inventories to prevent shadow AI, establishing board-level accountability for AI strategies.&lt;/p&gt;&lt;p&gt;Source: Bloomberg Professional · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-24.html&quot;&gt;Nov 24, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Amazon buys Decart AI optimization stack for $7.5 billion</title>
-      <link>https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/</guid>
-      <pubDate>Tue, 24 Nov 2026 10:00:00 GMT</pubDate>
-      <category>AI Industry &amp; Policy</category>
-      <description>&lt;p&gt;Amazon is acquiring Decart's AI optimization technology and research team for $7.5 billion. Decart's Optimization Stack (DOS) software enables AI models to run efficiently on Nvidia, Amazon, and Google hardware through compiler-level optimization.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; The acquisition strengthens AWS Trainium competitiveness by coupling custom silicon with software optimization, allowing customers to reduce inference costs and latency on non-Nvidia chips.&lt;/p&gt;&lt;p&gt;Source: TechCrunch · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-24.html&quot;&gt;Nov 24, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
