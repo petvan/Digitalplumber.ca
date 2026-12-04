@@ -6,78 +6,158 @@
     <atom:link href="https://digitalplumber.ca/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Daily AI-curated briefing for network engineers, NetDevOps and AIOps practitioners.</description>
     <language>en-ca</language>
-    <lastBuildDate>Fri, 04 Dec 2026 19:01:48 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 22:11:23 GMT</lastBuildDate>
     <item>
-      <title>Nautobot 3.1 adds OS upgrade and operational compliance apps</title>
-      <link>https://networktocode.com/blog/nautobot31/</link>
-      <guid isPermaLink="true">https://networktocode.com/blog/nautobot31/</guid>
-      <pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Network Automation</category>
-      <description>&lt;p&gt;Nautobot 3.1 Enterprise introduces two applications: OS Upgrades automates network operating system upgrades with pre/post-checks, while Operational Compliance allows design and analysis of operational (show) commands. Early deployments reduced upgrade time by 80% while delivering complete compliance audit records.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Closes the gap between source-of-truth intent and operational validation in production upgrades; enables CVE remediation and compliance proof with minimal downtime and complete audit trails.&lt;/p&gt;&lt;p&gt;Source: Network to Code · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-04.html&quot;&gt;Dec 4, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Configuration changes caused 62% of November's major outages</title>
-      <link>https://www.logicmonitor.com/blog/change-risk-recent-outages</link>
-      <guid isPermaLink="true">https://www.logicmonitor.com/blog/change-risk-recent-outages</guid>
-      <pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate>
-      <category>AIOps &amp; Network Observability</category>
-      <description>&lt;p&gt;LogicMonitor analysis of November 2026 outages affecting Microsoft 365, FAA air traffic, AWS, and others reveals 62% of documented outages stem from configuration changes, updates, or maintenance operations. Change risk remains the primary driver of major infrastructure failures.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Outage root-cause patterns inform how NOC teams should prioritize change validation and observability instrumentation around deployment and config workflows.&lt;/p&gt;&lt;p&gt;Source: LogicMonitor · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-04.html&quot;&gt;Dec 4, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Tomahawk 5 shows zero RoCE packet loss in lab tests</title>
-      <link>https://www.broadcom.com/company/news/articles/ai-infrastructure/tomahawk-5-purpose-built-silicon-ai-data-center-power-efficiency</link>
-      <guid isPermaLink="true">https://www.broadcom.com/company/news/articles/ai-infrastructure/tomahawk-5-purpose-built-silicon-ai-data-center-power-efficiency</guid>
+      <title>Samsung demonstrates 4nm co-packaged optics engine for AI data centers</title>
+      <link>https://www.sammobile.com/news/samsung-develops-4nm-optical-engine-ai-data-centers-faster-efficient/</link>
+      <guid isPermaLink="true">https://www.sammobile.com/news/samsung-develops-4nm-optical-engine-ai-data-centers-faster-efficient/</guid>
       <pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate>
       <category>Data Center &amp; AI Networking</category>
-      <description>&lt;p&gt;Independent UNH-IOL testing validates that Broadcom Tomahawk 5 102.4T switches deliver zero packet loss on bidirectional line-rate traffic at RoCE frame sizes (512B–1,024B), eliminating tail-latency spikes in AI fabrics. Competitor switches exhibited 28.7% packet loss at 512B and 6.7% at 1,024B. Tomahawk 5 also cuts 5-year total cost of ownership (power + cooling) versus competing 51.2 Tbps switches.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Provides validated benchmark data showing Tomahawk's packet-loss performance advantage for lossless Ethernet in AI clusters; operationally critical for SREs sizing RoCE fabrics where packet loss directly degrades training job completion time and total cost of ownership.&lt;/p&gt;&lt;p&gt;Source: Broadcom Newsroom · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-04.html&quot;&gt;Dec 4, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;Samsung has demonstrated its first integrated Co-Packaged Optics optical engine, combining electronic, photonic and packaging technologies into one unit. The 4nm-based engine delivers 32Gbps per channel, 224Gbps total bandwidth and 3.85 picojoules per bit.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Samsung will formally present the technology on December 14, 2026, at the International Electron Devices Meeting (IEDM 2026), marking a milestone in co-packaged optics for AI data center switch-to-NIC and switch-to-storage links.&lt;/p&gt;&lt;p&gt;Source: SamMobile · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-04.html&quot;&gt;Dec 4, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>AWS Ops Agent reaches general availability for autonomous operations</title>
-      <link>https://dev.to/aws-builders/aws-reinvent-2026-day-4-sre-lessons-from-inside-aws-operations-3ek</link>
-      <guid isPermaLink="true">https://dev.to/aws-builders/aws-reinvent-2026-day-4-sre-lessons-from-inside-aws-operations-3ek</guid>
+      <title>CISA flags GeoServer and Drupal flaws as actively exploited</title>
+      <link>https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog</link>
+      <guid isPermaLink="true">https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog</guid>
+      <pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Network Security</category>
+      <description>&lt;p&gt;CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog based on evidence of active exploitation, including CVE-2026-120705 (OSGeo GeoServer XML Injection), CVE-2026-129243 (OSGeo GeoServer Incorrect Authorization), and CVE-2026-136716 (Drupal Core Improper Check). CVE-2026-129243 allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations via a request with a prefixed service parameter, while CVE-2026-120705 allows an attacker to read local text files or fetch attacker-specified URLs via a crafted ID parameter.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Infrastructure teams running GeoServer (geospatial data platform) and Drupal need immediate patching; these are unattended-exposure risks affecting data infrastructure and content systems.&lt;/p&gt;&lt;p&gt;Source: CISA · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-04.html&quot;&gt;Dec 4, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>OpenVPN 2.7.10 fixes pre-auth denial of service and root escalation</title>
+      <link>https://mallory.ai/stories/01a23f70-d28d-778a-a5c0-14f7115ccc6a</link>
+      <guid isPermaLink="true">https://mallory.ai/stories/01a23f70-d28d-778a-a5c0-14f7115ccc6a</guid>
+      <pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Network Security</category>
+      <description>&lt;p&gt;The OpenVPN project released version 2.7.10 on December 2 to address three separate vulnerabilities: CVE-2026-142094 allows malformed UDP traffic to crash servers under specific access conditions, CVE-2026-135412 affects builds using Mbed TLS where oversized certificate serial numbers consume CPU resources before authentication, and CVE-2026-142125 potentially enables privilege escalation including root access on non-Windows systems.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Organizations running OpenVPN on remote-access and site-to-site infrastructure must patch immediately; pre-authentication DoS and privilege escalation threaten VPN availability and gateway compromise.&lt;/p&gt;&lt;p&gt;Source: OpenVPN Project · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-04.html&quot;&gt;Dec 4, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Megaport to acquire Aryaka Networks for $84 million</title>
+      <link>https://www.sdxcentral.com/news/megaport-adds-sase-in-84m-acquisition-of-aryaka-networks/</link>
+      <guid isPermaLink="true">https://www.sdxcentral.com/news/megaport-adds-sase-in-84m-acquisition-of-aryaka-networks/</guid>
+      <pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Startups &amp; Funding</category>
+      <description>&lt;p&gt;Megaport agreed to acquire SASE vendor Aryaka Networks for up to $84 million, combining Aryaka's unified SASE platform with Megaport's automated NaaS to deliver integrated networking and security from branch to cloud. The deal closes in December 2026.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Consolidates SD-WAN and SASE capabilities into a single NaaS platform, reducing operational complexity for teams managing edge and cloud connectivity together.&lt;/p&gt;&lt;p&gt;Source: SDxCentral · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-04.html&quot;&gt;Dec 4, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cambium Networks names Rishi Mehta enterprise product and technology chief</title>
+      <link>https://www.cambiumnetworks.com/blog/cambium-networks-appoints-rishi-mehta-as-chief-product-and-technology-officer-for-enterprise/</link>
+      <guid isPermaLink="true">https://www.cambiumnetworks.com/blog/cambium-networks-appoints-rishi-mehta-as-chief-product-and-technology-officer-for-enterprise/</guid>
+      <pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate>
+      <category>People Moves</category>
+      <description>&lt;p&gt;Cambium Networks appointed Rishi Mehta as Chief Product and Technology Officer for Enterprise, bringing 20+ years of networking product and engineering leadership from roles at Ruckus Wireless, Verizon's Private 5G division, and CEO tenure at NewGen DW.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; CPTO appointment signals focus on separating product and technology strategy for Cambium's enterprise portfolio amid competitive Wi-Fi, switching, and edge networking markets.&lt;/p&gt;&lt;p&gt;Source: Cambium Networks · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-04.html&quot;&gt;Dec 4, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ConnectWise names Prakash Talreja chief technology officer</title>
+      <link>https://industryanalysts.com/connectwise-appoints-prakash-talreja-as-chief-technology-officer/</link>
+      <guid isPermaLink="true">https://industryanalysts.com/connectwise-appoints-prakash-talreja-as-chief-technology-officer/</guid>
+      <pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate>
+      <category>People Moves</category>
+      <description>&lt;p&gt;ConnectWise announced that Prakash Talreja will become Chief Technology Officer effective January 1, 2027, while David Raissipour departs at year-end. The move separates technology and product leadership as ConnectWise advances its Asio platform and agentic automation capabilities.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; CTO succession at an MSP software leader signals organizational restructuring to isolate engineering execution from product strategy during rapid AI and automation feature expansion.&lt;/p&gt;&lt;p&gt;Source: ConnectWise · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-04.html&quot;&gt;Dec 4, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Honeycomb makes Goal and Personal Agents generally available for SREs</title>
+      <link>https://runtimewire.com/article/honeycomb-s-ai-sre-agents-now-keep-working-after-the-alert-clears</link>
+      <guid isPermaLink="true">https://runtimewire.com/article/honeycomb-s-ai-sre-agents-now-keep-working-after-the-alert-clears</guid>
       <pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate>
       <category>Agentic AI &amp; MCP</category>
-      <description>&lt;p&gt;AWS Ops Agent (renamed from DevOps Agent) became generally available on December 2, 2026, alongside Claude Managed Agents for Amazon Bedrock in preview. Both represent frontier agents designed for autonomous infrastructure operations with human oversight.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Provides concrete agent-as-operations-teammate patterns and cost models ($0.0083/agent-second) that practitioners can benchmark against; shows hyperscaler commitment to governed agentic operations at scale.&lt;/p&gt;&lt;p&gt;Source: DEV Community · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-04.html&quot;&gt;Dec 4, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;Honeycomb made Goal Agents and Personal Agents generally available on December 1st, 2026, with Goal Agents moving from early access to Pro and Enterprise, while Personal Agents reach every Honeycomb user through Slack and MCP. Goal Agents run release checks, instrumentation audits and alert investigations in the background, with findings linked to traces and agent-hour pricing.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Agents use high-cardinality traces, can add context through MCP connectors, and link findings to supporting queries, traces, or deploys, making MCP a core bridge for SRE agents accessing production systems.&lt;/p&gt;&lt;p&gt;Source: RuntimeWire, Honeycomb · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-04.html&quot;&gt;Dec 4, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Agentic NetOps keeps deterministic workflows under human supervision</title>
-      <link>https://www.itential.com/resource/guide/the-rise-of-netdevops-the-shift-left-for-networking/</link>
-      <guid isPermaLink="true">https://www.itential.com/resource/guide/the-rise-of-netdevops-the-shift-left-for-networking/</guid>
+      <title>Coforge launches seven-stage lifecycle platform for enterprise AI agents</title>
+      <link>https://www.cxodigitalpulse.com/coforge-launches-platform-to-govern-enterprise-ai-agents-from-development-to-live-operations/</link>
+      <guid isPermaLink="true">https://www.cxodigitalpulse.com/coforge-launches-platform-to-govern-enterprise-ai-agents-from-development-to-live-operations/</guid>
       <pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate>
       <category>Agentic AI &amp; MCP</category>
-      <description>&lt;p&gt;Agentic NetOps builds on NetDevOps discipline by adding AI agents that reason about operational goals, plan actions, and adapt to changing conditions—while deterministic workflows execute changes with validation, approvals, and audit controls. The governed model keeps humans supervising execution, not performing it.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Clarifies the operational shift from NetDevOps tooling to agentic workflows; practitioners need to understand that governance (approvals, rollback, audit) is mandatory, not optional, for production autonomous network operations.&lt;/p&gt;&lt;p&gt;Source: Itential · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-04.html&quot;&gt;Dec 4, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;Coforge Limited launched its Agent Development Lifecycle (ADLC) platform on December 2, 2026, addressing governance challenges through a seven-stage lifecycle spanning intake, specification, design, build, validation, release and live operation. The Agent Playground uses scenario-based evaluations on real work to identify drift, hallucinations and policy breaches before deployment.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Each stage requires a completed artifact, a named owner and a cleared governance gate before advancing, with agents remaining advisory until they prove performance against human operators and gain rollback controls. This operationalizes agent governance end-to-end for infrastructure and operations teams scaling agents.&lt;/p&gt;&lt;p&gt;Source: CXO Digital Pulse, Coforge · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-04.html&quot;&gt;Dec 4, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Bell and Nokia run AI-RAN 5G call on live network</title>
-      <link>https://www.telecomtv.com/content/ai/bell-and-nokia-bring-ai-powered-network-technology-to-bells-commercial-5g-network-56806/</link>
-      <guid isPermaLink="true">https://www.telecomtv.com/content/ai/bell-and-nokia-bring-ai-powered-network-technology-to-bells-commercial-5g-network-56806/</guid>
+      <title>AWS previews Ops Agent for network troubleshooting</title>
+      <link>https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-AWS-ops-agent-for-networking-preview/</link>
+      <guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-AWS-ops-agent-for-networking-preview/</guid>
+      <pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Agentic AI &amp; MCP</category>
+      <description>&lt;p&gt;AWS announces the preview of AWS Ops Agent for networking, a networking specialist in AWS Ops Agent that helps troubleshoot connectivity, strengthen network security, and improve network resiliency across all accounts and Regions. It applies AWS networking runbooks and best practices learned from real AWS networking incidents, builds a topology of your network ahead of time to answer faster, and uses automated reasoning to verify paths rather than infer them.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; It quickly gives accurate, verified answers to networking questions at the scale of your entire network, so teams can resolve issues faster and prevent future ones. This is agentic NetOps for infrastructure operators: real topology-aware reasoning for multi-account/multi-region environments, not generic LLM queries.&lt;/p&gt;&lt;p&gt;Source: AWS What's New · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-04.html&quot;&gt;Dec 4, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>MCP core spec goes stateless and moves Tasks to extensions</title>
+      <link>https://dev.to/agentiknet/the-real-map-of-mcp-extensions-4-december-2026-5agd</link>
+      <guid isPermaLink="true">https://dev.to/agentiknet/the-real-map-of-mcp-extensions-4-december-2026-5agd</guid>
+      <pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Agentic AI &amp; MCP</category>
+      <description>&lt;p&gt;The MCP spec repo checked on December 4, 2026 shows the 2026-07-28 core spec made MCP stateless (each request carries its own context, no server session), with protocol sessions and Mcp-Session-Id removed. MCP Apps is the only stable extension; Tasks landed as experimental and moved out of core.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; The shift to stateless MCP and removal of server session state changes deployment patterns for agents using infrastructure MCP servers. Stateless requests over HTTP simplify distributed deployments but require different context passing for agents in NetOps and SRE.&lt;/p&gt;&lt;p&gt;Source: DEV Community, MCP Specification · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-04.html&quot;&gt;Dec 4, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Verizon finds 44 percent of consumers still prefer human agents</title>
+      <link>https://diginomica.com/cx-human-and-machine-balancing-act-how-verizon-business-comes-conclusion</link>
+      <guid isPermaLink="true">https://diginomica.com/cx-human-and-machine-balancing-act-how-verizon-business-comes-conclusion</guid>
       <pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate>
       <category>Telco &amp; Cable AI</category>
-      <description>&lt;p&gt;Bell and Nokia completed a 5G call using Nokia AI-RAN technology and NVIDIA accelerated computing on Bell's commercial network, marking the first production deployment of AI-RAN on a live customer-serving network. The technology integrates AI directly into the radio network, creating a programmable platform that continuously improves.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; The move places AI tools on a live, customer-serving network rather than keeping them in lab or pilot environments, signaling that production AI-RAN deployment is moving from vendor roadmaps to operational reality for tier-1 operators.&lt;/p&gt;&lt;p&gt;Source: TelecomTV · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-04.html&quot;&gt;Dec 4, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;Verizon's 2026 CX Annual Insights report examines agentic AI adoption in customer experience, finding that agentic AI could enable significant gains in automation efficiency while revealing that 44% of consumers still prefer human agents. The report maps the tension between AI-driven automation and customer expectations for human touch in support interactions.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Agentic AI could yield significant efficiency gains, but operators must design smooth human-agent transitions and maintain contextual persistence across escalations.&lt;/p&gt;&lt;p&gt;Source: Diginomica · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-04.html&quot;&gt;Dec 4, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Anthropic delays next Claude model by six weeks</title>
-      <link>https://cryptobriefing.com/anthropic-delays-ai-training-encryption-concerns/</link>
-      <guid isPermaLink="true">https://cryptobriefing.com/anthropic-delays-ai-training-encryption-concerns/</guid>
+      <title>Nokia reports AI-driven attacks outpacing telco incident containment</title>
+      <link>https://www.telecomstechnews.com/news/ai-driven-cyberattacks-expose-gaps-in-telecom-network-security/</link>
+      <guid isPermaLink="true">https://www.telecomstechnews.com/news/ai-driven-cyberattacks-expose-gaps-in-telecom-network-security/</guid>
+      <pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Telco &amp; Cable AI</category>
+      <description>&lt;p&gt;Nokia's 2026 Threat Intelligence Report documents autonomous AI-driven cyberattacks and reveals AI-assisted vulnerability research accelerated CVE discovery to 102,479 records by November 22, 2026—2.4x the prior year. Nearly 60% of surveyed telco operators needed at least a week to contain incidents.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; 49% of telcos identify patch, configuration and firmware management for legacy and edge systems as their weakest security control. Operators must treat AI-based threat detection as a core capability, not a tool, and patch response times are now measured against machine-speed attacks.&lt;/p&gt;&lt;p&gt;Source: TelecomsTechNews · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-04.html&quot;&gt;Dec 4, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Telco security platforms push past DNS filtering into AI detection</title>
+      <link>https://theartofcto.com/industry-outlook/2026-w49-telecoms-industry-outlook</link>
+      <guid isPermaLink="true">https://theartofcto.com/industry-outlook/2026-w49-telecoms-industry-outlook</guid>
+      <pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Telco &amp; Cable AI</category>
+      <description>&lt;p&gt;Telco security platforms are moving beyond DNS filtering into AI-driven threat detection; Cujo AI, backed by Comcast and Charter, reports blocking 2.1 million fake shopping threats in under three months, reinforcing the role of connectivity providers as security partners for smaller enterprises. The outlook recommends operators start structured evaluation of AI in RAN and telco-cloud, with hard targets for spectral efficiency, energy savings, and automation of optimization tasks.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Telcos are moving beyond connectivity into AI-powered security as a competitive differentiation for SMEs; infrastructure decisions must account for GPU-accelerated RAN options and embedding AI security controls as first-class products rather than bolt-ons.&lt;/p&gt;&lt;p&gt;Source: The Art of CTO · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-04.html&quot;&gt;Dec 4, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>RFC 10086 defines adaptive subscriptions to YANG notifications</title>
+      <link>https://www.rfc-editor.org/rfc/rfc10086.txt</link>
+      <guid isPermaLink="true">https://www.rfc-editor.org/rfc/rfc10086.txt</guid>
+      <pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Research, Standards &amp; Industry</category>
+      <description>&lt;p&gt;RFC 10086 specifies mechanisms for YANG clients to adaptively subscribe to notifications from servers, reducing telemetry load through dynamic subscription parameters. This standardizes dynamic filtering and reporting interval configuration for subscription-based streaming telemetry.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Enables operators to reduce telemetry volumes by adapting subscription parameters in real-time, lowering bandwidth and processing costs in large-scale observability deployments.&lt;/p&gt;&lt;p&gt;Source: IETF · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-04.html&quot;&gt;Dec 4, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>RFC 10083 publishes YANG model for automatic multicast tunneling</title>
+      <link>https://www.rfc-editor.org/rfc/rfc10083.txt</link>
+      <guid isPermaLink="true">https://www.rfc-editor.org/rfc/rfc10083.txt</guid>
+      <pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Research, Standards &amp; Industry</category>
+      <description>&lt;p&gt;RFC 10083 defines a YANG data model for configuring and monitoring Automatic Multicast Tunneling (AMT), a protocol for delivering multicast traffic across IPv4-only and IPv6-only networks. The model covers relay and gateway configuration, state monitoring, and statistics.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Provides standardized operational telemetry and configuration for AMT deployments, enabling programmatic network-wide multicast tunneling management across heterogeneous network domains.&lt;/p&gt;&lt;p&gt;Source: IETF · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-04.html&quot;&gt;Dec 4, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Researchers propose unified remote lifecycle management for eBPF programs</title>
+      <link>https://arxiv.org/abs/2612.05843</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.05843</guid>
+      <pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Research, Standards &amp; Industry</category>
+      <description>&lt;p&gt;Paper presents a unified framework for remote lifecycle management of eBPF network programs in cloud systems, addressing fragmentation of tool-specific deployment interfaces. Proposes standardized APIs and telemetry for eBPF program deployment, monitoring, and lifecycle control.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Addresses operational friction in managing distributed eBPF programs across cloud infrastructure; relevant to NetDevOps automation and observability at scale.&lt;/p&gt;&lt;p&gt;Source: arXiv · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-04.html&quot;&gt;Dec 4, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Anthropic delays Claude pretraining after post-quantum cryptography discovery</title>
+      <link>https://buildez.ai/blog/ai-new-model-december-2026-breakthroughs</link>
+      <guid isPermaLink="true">https://buildez.ai/blog/ai-new-model-december-2026-breakthroughs</guid>
       <pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate>
       <category>AI Model Providers</category>
-      <description>&lt;p&gt;Anthropic announced it would delay pretraining its next frontier model by at least six weeks, pushing the start from November 2026 to January 2027. The company released research focused on lattice-based cryptography, with unreleased versions of Claude identifying theoretical weaknesses in mathematical problems underpinning encryption designed to withstand attacks from future quantum computers.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Anthropic introduced a 14-day wait period after training a frontier model before that model can be used for research aimed at advancing AI capabilities, signaling a shift in industry approach to governance and responsible capability scaling that may influence broader infrastructure security practices and AI governance frameworks.&lt;/p&gt;&lt;p&gt;Source: Cryptography Briefing · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-04.html&quot;&gt;Dec 4, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;Anthropic announced on December 1, 2026, a six-week delay in pretraining its next frontier Claude model, prioritizing security enhancements after discovering an algorithm that could break post-quantum cryptography standards. The delay signals a strategic shift toward security-first development practices in the frontier model race.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Organizations relying on Claude's roadmap should expect delayed access to next-generation capabilities; teams planning post-quantum migration timelines need visibility into industry-wide cryptographic vulnerabilities being discovered at scale.&lt;/p&gt;&lt;p&gt;Source: Aiweekly.co (via buildez.ai) · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-04.html&quot;&gt;Dec 4, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>EU AI Act synthetic content marking deadline takes effect</title>
-      <link>https://shadowaipolicy.com/blog/ai-policy-news-december-3-2026</link>
-      <guid isPermaLink="true">https://shadowaipolicy.com/blog/ai-policy-news-december-3-2026</guid>
+      <title>F5 buys Zenity for $700 million to govern AI agents</title>
+      <link>https://www.bankinfosecurity.com/f5-targets-ai-agent-governance-700m-zenity-acquisition-a-33614</link>
+      <guid isPermaLink="true">https://www.bankinfosecurity.com/f5-targets-ai-agent-governance-700m-zenity-acquisition-a-33614</guid>
       <pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate>
       <category>AI Industry &amp; Policy</category>
-      <description>&lt;p&gt;On December 2, 2026, the EU AI Act's new bans on AI that generates nonconsensual sexual imagery or child sexual abuse material started to apply, and providers of generative AI systems already on the EU market before August 2, 2026 hit their deadline to mark AI-generated output under Article 50(2). New Article 111(4) gives providers of AI systems that generate synthetic audio, image, video or text and were placed on the market before August 2, 2026 until December 2, 2026 to comply with Article 50(2), the AI Act's rule on marking AI-generated output.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; If you sell a generative AI feature to EU users, the Article 50(2) marking deadline passed on December 2, 2026, so confirm your output is marked. Compliance failures expose vendors to enforcement action by EU regulators.&lt;/p&gt;&lt;p&gt;Source: shadowaipolicy.com · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-04.html&quot;&gt;Dec 4, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;F5 plans to purchase New York-based startup Zenity for $700 million to combine behavioral analysis of AI agent intent with real-time enforcement across applications. The acquisition marks enterprise consolidation around agent governance as autonomous systems move from pilot to production.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Agent governance is becoming a mandatory operational control; this acquisition signals that security vendors are bundling intent-analysis into platform offerings for enterprise enforcement and compliance.&lt;/p&gt;&lt;p&gt;Source: BankInfoSecurity · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-04.html&quot;&gt;Dec 4, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Approval-based controls fall short for action-taking AI agents</title>
-      <link>https://www.fastcompany.com/91650087/ai-agents-changed-the-rules-of-enterprise-trust</link>
-      <guid isPermaLink="true">https://www.fastcompany.com/91650087/ai-agents-changed-the-rules-of-enterprise-trust</guid>
+      <title>NVIDIA acquires Hugging Face for $12.93 billion</title>
+      <link>https://www.globenewswire.com/news-release/2026/12/04/3415509/0/en/ai-adoption-reaches-inflection-point-as-global-investment-surpasses-4-trillion-threshold.html</link>
+      <guid isPermaLink="true">https://www.globenewswire.com/news-release/2026/12/04/3415509/0/en/ai-adoption-reaches-inflection-point-as-global-investment-surpasses-4-trillion-threshold.html</guid>
       <pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate>
       <category>AI Industry &amp; Policy</category>
-      <description>&lt;p&gt;AI agents are evolving from generating answers to taking action, demanding a new approach to enterprise governance. Most organizations evaluate AI systems before they're deployed, but enterprises are confronting a challenge as agents gain autonomy: establishing reliable evidence of what those agents did.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; As autonomous AI agents move from policy-based sandbox testing into production with real data access and decision rights, traditional pre-deployment approval workflows are insufficient—enterprises need runtime monitoring, auditability, and isolation mechanisms to track and constrain agent actions.&lt;/p&gt;&lt;p&gt;Source: Fast Company · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-04.html&quot;&gt;Dec 4, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;NVIDIA's $12.93 billion acquisition of Hugging Face and $20 billion licensing of Groq's real-time inference technology signal consolidation at infrastructure layers. Cognition AI raised $3 billion at $78 billion valuation, with Devin agent commanding venture multiples approaching public-company territory.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Major vertical integration by NVIDIA into model distribution and inference, combined with extreme valuations for specialized agents, shows capital flowing to full-stack AI stacks and reshaping competitive dynamics for infrastructure operators and inference platforms.&lt;/p&gt;&lt;p&gt;Source: Globe Newswire / Emergent · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-04.html&quot;&gt;Dec 4, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Unimus 2.10 adds native MCP server for AI agents</title>
