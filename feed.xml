@@ -6,7 +6,79 @@
     <atom:link href="https://digitalplumber.ca/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Daily AI-curated briefing for network engineers, NetDevOps and AIOps practitioners.</description>
     <language>en-ca</language>
-    <lastBuildDate>Thu, 03 Dec 2026 12:34:48 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 19:01:48 GMT</lastBuildDate>
+    <item>
+      <title>Nautobot 3.1 adds OS upgrade and operational compliance apps</title>
+      <link>https://networktocode.com/blog/nautobot31/</link>
+      <guid isPermaLink="true">https://networktocode.com/blog/nautobot31/</guid>
+      <pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Network Automation</category>
+      <description>&lt;p&gt;Nautobot 3.1 Enterprise introduces two applications: OS Upgrades automates network operating system upgrades with pre/post-checks, while Operational Compliance allows design and analysis of operational (show) commands. Early deployments reduced upgrade time by 80% while delivering complete compliance audit records.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Closes the gap between source-of-truth intent and operational validation in production upgrades; enables CVE remediation and compliance proof with minimal downtime and complete audit trails.&lt;/p&gt;&lt;p&gt;Source: Network to Code · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-04.html&quot;&gt;Dec 4, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Configuration changes caused 62% of November's major outages</title>
+      <link>https://www.logicmonitor.com/blog/change-risk-recent-outages</link>
+      <guid isPermaLink="true">https://www.logicmonitor.com/blog/change-risk-recent-outages</guid>
+      <pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate>
+      <category>AIOps &amp; Network Observability</category>
+      <description>&lt;p&gt;LogicMonitor analysis of November 2026 outages affecting Microsoft 365, FAA air traffic, AWS, and others reveals 62% of documented outages stem from configuration changes, updates, or maintenance operations. Change risk remains the primary driver of major infrastructure failures.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Outage root-cause patterns inform how NOC teams should prioritize change validation and observability instrumentation around deployment and config workflows.&lt;/p&gt;&lt;p&gt;Source: LogicMonitor · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-04.html&quot;&gt;Dec 4, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Tomahawk 5 shows zero RoCE packet loss in lab tests</title>
+      <link>https://www.broadcom.com/company/news/articles/ai-infrastructure/tomahawk-5-purpose-built-silicon-ai-data-center-power-efficiency</link>
+      <guid isPermaLink="true">https://www.broadcom.com/company/news/articles/ai-infrastructure/tomahawk-5-purpose-built-silicon-ai-data-center-power-efficiency</guid>
+      <pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Data Center &amp; AI Networking</category>
+      <description>&lt;p&gt;Independent UNH-IOL testing validates that Broadcom Tomahawk 5 102.4T switches deliver zero packet loss on bidirectional line-rate traffic at RoCE frame sizes (512B–1,024B), eliminating tail-latency spikes in AI fabrics. Competitor switches exhibited 28.7% packet loss at 512B and 6.7% at 1,024B. Tomahawk 5 also cuts 5-year total cost of ownership (power + cooling) versus competing 51.2 Tbps switches.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Provides validated benchmark data showing Tomahawk's packet-loss performance advantage for lossless Ethernet in AI clusters; operationally critical for SREs sizing RoCE fabrics where packet loss directly degrades training job completion time and total cost of ownership.&lt;/p&gt;&lt;p&gt;Source: Broadcom Newsroom · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-04.html&quot;&gt;Dec 4, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AWS Ops Agent reaches general availability for autonomous operations</title>
+      <link>https://dev.to/aws-builders/aws-reinvent-2026-day-4-sre-lessons-from-inside-aws-operations-3ek</link>
+      <guid isPermaLink="true">https://dev.to/aws-builders/aws-reinvent-2026-day-4-sre-lessons-from-inside-aws-operations-3ek</guid>
+      <pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Agentic AI &amp; MCP</category>
+      <description>&lt;p&gt;AWS Ops Agent (renamed from DevOps Agent) became generally available on December 2, 2026, alongside Claude Managed Agents for Amazon Bedrock in preview. Both represent frontier agents designed for autonomous infrastructure operations with human oversight.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Provides concrete agent-as-operations-teammate patterns and cost models ($0.0083/agent-second) that practitioners can benchmark against; shows hyperscaler commitment to governed agentic operations at scale.&lt;/p&gt;&lt;p&gt;Source: DEV Community · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-04.html&quot;&gt;Dec 4, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Agentic NetOps keeps deterministic workflows under human supervision</title>
+      <link>https://www.itential.com/resource/guide/the-rise-of-netdevops-the-shift-left-for-networking/</link>
+      <guid isPermaLink="true">https://www.itential.com/resource/guide/the-rise-of-netdevops-the-shift-left-for-networking/</guid>
+      <pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Agentic AI &amp; MCP</category>
+      <description>&lt;p&gt;Agentic NetOps builds on NetDevOps discipline by adding AI agents that reason about operational goals, plan actions, and adapt to changing conditions—while deterministic workflows execute changes with validation, approvals, and audit controls. The governed model keeps humans supervising execution, not performing it.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Clarifies the operational shift from NetDevOps tooling to agentic workflows; practitioners need to understand that governance (approvals, rollback, audit) is mandatory, not optional, for production autonomous network operations.&lt;/p&gt;&lt;p&gt;Source: Itential · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-04.html&quot;&gt;Dec 4, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Bell and Nokia run AI-RAN 5G call on live network</title>
+      <link>https://www.telecomtv.com/content/ai/bell-and-nokia-bring-ai-powered-network-technology-to-bells-commercial-5g-network-56806/</link>
+      <guid isPermaLink="true">https://www.telecomtv.com/content/ai/bell-and-nokia-bring-ai-powered-network-technology-to-bells-commercial-5g-network-56806/</guid>
+      <pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Telco &amp; Cable AI</category>
+      <description>&lt;p&gt;Bell and Nokia completed a 5G call using Nokia AI-RAN technology and NVIDIA accelerated computing on Bell's commercial network, marking the first production deployment of AI-RAN on a live customer-serving network. The technology integrates AI directly into the radio network, creating a programmable platform that continuously improves.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; The move places AI tools on a live, customer-serving network rather than keeping them in lab or pilot environments, signaling that production AI-RAN deployment is moving from vendor roadmaps to operational reality for tier-1 operators.&lt;/p&gt;&lt;p&gt;Source: TelecomTV · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-04.html&quot;&gt;Dec 4, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Anthropic delays next Claude model by six weeks</title>
+      <link>https://cryptobriefing.com/anthropic-delays-ai-training-encryption-concerns/</link>
+      <guid isPermaLink="true">https://cryptobriefing.com/anthropic-delays-ai-training-encryption-concerns/</guid>
+      <pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate>
+      <category>AI Model Providers</category>
+      <description>&lt;p&gt;Anthropic announced it would delay pretraining its next frontier model by at least six weeks, pushing the start from November 2026 to January 2027. The company released research focused on lattice-based cryptography, with unreleased versions of Claude identifying theoretical weaknesses in mathematical problems underpinning encryption designed to withstand attacks from future quantum computers.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Anthropic introduced a 14-day wait period after training a frontier model before that model can be used for research aimed at advancing AI capabilities, signaling a shift in industry approach to governance and responsible capability scaling that may influence broader infrastructure security practices and AI governance frameworks.&lt;/p&gt;&lt;p&gt;Source: Cryptography Briefing · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-04.html&quot;&gt;Dec 4, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>EU AI Act synthetic content marking deadline takes effect</title>
+      <link>https://shadowaipolicy.com/blog/ai-policy-news-december-3-2026</link>
+      <guid isPermaLink="true">https://shadowaipolicy.com/blog/ai-policy-news-december-3-2026</guid>
+      <pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate>
+      <category>AI Industry &amp; Policy</category>
+      <description>&lt;p&gt;On December 2, 2026, the EU AI Act's new bans on AI that generates nonconsensual sexual imagery or child sexual abuse material started to apply, and providers of generative AI systems already on the EU market before August 2, 2026 hit their deadline to mark AI-generated output under Article 50(2). New Article 111(4) gives providers of AI systems that generate synthetic audio, image, video or text and were placed on the market before August 2, 2026 until December 2, 2026 to comply with Article 50(2), the AI Act's rule on marking AI-generated output.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; If you sell a generative AI feature to EU users, the Article 50(2) marking deadline passed on December 2, 2026, so confirm your output is marked. Compliance failures expose vendors to enforcement action by EU regulators.&lt;/p&gt;&lt;p&gt;Source: shadowaipolicy.com · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-04.html&quot;&gt;Dec 4, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Approval-based controls fall short for action-taking AI agents</title>
+      <link>https://www.fastcompany.com/91650087/ai-agents-changed-the-rules-of-enterprise-trust</link>
+      <guid isPermaLink="true">https://www.fastcompany.com/91650087/ai-agents-changed-the-rules-of-enterprise-trust</guid>
+      <pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate>
+      <category>AI Industry &amp; Policy</category>
+      <description>&lt;p&gt;AI agents are evolving from generating answers to taking action, demanding a new approach to enterprise governance. Most organizations evaluate AI systems before they're deployed, but enterprises are confronting a challenge as agents gain autonomy: establishing reliable evidence of what those agents did.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; As autonomous AI agents move from policy-based sandbox testing into production with real data access and decision rights, traditional pre-deployment approval workflows are insufficient—enterprises need runtime monitoring, auditability, and isolation mechanisms to track and constrain agent actions.&lt;/p&gt;&lt;p&gt;Source: Fast Company · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-04.html&quot;&gt;Dec 4, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Unimus 2.10 adds native MCP server for AI agents</title>
       <link>https://blog.unimus.net/introducing-native-mcp-support-for-ai-agents/</link>
@@ -566,86 +638,6 @@
       <pubDate>Sat, 28 Nov 2026 10:00:00 GMT</pubDate>
       <category>AI Industry &amp; Policy</category>
       <description>&lt;p&gt;Nearly half of enterprise AI runs outside governance frameworks as adoption accelerates. Protocols like Model Context Protocol standardized in 13 months, but governance structures lag significantly behind deployment rates.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Enterprise risk and compliance teams face a widening gap between shadow AI usage and organizational controls—critical for infrastructure teams building guardrails and policy enforcement mechanisms.&lt;/p&gt;&lt;p&gt;Source: HackerNoon · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-28.html&quot;&gt;Nov 28, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CISA flags exploited Mitel, Juniper and Xen Orchestra flaws</title>
-      <link>https://www.it-connect.tech/cisa-flags-10-exploited-flaws-in-danfoss-mitel-juniper-and-xen-orchestra/</link>
-      <guid isPermaLink="true">https://www.it-connect.tech/cisa-flags-10-exploited-flaws-in-danfoss-mitel-juniper-and-xen-orchestra/</guid>
-      <pubDate>Fri, 27 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Network Security</category>
-      <description>&lt;p&gt;CISA added 10 flaws to its Known Exploited Vulnerabilities (KEV) Catalog on November 25, 2026, citing evidence of active exploitation. Five affect Mitel MiCollab's AWV conference component with CVSS scores up to 10.0 (OS command injection), plus critical flaws in HPE Juniper Session Smart and Vates Xen Orchestra.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Remediation deadline is November 28, 2026 for eight vulnerabilities, requiring emergency patching of Mitel, Juniper, and Vates infrastructure within days.&lt;/p&gt;&lt;p&gt;Source: IT-Connect / CISA · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-27.html&quot;&gt;Nov 27, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ExtraHop users report 12x faster wire-level root-cause analysis</title>
-      <link>https://nhimg.org/articles/agentic-nocs-use-wire-level-ai-to-speed-root-cause-analysis</link>
-      <guid isPermaLink="true">https://nhimg.org/articles/agentic-nocs-use-wire-level-ai-to-speed-root-cause-analysis</guid>
-      <pubDate>Fri, 27 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Agentic AI &amp; MCP</category>
-      <description>&lt;p&gt;AI-driven network operations can query wire-level telemetry, trace dependencies across L2 to L7, and produce evidence-backed root-cause verdicts in seconds. ExtraHop customers have validated a 12x improvement in network troubleshooting speed using the ExtraHop MCP Server and AI skills, transforming multi-hour investigations into one-hour fixes.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Machine-speed investigation changes the control problem from alert handling to governed decision rights, approved remediation, and verifiable context. This operationalizes agentic NOCs by anchoring agent decisions in structured telemetry rather than dashboards.&lt;/p&gt;&lt;p&gt;Source: NHI Mgmt Group (independent analysis of ExtraHop) · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-27.html&quot;&gt;Nov 27, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Itential MCP server exposes 56 governed automation tools to LLMs</title>
-      <link>https://github.com/itential/itential-mcp</link>
-      <guid isPermaLink="true">https://github.com/itential/itential-mcp</guid>
-      <pubDate>Fri, 27 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Agentic AI &amp; MCP</category>
-      <description>&lt;p&gt;The Itential MCP Server provides comprehensive tools for connecting LLMs to Itential Platform, enabling AI assistants to manage network automations, orchestrate workflows, monitor platform health, and perform advanced network operations. The server includes 56+ automation tools across 10 tag categories, supports stdio, SSE, and HTTP transports.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Itential's MCP server provides governance around AI-triggered production changes; the server launched in May 2025 with 65+ governed tools, allowing agents to drive real infrastructure automation while maintaining compliance and audit trails.&lt;/p&gt;&lt;p&gt;Source: Itential and NetPilot · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-27.html&quot;&gt;Nov 27, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>T-Mobile tests AI-RAN economics with Nokia, Nvidia and Ericsson</title>
-      <link>https://www.telecomstechnews.com/news/t-mobile-ai-ran-deployment-economics-6g/</link>
-      <guid isPermaLink="true">https://www.telecomstechnews.com/news/t-mobile-ai-ran-deployment-economics-6g/</guid>
-      <pubDate>Fri, 27 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Telco &amp; Cable AI</category>
-      <description>&lt;p&gt;T-Mobile is testing AI-RAN architectures to assess deployment costs and improve 5G performance, working with Nokia and Nvidia on GPU-based infrastructure while testing AI software on Ericsson's existing RAN hardware. Laboratory tests recorded 10–15% uplink throughput improvements using AI-based channel estimation.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; RAN engineers need field validation data on AI performance gains and must evaluate mixed-vendor AI-RAN strategies. This establishes ROI thresholds for AI-RAN rollout decisions.&lt;/p&gt;&lt;p&gt;Source: Telecoms Tech News · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-27.html&quot;&gt;Nov 27, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI demand pushes fiber capacity into metro edges, not hubs</title>
-      <link>https://www.itpro.com/artificial-intelligence/how-ai-is-affecting-network-infrastructure</link>
-      <guid isPermaLink="true">https://www.itpro.com/artificial-intelligence/how-ai-is-affecting-network-infrastructure</guid>
-      <pubDate>Fri, 27 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Telco &amp; Cable AI</category>
-      <description>&lt;p&gt;AI demand has materially changed network infrastructure requirements and is reshaping where operators deploy fiber and edge capacity. Rather than consolidating into mega-hubs, AI workloads drive expansion across metro areas, with London seeing 91% of incremental capacity in Greater London rather than Central London.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Network operators and facility planners must shift capex strategy toward dense metro fiber and distributed edge compute rather than core-centric architectures. This directly impacts interconnection strategy and intra-metro latency design.&lt;/p&gt;&lt;p&gt;Source: ITPro · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-27.html&quot;&gt;Nov 27, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IETF last call extends BGP OTC checks to route-server clients</title>
-      <link>https://freenode.net/digest/1081</link>
-      <guid isPermaLink="true">https://freenode.net/digest/1081</guid>
-      <pubDate>Fri, 27 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Research, Standards &amp; Industry</category>
-      <description>&lt;p&gt;IETF IDR working group entered last call (Nov 20–Dec 4, 2026) on draft-ietf-idr-otc-rs-verification, a minor update to RFC 9234 that extends Only-to-Customer (OTC) BGP attribute verification to route-server clients to prevent route leaks.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Extends route-leak detection to route-server topologies; implementations already exist with positive community support, reducing deployment friction for operators running route servers.&lt;/p&gt;&lt;p&gt;Source: IETF Datatracker / freenode digest · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-27.html&quot;&gt;Nov 27, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IETF revisits operator network management requirements 20 years on</title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-nmop-rfc3535-20years-later/</link>
-      <guid isPermaLink="true">https://datatracker.ietf.org/doc/draft-ietf-nmop-rfc3535-20years-later/</guid>
-      <pubDate>Fri, 27 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Research, Standards &amp; Industry</category>
-      <description>&lt;p&gt;IETF NMOP working group published draft-ietf-nmop-rfc3535-20years-later-06 on November 20, 2026, revisiting operator requirements for network management protocols and data models two decades after RFC 3535, identifying gaps in IETF solutions and new requirements.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Provides authoritative guidance on what IETF network management standards still lack and where new work is needed; directly shapes priorities for NETCONF, YANG, and management API standardization that operators depend on.&lt;/p&gt;&lt;p&gt;Source: IETF Datatracker · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-27.html&quot;&gt;Nov 27, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>OpenAI merges ChatGPT and Codex into one usage meter</title>
-      <link>https://dev.to/hiroki-ii-ai/ai-daily-digest-november-26-2026-one-meter-for-chatgpt-and-codex-cognition-doubles-down-europe-2j0o</link>
-      <guid isPermaLink="true">https://dev.to/hiroki-ii-ai/ai-daily-digest-november-26-2026-one-meter-for-chatgpt-and-codex-cognition-doubles-down-europe-2j0o</guid>
-      <pubDate>Fri, 27 Nov 2026 10:00:00 GMT</pubDate>
-      <category>AI Model Providers</category>
-      <description>&lt;p&gt;OpenAI is merging ChatGPT and Codex into a single usage meter; Cognition released SWE-2.1 on November 24, the new coding model behind Devin, with vendor-reported benchmarks roughly doubling the previous generation.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; API consolidation simplifies billing and usage tracking for practitioners; improved coding model performance affects DevOps automation and infrastructure-as-code tooling capabilities.&lt;/p&gt;&lt;p&gt;Source: DEV Community · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-27.html&quot;&gt;Nov 27, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>FCC clears SpaceX to launch million-satellite AI constellation</title>
-      <link>https://riorundown.substack.com/p/ai-news-nov-27-2026-ai-infrastructure</link>
-      <guid isPermaLink="true">https://riorundown.substack.com/p/ai-news-nov-27-2026-ai-infrastructure</guid>
-      <pubDate>Fri, 27 Nov 2026 10:00:00 GMT</pubDate>
-      <category>AI Industry &amp; Policy</category>
-      <description>&lt;p&gt;The FCC authorized SpaceX to deploy one million satellites for a space-based AI data center constellation named Starmind to process AI workloads using solar energy. Google announced AI agents must access Workspace tools via new secure interfaces starting February 2027 with built-in permission checks and data loss prevention, replacing traditional REST APIs.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Space-based AI infrastructure addresses energy constraints but faces feasibility and debris concerns; mandatory secure APIs shift how autonomous agents interact with enterprise systems, enforcing governance at the platform level.&lt;/p&gt;&lt;p&gt;Source: Rio Rundown · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-27.html&quot;&gt;Nov 27, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>US export rules on remote AI access halt Nvidia shipments</title>
-      <link>https://www.weforum.org/stories/artificial-intelligence/us-china-ai-competition-superintelligence-geopolitics</link>
-      <guid isPermaLink="true">https://www.weforum.org/stories/artificial-intelligence/us-china-ai-competition-superintelligence-geopolitics</guid>
-      <pubDate>Fri, 27 Nov 2026 10:00:00 GMT</pubDate>
-      <category>AI Industry &amp; Policy</category>
-      <description>&lt;p&gt;In November 2026, the US issued new export rules addressing remote access to American AI technology through third-country data centers, triggering Nvidia to suspend chip shipments to Southeast Asia. Nvidia established a board-level National Security and Export Control Oversight Committee, signaling how geopolitical competition is restructuring AI infrastructure access and company governance.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Export controls and enforcement now target infrastructure access patterns, not just chips; enterprises and cloud providers with cross-border operations face compliance complexity as AI compute becomes a national security asset with bilateral negotiation replacing tiered rules.&lt;/p&gt;&lt;p&gt;Source: The Neuron &amp;amp; WeForum · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-27.html&quot;&gt;Nov 27, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
