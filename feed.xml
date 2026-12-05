@@ -6,7 +6,127 @@
     <atom:link href="https://digitalplumber.ca/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Daily AI-curated briefing for network engineers, NetDevOps and AIOps practitioners.</description>
     <language>en-ca</language>
-    <lastBuildDate>Fri, 04 Dec 2026 22:11:23 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 12:14:56 GMT</lastBuildDate>
+    <item>
+      <title>Datadog makes autonomous infrastructure remediation generally available in Bits AI</title>
+      <link>https://www.datadoghq.com/blog/bits-ai-autonomous-ops/</link>
+      <guid isPermaLink="true">https://www.datadoghq.com/blog/bits-ai-autonomous-ops/</guid>
+      <pubDate>Sat, 05 Dec 2026 10:00:00 GMT</pubDate>
+      <category>AIOps &amp; Network Observability</category>
+      <description>&lt;p&gt;Datadog released Bits Autonomous Operations, now generally available in Bits AI, to detect, investigate, and remediate infrastructure issues within team-defined guardrails. As of December 2026, an average Bits investigation takes two minutes and costs $2.50, down from $25 a year earlier.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; For infrastructure and NOC teams, autonomous investigation and remediation at $2.50 per incident enables broader alert coverage and faster MTTR without expanding headcount.&lt;/p&gt;&lt;p&gt;Source: Datadog Blog · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-05.html&quot;&gt;Dec 5, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Nscale delays IPO as AI data centre funding tightens</title>
+      <link>https://www.gurufocus.com/news/9239608/nscale-delays-ipo-to-next-year-as-ai-data-center-funding-pressure-hits-coreweave-crwv-and-nebius-nbis</link>
+      <guid isPermaLink="true">https://www.gurufocus.com/news/9239608/nscale-delays-ipo-to-next-year-as-ai-data-center-funding-pressure-hits-coreweave-crwv-and-nebius-nbis</guid>
+      <pubDate>Sat, 05 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Data Center &amp; AI Networking</category>
+      <description>&lt;p&gt;On December 04, 2026, reports emerged that UK cloud provider Nscale has postponed its initial public offering until next year, a development that bears on the broader AI infrastructure trade and on CoreWeave Inc. Nscale needs to raise at least $30 billion through debt and equity to complete a data center for its largest customer, and Anthropic has said it could terminate a six-year, $44.6 billion contract for the Monarch campus in West Virginia if funding or launch milestones slip.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Nscale's IPO delay signals growing investor skepticism about neocloud capex models and raises execution risk for large-scale GPU clusters dependent on external funding. For infrastructure operators planning multi-year deployments with these providers, cash-flow pressure translates to potential delays in fabric rollout, optics delivery, and networking hardware availability.&lt;/p&gt;&lt;p&gt;Source: GuruFocus News · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-05.html&quot;&gt;Dec 5, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>US ban on peering with AS9002 unsettles European IXPs</title>
+      <link>https://www.submarinenetworks.com/en/nv/insights/retn-sues-us-gbp-ban</link>
+      <guid isPermaLink="true">https://www.submarinenetworks.com/en/nv/insights/retn-sues-us-gbp-ban</guid>
+      <pubDate>Sat, 05 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Routing &amp; Internet</category>
+      <description>&lt;p&gt;U.S. Commerce Department actions have triggered concern over operational disruption among global BGP and peering coordinators; prohibiting U.S.-incorporated Tier-1 transit providers and hyperscalers from peering with AS9002 anywhere globally introduces severe compliance ambiguity at major European and Asian IXPs (such as DE-CIX, LINX, and Equinix).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Operators at multi-national IXPs must immediately review BGP session policies and peering agreements to understand compliance obligations under new geographic scope restrictions affecting settlement-free peering.&lt;/p&gt;&lt;p&gt;Source: Submarine Networks · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-05.html&quot;&gt;Dec 5, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>New BCP warns against carrying RPKI validation states in BGP</title>
+      <link>https://www.rfc-editor.org/info/rfc10102/</link>
+      <guid isPermaLink="true">https://www.rfc-editor.org/info/rfc10102/</guid>
+      <pubDate>Sat, 05 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Routing &amp; Internet</category>
+      <description>&lt;p&gt;RFC 10102 (BCP 250), published November 2026, provides guidance to avoid carrying RPKI-derived validation states in BGP Path Attributes across EBGP sessions. The guidance applies to ROA, ASPA, and future RPKI-based validation mechanics.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Network operators using RPKI/ASPA validation must not encode validation results into BGP communities; this RFC clarifies correct architecture to reduce memory pressure, avoid unnecessary route flaps, and prevent cascading failures across BGP neighbors.&lt;/p&gt;&lt;p&gt;Source: RFC Editor · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-05.html&quot;&gt;Dec 5, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Ubuntu patches nine OpenSSL flaws across three LTS releases</title>
+      <link>https://ubuntu.com/security/notices/USN-9466-1</link>
+      <guid isPermaLink="true">https://ubuntu.com/security/notices/USN-9466-1</guid>
+      <pubDate>Sat, 05 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Network Security</category>
+      <description>&lt;p&gt;Ubuntu USN-9466-1 fixes nine OpenSSL vulnerabilities including CVE-2026-107493 (memory safety leading to RCE/DoS), CVE-2026-124709 (stream state DoS), and CVE-2026-84786 (certificate/TLSA processing DoS). Six issues affect Ubuntu 26.04 LTS; two enable authentication/verification bypass; two leak sensitive information.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Infrastructure teams must patch OpenSSL across all LTS releases immediately—memory-safety flaws and authentication bypasses affect TLS handshakes, certificate validation, and encrypted connections enterprise-wide.&lt;/p&gt;&lt;p&gt;Source: Canonical/Ubuntu Security · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-05.html&quot;&gt;Dec 5, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>OpenSSL discloses ECH bypass and AES-SIV forgery flaws</title>
+      <link>https://openssl-library.org/news/vulnerabilities/</link>
+      <guid isPermaLink="true">https://openssl-library.org/news/vulnerabilities/</guid>
+      <pubDate>Sat, 05 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Network Security</category>
+      <description>&lt;p&gt;OpenSSL released CVE-2026-120665 (ECH server name verification bypass after HelloRetryRequest), CVE-2026-120666 (AES-SIV silently ignores authenticated data, enabling AAD forgery), and CVE-2026-120667 on 1 December 2026. Additional flaws include CVE-2026-123780 and others affecting certificate processing and authenticated encryption.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Cryptographic flaws in OpenSSL—especially in encryption modes (AES-SIV) and TLS extensions (ECH)—require immediate inventory and patching of any network appliances, proxies, or services using affected OpenSSL versions; AES-SIV forgery breaks message authentication guarantees.&lt;/p&gt;&lt;p&gt;Source: OpenSSL Project · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-05.html&quot;&gt;Dec 5, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Aikido Security raises $370M for self-healing cloud infrastructure</title>
+      <link>https://www.otpp.com/en-ca/about-us/news-and-insights/2026/aikido-security-raises-370m-series-c-funding/</link>
+      <guid isPermaLink="true">https://www.otpp.com/en-ca/about-us/news-and-insights/2026/aikido-security-raises-370m-series-c-funding/</guid>
+      <pubDate>Sat, 05 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Startups &amp; Funding</category>
+      <description>&lt;p&gt;Aikido Security raised $370 million in Series C funding at a $4 billion valuation in a pre-emptive round led by existing investor PSG Equity, quadrupling Aikido's valuation since its DST Global-led Series B earlier this year. New funding will advance Aikido's work on self-securing software and extend it to self-healing cloud infrastructure.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Aikido is expanding autonomous vulnerability remediation across cloud and endpoint security as AI accelerates both attack sophistication and exploit speed, requiring security operations teams to shift from alert volume to remediation velocity.&lt;/p&gt;&lt;p&gt;Source: Ontario Teachers' Pension Plan · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-05.html&quot;&gt;Dec 5, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Infinigence AI raises $70M for enterprise AI compute platform</title>
+      <link>https://www.caproasia.com/2026/12/05/china-ai-computing-power-infrastructure-startup-infinigence-ai-stops-hong-kong-ipo-plan-following-chief-of-china-shanghai-community-party-chen-jining-investigated-for-corruption-including-investments-made-by-shanghai-future-industries-fund-planned-hong-kong-ipo-in-2027-1h-current-valuation-at-2-1-billion-co-founded-in-2023-by-xia-lixue/</link>
+      <guid isPermaLink="true">https://www.caproasia.com/2026/12/05/china-ai-computing-power-infrastructure-startup-infinigence-ai-stops-hong-kong-ipo-plan-following-chief-of-china-shanghai-community-party-chen-jining-investigated-for-corruption-including-investments-made-by-shanghai-future-industries-fund-planned-hong-kong-ipo-in-2027-1h-current-valuation-at-2-1-billion-co-founded-in-2023-by-xia-lixue/</guid>
+      <pubDate>Sat, 05 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Startups &amp; Funding</category>
+      <description>&lt;p&gt;China AI computing power infrastructure startup Infinigence AI raised $70 million (CNY 500 million) in Series A+ funding on November 30. Infinigence AI serves a more enterprise-focused infrastructure need and raised a ~$320M Series C in October 2026, building heterogeneous compute capacity for model training and inference.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Infinigence demonstrates sustained momentum in Asia-Pacific AI infrastructure as enterprises seek regionally resilient alternatives to US-centric cloud model serving, with two major funding rounds (Series A+, Series C) within 11 months signaling strong enterprise demand for sovereign AI capacity.&lt;/p&gt;&lt;p&gt;Source: CaproAsia · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-05.html&quot;&gt;Dec 5, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Groq names former Google Cloud infrastructure chief as CEO</title>
+      <link>https://datacentremagazine.com/news/groq-appoints-ex-google-cloud-gm-sachin-gupta-as-ceo</link>
+      <guid isPermaLink="true">https://datacentremagazine.com/news/groq-appoints-ex-google-cloud-gm-sachin-gupta-as-ceo</guid>
+      <pubDate>Sat, 05 Dec 2026 10:00:00 GMT</pubDate>
+      <category>People Moves</category>
+      <description>&lt;p&gt;Groq appointed Sachin Gupta as CEO effective immediately. Gupta was VP and GM of Google Cloud's Infrastructure and Solutions Group, overseeing networking, storage, and cloud services reliability for the hyperscaler.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Leadership change at an AI infrastructure company signals infrastructure expertise prioritized for scaling edge-deployed AI inference capacity across data centres.&lt;/p&gt;&lt;p&gt;Source: Data Centre Magazine · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-05.html&quot;&gt;Dec 5, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AWS renames DevOps Agent and previews Claude managed agents</title>
+      <link>https://dev.to/aws-builders/aws-reinvent-2026-day-4-sre-lessons-from-inside-aws-operations-3ek</link>
+      <guid isPermaLink="true">https://dev.to/aws-builders/aws-reinvent-2026-day-4-sre-lessons-from-inside-aws-operations-3ek</guid>
+      <pubDate>Sat, 05 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Agentic AI &amp; MCP</category>
+      <description>&lt;p&gt;AWS DevOps Agent became AWS Ops Agent on December 2, 2026, and Claude Managed Agents for Amazon Bedrock entered preview the same day, described as agent-driven operational models where operations agents investigate and propose first with human approval for fixes.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Major shift from advisory AIOps to agentic operations—AWS is rebranding DevOps Agent to Ops Agent and running Anthropic Claude agents as managed service, signaling hyperscaler commitment to production agent autonomy.&lt;/p&gt;&lt;p&gt;Source: DEV Community · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-05.html&quot;&gt;Dec 5, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>BlueCat adds agent-to-agent workflows to its DDI platform</title>
+      <link>https://finance.yahoo.com/technology/ai/articles/bluecat-turns-25-building-authoritative-150000482.html</link>
+      <guid isPermaLink="true">https://finance.yahoo.com/technology/ai/articles/bluecat-turns-25-building-authoritative-150000482.html</guid>
+      <pubDate>Sat, 05 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Agentic AI &amp; MCP</category>
+      <description>&lt;p&gt;BlueCat positioned its DDI and network intelligence foundation as enabling agentic network operations, allowing teams to orchestrate agent-to-agent workflows and add advanced agentic capabilities to custom workflows.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; DDI and network context (DNS, DHCP, IP address management) become the data foundation for agent orchestration—demonstrates where agentic NetOps sits in the stack below application-level automation.&lt;/p&gt;&lt;p&gt;Source: Yahoo Finance · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-05.html&quot;&gt;Dec 5, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>HPE brings Marvis agentic remediation actions to the data centre</title>
+      <link>https://finance.yahoo.com/technology/ai/articles/hpe-accelerates-secure-self-driving-093000803.html</link>
+      <guid isPermaLink="true">https://finance.yahoo.com/technology/ai/articles/hpe-accelerates-secure-self-driving-093000803.html</guid>
+      <pubDate>Sat, 05 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Agentic AI &amp; MCP</category>
+      <description>&lt;p&gt;HPE announced native HPE Marvis agentic actions in the data center including dynamic packet capture, automated remediation for unstable interfaces, faulty optics and cabling mismatches, switch crash analysis, and AI-powered identification of application performance issues.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Major networking vendor shipping specific autonomous actions in production—packet capture and optics diagnosis without human initiation signals shift from recommendation engines to true autonomous remediation at scale.&lt;/p&gt;&lt;p&gt;Source: Yahoo Finance · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-05.html&quot;&gt;Dec 5, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>IETF publishes Quality of Outcome network assessment framework</title>
+      <link>https://datatracker.ietf.org/doc/html/rfc10084</link>
+      <guid isPermaLink="true">https://datatracker.ietf.org/doc/html/rfc10084</guid>
+      <pubDate>Sat, 05 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Research, Standards &amp; Industry</category>
+      <description>&lt;p&gt;The IETF published RFC 10084, an Informational RFC defining Quality of Outcome (QoO), a network quality assessment framework that evaluates measured network conditions against application-specific performance requirements. QoO enables operators and application developers to align network metrics like throughput, latency percentiles, and packet loss with actual application needs.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Provides operators and app developers a standardized framework to translate network performance metrics into meaningful quality scores, improving troubleshooting and SLA discussions with customers.&lt;/p&gt;&lt;p&gt;Source: IETF · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-05.html&quot;&gt;Dec 5, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Google launches Gemini 4 Live with 0.39 second response</title>
+      <link>https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/</link>
+      <guid isPermaLink="true">https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/</guid>
+      <pubDate>Sat, 05 Dec 2026 10:00:00 GMT</pubDate>
+      <category>AI Model Providers</category>
+      <description>&lt;p&gt;Google is launching two new real-time audio models, Gemini 4 Live and Gemini 4 Live Translate. Gemini 4 Live starts responding in 0.39 seconds, more than three times faster than its predecessor, and Gemini 4 Live Translate starts translating in under two seconds across 70+ languages.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Gemini 4 Live cuts first-audio latency from 1.18 seconds on Gemini 3.8 Live to 0.39 seconds, and scores 79.6% on Tau Voice v2 in high-thinking mode, up from 65.1%—a significant reduction in time-to-first-token that affects real-time SLA requirements for voice agents and conversational interfaces at scale.&lt;/p&gt;&lt;p&gt;Source: The Decoder · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-05.html&quot;&gt;Dec 5, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>House subcommittee eyes FTC Section 5 for AI enforcement</title>
+      <link>https://iapp.org/news/a/us-house-subcommittee-weighs-ai-policy-options-amid-growing-cyber-incidents</link>
+      <guid isPermaLink="true">https://iapp.org/news/a/us-house-subcommittee-weighs-ai-policy-options-amid-growing-cyber-incidents</guid>
+      <pubDate>Sat, 05 Dec 2026 10:00:00 GMT</pubDate>
+      <category>AI Industry &amp; Policy</category>
+      <description>&lt;p&gt;On December 2, the U.S. House Committee on Oversight and Government Reform Subcommittee on Cybersecurity, Information Technology, and Government Innovation explored which federal legislation and potential rules may provide appropriate AI enforcement mechanisms to tackle growing AI-driven cyber threats. The FTC's Section 5 enforcement authority was highlighted as the most effective tool available, allowing the agency to investigate AI developers' cybersecurity practices.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; In the absence of comprehensive US federal AI law, FTC enforcement through Section 5 is becoming the de facto regulatory mechanism for AI security—meaning cybersecurity practices in AI development will face scrutiny as unfair business practices.&lt;/p&gt;&lt;p&gt;Source: IAPP (International Association of Privacy Professionals) · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-05.html&quot;&gt;Dec 5, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Samsung demonstrates 4nm co-packaged optics engine for AI data centers</title>
       <link>https://www.sammobile.com/news/samsung-develops-4nm-optical-engine-ai-data-centers-faster-efficient/</link>
@@ -606,118 +726,6 @@
       <pubDate>Sun, 29 Nov 2026 10:00:00 GMT</pubDate>
       <category>AI Industry &amp; Policy</category>
       <description>&lt;p&gt;AI companies captured more than 90% of year-over-year venture funding increase in Q3 2026. Total Q3 funding fell 25% from Q2's $212 billion, with AI's $50 billion share of $55 billion increase driving capital concentration.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Defense technology and fusion energy drawing capital alongside AI signals broader hard-tech shift—affecting your infrastructure spending roadmaps and competitive positioning as capital concentration intensifies.&lt;/p&gt;&lt;p&gt;Source: We Are The Frontier · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-29.html&quot;&gt;Nov 29, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>NetBox ships MCP server updates with new OpenAPI specs</title>
-      <link>https://github.com/netboxlabs/netbox-mcp-server/pull/220</link>
-      <guid isPermaLink="true">https://github.com/netboxlabs/netbox-mcp-server/pull/220</guid>
-      <pubDate>Sat, 28 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Network Automation</category>
-      <description>&lt;p&gt;NetBox Labs released MCP server v1.3.0 (Nov 20) and community variant v1.4.0 (Nov 28) with updated OpenAPI specs (4.7.5 and 4.7.6), improved dependency management (FastMCP 4, httpx2), and support for 2026-07-28 MCP protocol over HTTP and stdio.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Official NetBox MCP server now exposes 129 core object types with modern protocol support, enabling AI agents to query and understand network intent stored in NetBox without manual schema adaptation.&lt;/p&gt;&lt;p&gt;Source: NetBox Labs GitHub · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-28.html&quot;&gt;Nov 28, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>NOCs shift toward agentic, predictive operating models</title>
-      <link>https://www.forbes.com/councils/forbestechcouncil/2026/11/23/from-reactive-to-cognitive-rethinking-the-noc-around-the-scorecard/</link>
-      <guid isPermaLink="true">https://www.forbes.com/councils/forbestechcouncil/2026/11/23/from-reactive-to-cognitive-rethinking-the-noc-around-the-scorecard/</guid>
-      <pubDate>Sat, 28 Nov 2026 10:00:00 GMT</pubDate>
-      <category>AIOps &amp; Network Observability</category>
-      <description>&lt;p&gt;NOCs are transitioning from reactive to proactive to predictive/cognitive operations models. Agentic workers and bot-driven automation are replacing manual coordination across infrastructure, cloud, SaaS, and digital experience layers.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Network ops teams must shift from alert-centric to outcome-driven workflows; agentic AIOps requires grounded operational ontologies, not just vector databases, to execute safely at scale.&lt;/p&gt;&lt;p&gt;Source: Forbes · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-28.html&quot;&gt;Nov 28, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CoreWeave deploys petabit-scale global AI backbone network</title>
-      <link>https://www.storagenewsletter.com/2026/11/24/coreweave-builds-the-first-global-backbone-network-purpose-built-for-ai/</link>
-      <guid isPermaLink="true">https://www.storagenewsletter.com/2026/11/24/coreweave-builds-the-first-global-backbone-network-purpose-built-for-ai/</guid>
-      <pubDate>Sat, 28 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Data Center &amp; AI Networking</category>
-      <description>&lt;p&gt;CoreWeave announced deployment of a global backbone network purpose-built for AI, with internal data center fabric engineered for high GPU utilization. The backbone and data center fabric operate as one AI network with non-blocking, multi-plane architecture where every leaf has full uplink capacity to sustain line rate.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; CoreWeave's backend network uses both RoCE and InfiniBand in a two-tier, multi-plane, multi-rail system designed to scale to 120,000+ GPUs in a single fabric, enabling neocloud operators to serve geographically distributed AI workloads with unified networking.&lt;/p&gt;&lt;p&gt;Source: StorageNewsletter · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-28.html&quot;&gt;Nov 28, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Broadcom Tomahawk 6 co-packaged optics cut optical power 70%</title>
-      <link>https://www.vlsi.kr/en/broadcom-tomahawk-6-spec-en/</link>
-      <guid isPermaLink="true">https://www.vlsi.kr/en/broadcom-tomahawk-6-spec-en/</guid>
-      <pubDate>Sat, 28 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Data Center &amp; AI Networking</category>
-      <description>&lt;p&gt;Broadcom Tomahawk 6 Davisson (BCM78919) integrates 16 optical engines at 6.4 Tb/s each onto the same package as the switch die, delivering 102.4 Tb/s with co-packaged optics that consume 70% less power than pluggable solutions. This is the third-generation CPO variant supporting 64 x 1.6TbE port configurations.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Co-packaged optics move the optical engine onto the switch silicon, reducing power per bit—critical as 1.6T per-port speeds require power-efficient designs; network architects must plan fabric topology around CPO's lower power budget and density advantages.&lt;/p&gt;&lt;p&gt;Source: VLSI.kr · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-28.html&quot;&gt;Nov 28, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>BGP route forgery hijacks bitcoin mining traffic worldwide</title>
-      <link>https://en.cryptonomist.ch/2026/11/26/bitcoin-mining-hijacking-attack/</link>
-      <guid isPermaLink="true">https://en.cryptonomist.ch/2026/11/26/bitcoin-mining-hijacking-attack/</guid>
-      <pubDate>Sat, 28 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Routing &amp; Internet</category>
-      <description>&lt;p&gt;Braiins disclosed forged BGP announcements redirecting 0.6 to 1.9 exahashes per second across 1,050 to 1,600 mining sites per episode. Attacks exploited unencrypted Stratum V1 pool connections with 19 episodes in Latin America (Nov 7-12) and four in Europe (Nov 20).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Networks enforcing RPKI validation rejected the forged routes; operations teams must mandate BGP security (RPKI ROV) and ensure mining infrastructure uses encrypted, certificate-validated pool connections or Stratum V2.&lt;/p&gt;&lt;p&gt;Source: Braiins; multiple crypto news outlets · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-28.html&quot;&gt;Nov 28, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Pakistan restores SEA-ME-WE 5 cable after 11-day fault</title>
-      <link>https://www.dawn.com/news/2047668/pta-says-submarine-cable-fault-fixed-internet-services-return-to-normal</link>
-      <guid isPermaLink="true">https://www.dawn.com/news/2047668/pta-says-submarine-cable-fault-fixed-internet-services-return-to-normal</guid>
-      <pubDate>Sat, 28 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Routing &amp; Internet</category>
-      <description>&lt;p&gt;On November 28, PTA announced restoration of the SEA-ME-WE 5 submarine cable system following repair of a fault approximately 11 kilometers from Pakistan's coast, coordinated between Transworld Associates and the SMW5 consortium. This was the second disruption on the same cable in 2026.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Submarine cable faults create multi-day outages affecting regional routing diversity and capacity. Operations teams should validate traffic engineering and failover paths to alternative international links and monitor cable fault announcements.&lt;/p&gt;&lt;p&gt;Source: Pakistan Telecommunication Authority (PTA); local news outlets · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-28.html&quot;&gt;Nov 28, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Attackers chain PAN-OS flaws for root on exposed firewalls</title>
-      <link>https://www.paloaltonetworks.com/security-advisories</link>
-      <guid isPermaLink="true">https://www.paloaltonetworks.com/security-advisories</guid>
-      <pubDate>Sat, 28 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Network Security</category>
-      <description>&lt;p&gt;Palo Alto Networks confirmed in advisory PAN-SA-2026-0015 on November 25 that CVE-2026-46300 (Fragnesia), a Linux kernel privilege escalation flaw, is being exploited in the wild against internet-exposed PAN-OS management interfaces. Attackers chain PHP2Shell for initial RCE with Fragnesia to escalate to root.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Every observed attack targeted management interfaces exposed to the internet; root compromise of a perimeter firewall enables attackers to traverse into internal networks and exfiltrate data or deploy backdoors with full system privileges.&lt;/p&gt;&lt;p&gt;Source: Palo Alto Networks Security Advisory / BleepingComputer · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-28.html&quot;&gt;Nov 28, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CrowdStrike to buy Zscaler for $43.9 billion</title>
-      <link>https://americanbazaaronline.com/2026/11/27/jay-chaudhry-zscaler-crowdstrike-acquisition-493274</link>
-      <guid isPermaLink="true">https://americanbazaaronline.com/2026/11/27/jay-chaudhry-zscaler-crowdstrike-acquisition-493274</guid>
-      <pubDate>Sat, 28 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Startups &amp; Funding</category>
-      <description>&lt;p&gt;CrowdStrike agreed to acquire Zscaler for $43.9B in an all-stock deal, the largest cybersecurity acquisition ever, while simultaneously acquiring Fiddler AI and Dreadnode to cover AI agent observability and pre-deployment testing.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Infrastructure teams now face consolidation of zero-trust network architecture with agent-aware security under one vendor; simultaneous AI security acquisitions signal emerging category of agent identity, access control, monitoring, and runtime protection as operational requirements.&lt;/p&gt;&lt;p&gt;Source: American Bazaar Online · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-28.html&quot;&gt;Nov 28, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Nvidia reinstates Jensen Huang as chief executive</title>
-      <link>https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-CEO-Transition/</link>
-      <guid isPermaLink="true">https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-CEO-Transition/</guid>
-      <pubDate>Sat, 28 Nov 2026 10:00:00 GMT</pubDate>
-      <category>People Moves</category>
-      <description>&lt;p&gt;NVIDIA's board voted unanimously to reinstate Jensen Huang as President and CEO effective immediately on November 23, 2026, after the board was satisfied with his candor and ability to lead. Huang had resigned on November 11, with CFO Colette Kress serving as interim CEO.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; The board, having received input from senior U.S. government levels, confirmed Huang's reinstatement poses no national security risk, avoiding sustained operational disruption at a critical time for AI chip infrastructure.&lt;/p&gt;&lt;p&gt;Source: NVIDIA official press release / SEC filing · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-28.html&quot;&gt;Nov 28, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>MCP goes stateless and adopts six-month release cycle</title>
-      <link>https://apilama.com/2026/11/26/mcp-is-growing-up-still-no-map</link>
-      <guid isPermaLink="true">https://apilama.com/2026/11/26/mcp-is-growing-up-still-no-map</guid>
-      <pubDate>Sat, 28 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Agentic AI &amp; MCP</category>
-      <description>&lt;p&gt;MCP maintainers finalized stateless protocol architecture (removing session tracking, moving identity and capabilities to message headers) and established a predictable six-month release cycle with frozen dates. This aligns MCP's request model with Anthropic's Claude Messages API and treats MCP as production infrastructure.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Infrastructure teams can now plan MCP upgrades predictably (releases last Tuesday of March and September); stateless design reduces session management overhead and aligns with microservices patterns already familiar to NetOps operators.&lt;/p&gt;&lt;p&gt;Source: APILama · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-28.html&quot;&gt;Nov 28, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Claude agents drove Anthropic's Rust rewrite without outage</title>
-      <link>https://www.unite.ai/anthropic-details-claude-assisted-rust-migration-of-messages-api/</link>
-      <guid isPermaLink="true">https://www.unite.ai/anthropic-details-claude-assisted-rust-migration-of-messages-api/</guid>
-      <pubDate>Sat, 28 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Agentic AI &amp; MCP</category>
-      <description>&lt;p&gt;Anthropic reported on November 25, 2026 that Claude agents coordinated the Python-to-Rust migration of its Messages API without outage or feature freeze. Per-request CPU and memory use fell approximately 70% and 80% respectively; median response time for first token fell 20% for Claude Code customers.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Demonstrates agentic orchestration patterns (coordinator agent, worker agents in sandboxes, shared audit channels, human shipping decisions) directly applicable to network infrastructure changes where agents propose but humans approve.&lt;/p&gt;&lt;p&gt;Source: Unite.ai · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-28.html&quot;&gt;Nov 28, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Telkomsel wins TM Forum awards for autonomous network work</title>
-      <link>https://selular.id/2026/11/telkomsel-perkuat-jaringan-otonom-ai-demi-layanan-lebih-cepat-dan-stabil</link>
-      <guid isPermaLink="true">https://selular.id/2026/11/telkomsel-perkuat-jaringan-otonom-ai-demi-layanan-lebih-cepat-dan-stabil</guid>
-      <pubDate>Sat, 28 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Telco &amp; Cable AI</category>
-      <description>&lt;p&gt;Telkomsel won two TM Forum Innovation Awards for Autonomous Network Level 4 development, focusing on agentic AI for network performance optimization with high security. The project emphasizes end-user quality perception over raw automation metrics.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Demonstrates agentic AI moving into production at scale; prioritizes user QoE measurement over raw loop closure—a practical constraint operations teams must design for.&lt;/p&gt;&lt;p&gt;Source: Selular.ID · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-28.html&quot;&gt;Nov 28, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI labs flood every pricing tier as Anthropic lists</title>
-      <link>https://tooldirectory.ai/blog/ai-tools-news-november-2026</link>
-      <guid isPermaLink="true">https://tooldirectory.ai/blog/ai-tools-news-november-2026</guid>
-      <pubDate>Sat, 28 Nov 2026 10:00:00 GMT</pubDate>
-      <category>AI Model Providers</category>
-      <description>&lt;p&gt;November 2026 saw major AI labs fill every pricing tier simultaneously, with Anthropic, OpenAI, Google, Meta, Microsoft and Alibaba releasing new models. Anthropic went public on Nasdaq November 19 at $380B valuation with $14B annual run-rate revenue.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Claude Fable 5.2 and GPT-6.2 Astra now compete at identical $8/$40 pricing, forcing teams to evaluate frontier models on capability parity rather than cost differentiation.&lt;/p&gt;&lt;p&gt;Source: tooldirectory.ai · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-28.html&quot;&gt;Nov 28, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Half of enterprise AI runs outside governance frameworks</title>
-      <link>https://hackernoon.com/enterprises-are-scaling-ai-faster-than-they-can-control-it</link>
-      <guid isPermaLink="true">https://hackernoon.com/enterprises-are-scaling-ai-faster-than-they-can-control-it</guid>
-      <pubDate>Sat, 28 Nov 2026 10:00:00 GMT</pubDate>
-      <category>AI Industry &amp; Policy</category>
-      <description>&lt;p&gt;Nearly half of enterprise AI runs outside governance frameworks as adoption accelerates. Protocols like Model Context Protocol standardized in 13 months, but governance structures lag significantly behind deployment rates.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Enterprise risk and compliance teams face a widening gap between shadow AI usage and organizational controls—critical for infrastructure teams building guardrails and policy enforcement mechanisms.&lt;/p&gt;&lt;p&gt;Source: HackerNoon · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-28.html&quot;&gt;Nov 28, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
