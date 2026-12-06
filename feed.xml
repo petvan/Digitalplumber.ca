@@ -6,7 +6,111 @@
     <atom:link href="https://digitalplumber.ca/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Daily AI-curated briefing for network engineers, NetDevOps and AIOps practitioners.</description>
     <language>en-ca</language>
-    <lastBuildDate>Sat, 05 Dec 2026 18:52:50 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 18:47:04 GMT</lastBuildDate>
+    <item>
+      <title>Network to Code ships Nautobot 3.3.0 beta</title>
+      <link>https://pypi.org/project/nautobot/3.3.0b2/</link>
+      <guid isPermaLink="true">https://pypi.org/project/nautobot/3.3.0b2/</guid>
+      <pubDate>Sun, 06 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Network Automation</category>
+      <description>&lt;p&gt;Network to Code released Nautobot 3.3.0b2 on December 4, 2026, advancing the open-source network source of truth platform. The beta follows 3.2.11 stable and brings continued improvements to automation capabilities and enterprise features.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Beta releases signal upcoming features for automation teams planning upgrades; track 3.3 trajectory for data model, API, and Jobs engine enhancements.&lt;/p&gt;&lt;p&gt;Source: PyPI · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-06.html&quot;&gt;Dec 6, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Engineers model hard and soft savings to justify automation</title>
+      <link>https://packetpushers.net/podcasts/heavy-networking/hn853-proving-automation-roi-to-the-business/</link>
+      <guid isPermaLink="true">https://packetpushers.net/podcasts/heavy-networking/hn853-proving-automation-roi-to-the-business/</guid>
+      <pubDate>Sun, 06 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Network Automation</category>
+      <description>&lt;p&gt;Packet Pushers Heavy Networking episode 853 (December 4, 2026) features Jonathon Davis discussing how to justify network automation to finance teams using hard and soft savings models, plus the hidden cost of AI token usage.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Network automation adoption often stalls on business justification; this episode addresses how to frame automation ROI beyond napkin math—critical for practitioners pitching automation programs.&lt;/p&gt;&lt;p&gt;Source: Packet Pushers · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-06.html&quot;&gt;Dec 6, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Broadcom ships 102.4T Tomahawk 6 with co-packaged optics</title>
+      <link>https://www.sdxcentral.com/news/broadcom-bets-big-on-ai-with-new-cpo/</link>
+      <guid isPermaLink="true">https://www.sdxcentral.com/news/broadcom-bets-big-on-ai-with-new-cpo/</guid>
+      <pubDate>Sun, 06 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Data Center &amp; AI Networking</category>
+      <description>&lt;p&gt;Broadcom unveiled Tomahawk 6 Davisson, a co-packaged optic Ethernet switch offering 102.4 Tb/s. The switch integrates sixteen 6.4T silicon photonics engines based on TSMC's COUPE packaging architecture.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Co-packaged design achieves 1.6T at approximately 9 watts and 5.6 picojoules per bit—a 70% power reduction over pluggable optics, directly reducing TCO for large-scale AI clusters.&lt;/p&gt;&lt;p&gt;Source: SDxCentral · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-06.html&quot;&gt;Dec 6, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>OpenSSL patches four flaws including ECH verification bypass</title>
+      <link>https://openssl-library.org/news/vulnerabilities/</link>
+      <guid isPermaLink="true">https://openssl-library.org/news/vulnerabilities/</guid>
+      <pubDate>Sun, 06 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Network Security</category>
+      <description>&lt;p&gt;OpenSSL published four security vulnerabilities on December 1, 2026, including CVE-2026-120665 (ECH Server Name Verification Bypass after HelloRetryRequest), along with CVE-2026-120666 (AES-SIV AAD authentication issue) and additional flaws in TLSA and certificate processing. BoringSSL shares code with OpenSSL, exposing both libraries to cascading risk across cryptographic infrastructure.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; OpenSSL incorrectly handled processing certain certificate and TLSA records, allowing attackers to cause denial of service; administrators must audit TLS implementations across infrastructure and prioritize patching to prevent certificate validation bypass and traffic interception.&lt;/p&gt;&lt;p&gt;Source: OpenSSL Project · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-06.html&quot;&gt;Dec 6, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>CISA gives three days to fix exploited Azure APIM flaw</title>
+      <link>https://hivesecurity.gitlab.io/blog/azure-apim-cve-2026-139934-secrets-rotation/</link>
+      <guid isPermaLink="true">https://hivesecurity.gitlab.io/blog/azure-apim-cve-2026-139934-secrets-rotation/</guid>
+      <pubDate>Sun, 06 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Network Security</category>
+      <description>&lt;p&gt;On December 4, 2026, CISA added CVE-2026-139934 to its Known Exploited Vulnerabilities catalog and set a remediation deadline of December 7. A CVSS 9.8 authorization flaw in Azure API Management Classic exposed tokens, secrets, and subscription keys; Microsoft fixed the platform, but customer credentials it exposed were not automatically revoked.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Organizations using Azure APIM Classic must immediately audit exposed credentials and rotate all tokens, secrets, and subscription keys by December 7; infrastructure teams must verify Azure deployments are updated to close the authorization bypass path.&lt;/p&gt;&lt;p&gt;Source: CISA · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-06.html&quot;&gt;Dec 6, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Linux Netfilter flaw lets IPv6 fragments bypass firewall rules</title>
+      <link>https://www.cybersecbrief.com/news/cybersec/cybersec-2026-12-04</link>
+      <guid isPermaLink="true">https://www.cybersecbrief.com/news/cybersec/cybersec-2026-12-04</guid>
+      <pubDate>Sun, 06 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Network Security</category>
+      <description>&lt;p&gt;Red Hat disclosed CVE-2026-139281, a critical Linux kernel Netfilter connection tracking flaw rated 9.1 on the CVSS scale. Crafted IPv6 fragments with long extension headers bypass stateful firewall rules and reach blocked services.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Network teams must urgently patch Linux-based firewall appliances (pfSense, OPNsense, Fortinet FortiGate on Linux, Zscaler appliances, etc.) to close an IPv6 fragment handling bug that permits bypass of stateful firewall rules; this affects all ingress filtering on IPv6-enabled Linux infrastructure.&lt;/p&gt;&lt;p&gt;Source: Red Hat / cybersecbrief.com · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-06.html&quot;&gt;Dec 6, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>gaiia raises Series B to $62.5M for telco platform</title>
+      <link>https://bbcmag.com/gaiia-expands-series-b-to-62-5-million-to-modernize-the-telecom-industry/</link>
+      <guid isPermaLink="true">https://bbcmag.com/gaiia-expands-series-b-to-62-5-million-to-modernize-the-telecom-industry/</guid>
+      <pubDate>Sun, 06 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Startups &amp; Funding</category>
+      <description>&lt;p&gt;gaiia, an AI-native operating system for communications service providers, expanded its Series B financing to $62.5M (up from $40M in May). The company doubled revenue in under six months; JMI Equity and Inovia Capital led the expansion funding.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Demonstrates strong traction in CSP automation with AI; relevant for telco network operations teams adopting AIOps workflows at scale.&lt;/p&gt;&lt;p&gt;Source: Broadband Communities · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-06.html&quot;&gt;Dec 6, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Bell completes AI-RAN 5G call on commercial network</title>
+      <link>https://www.telecomtv.com/content/ai/bell-and-nokia-bring-ai-powered-network-technology-to-bells-commercial-5g-network-56806/</link>
+      <guid isPermaLink="true">https://www.telecomtv.com/content/ai/bell-and-nokia-bring-ai-powered-network-technology-to-bells-commercial-5g-network-56806/</guid>
+      <pubDate>Sun, 06 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Telco &amp; Cable AI</category>
+      <description>&lt;p&gt;Bell and Nokia completed a successful 5G call using AI-RAN technology and NVIDIA accelerated computing on Bell's commercial network. The technology integrates AI directly into the radio network, creating a programmable platform that continuously improves.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Canadian operator moving AI-RAN from trials to live production nets, demonstrating path to Level 4 automation while building on existing 5G infrastructure.&lt;/p&gt;&lt;p&gt;Source: TelecomTV · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-06.html&quot;&gt;Dec 6, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>NGMN tells telcos to measure AI energy before deployment</title>
+      <link>https://voip.review/2026/12/04/telcos-tackle-climate-risk-satellites-ai/</link>
+      <guid isPermaLink="true">https://voip.review/2026/12/04/telcos-tackle-climate-risk-satellites-ai/</guid>
+      <pubDate>Sun, 06 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Telco &amp; Cable AI</category>
+      <description>&lt;p&gt;NGMN urged telcos to measure total AI energy use before deployment, stating an AI tool should reduce overall power demand, not simply shift it elsewhere. The industry launched AI sustainability pledges and emphasized climate resilience as core network strategy amid record extreme weather.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Network ops teams must audit AI workload placement and energy accounting to avoid paradox where efficiency gains are offset by unmetered compute costs; affects capex/opex planning for autonomous systems.&lt;/p&gt;&lt;p&gt;Source: Light Reading · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-06.html&quot;&gt;Dec 6, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>RFC 10099 adds immutable flag to YANG data nodes</title>
+      <link>https://www.rfc-editor.org/info/rfc10099/</link>
+      <guid isPermaLink="true">https://www.rfc-editor.org/info/rfc10099/</guid>
+      <pubDate>Sun, 06 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Research, Standards &amp; Industry</category>
+      <description>&lt;p&gt;RFC 10099 defines a YANG metadata annotation called 'immutable' that allows servers to indicate which data nodes cannot be modified by clients. The annotation augments NETCONF and RESTCONF operations to prevent accidental overwrites of system-critical configuration.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Network automation and config management tools can now enforce read-only constraints at the protocol level, reducing risk of destructive changes in multi-tenant or federated network environments.&lt;/p&gt;&lt;p&gt;Source: RFC Editor · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-06.html&quot;&gt;Dec 6, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>OpenAI retires GPT-5 and o3 models on December 11</title>
+      <link>https://bearly.ai/guides/ai-model-deprecations</link>
+      <guid isPermaLink="true">https://bearly.ai/guides/ai-model-deprecations</guid>
+      <pubDate>Sun, 06 Dec 2026 10:00:00 GMT</pubDate>
+      <category>AI Model Providers</category>
+      <description>&lt;p&gt;OpenAI is shutting down gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 and o3-pro on December 11, 2026, with gpt-6.2-sol, gpt-6.1-terra and gpt-6-luna as replacements. No automatic fallback means infrastructure teams must actively migrate workloads to avoid service failures.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; API teams operating GPT-5 or o3 models have 5 days to identify and migrate all production workloads or face complete failures; planning costs and pricing changes now.&lt;/p&gt;&lt;p&gt;Source: bearly.ai · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-06.html&quot;&gt;Dec 6, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Google releases MedGemma 2 open medical model family</title>
+      <link>https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/</link>
+      <guid isPermaLink="true">https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/</guid>
+      <pubDate>Sun, 06 Dec 2026 10:00:00 GMT</pubDate>
+      <category>AI Model Providers</category>
+      <description>&lt;p&gt;Google Research released MedGemma 2 on December 3, 2026, an open model family for health AI developers built on Gemma 4. It adds native medical tool calling and grounding capabilities and comes in two sizes—26B MoE for hospital servers and E4B for on-device deployment.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Infrastructure teams can now deploy specialized medical AI locally without cloud dependency; the E4B variant runs on a single GPU, reducing latency and data residency costs for healthcare applications.&lt;/p&gt;&lt;p&gt;Source: Google Research Blog · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-06.html&quot;&gt;Dec 6, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>EU AI Act deepfake bans and content marking take effect</title>
+      <link>https://shadowaipolicy.com/blog/ai-policy-news-december-3-2026</link>
+      <guid isPermaLink="true">https://shadowaipolicy.com/blog/ai-policy-news-december-3-2026</guid>
+      <pubDate>Sun, 06 Dec 2026 10:00:00 GMT</pubDate>
+      <category>AI Industry &amp; Policy</category>
+      <description>&lt;p&gt;On December 2, 2026, the EU AI Act's new bans on AI that generates nonconsensual sexual imagery or child sexual abuse material started to apply, and providers of generative AI systems already on the EU market before August 2, 2026 hit their deadline to mark AI-generated output under Article 50(2).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; If you sell a generative AI feature to EU users, the Article 50(2) marking deadline passed on December 2, 2026, so confirm your output is marked.&lt;/p&gt;&lt;p&gt;Source: shadowaipolicy.com · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-06.html&quot;&gt;Dec 6, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Nautobot 3.3 beta adds job chaining for automation workflows</title>
       <link>https://networktocode.com/nautobot/nautobot-latest-release/</link>
@@ -654,70 +758,6 @@
       <pubDate>Mon, 30 Nov 2026 10:00:00 GMT</pubDate>
       <category>AI Industry &amp; Policy</category>
       <description>&lt;p&gt;Sierra raised $1.75B at $30B valuation with $400M+ ARR at 75x revenue. Embo raised $110M seed for robot world models. Amazon acquired Decart to accelerate Trainium chips away from NVIDIA GPU dependency.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Late-stage AI valuations signal maturation and enterprise monetization, while chip/infrastructure deals show cloud providers aggressively diversifying compute sourcing away from NVIDIA dominance.&lt;/p&gt;&lt;p&gt;Source: i10x.ai · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-30.html&quot;&gt;Nov 30, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Pakistan restores connectivity after 11-day SMW5 cable fault</title>
-      <link>https://www.nation.com.pk/29-Nov-2026/pta-announces-internet-services-return-normal-submarine-cable-fault-rectified</link>
-      <guid isPermaLink="true">https://www.nation.com.pk/29-Nov-2026/pta-announces-internet-services-return-normal-submarine-cable-fault-rectified</guid>
-      <pubDate>Sun, 29 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Routing &amp; Internet</category>
-      <description>&lt;p&gt;The SEA-ME-WE 5 (SMW5) submarine cable fault detected on November 18 approximately 11 km off Pakistan's coast was repaired by November 29; Cloudflare Radar showed HTTP traffic dropped 36% during the 11-day outage, with traffic rerouted through alternative international links.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; An 11-day subsea cable outage caused 36% HTTP traffic loss in a region dependent on a single major cable; operators should audit redundancy on SMW5-dependent paths and validate failover capacity on backup cables in Pakistan and downstream regions.&lt;/p&gt;&lt;p&gt;Source: Pakistan Telecommunication Authority / The Nation · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-29.html&quot;&gt;Nov 29, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Attackers exploit hard-coded Erlang cookie for root on Cisco Expressway</title>
-      <link>https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-rce-flaw-as-actively-exploited/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-rce-flaw-as-actively-exploited/</guid>
-      <pubDate>Sun, 29 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Network Security</category>
-      <description>&lt;p&gt;CVE-2026-76466 is a CVSS 9.8 hard-coded credential vulnerability in clustered Cisco Expressway-C and Expressway-E deployments that enables unauthenticated attackers to remotely execute arbitrary operating system commands as root. F6 reported active exploitation with attackers gaining root access on internet-facing devices and reaching internal cluster members.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; CISA added this to the Known Exploited Vulnerabilities catalog with a passed November 23 deadline. Clustered Expressway deployments face immediate root compromise with no workaround—urgent patching to X15.5.20 required.&lt;/p&gt;&lt;p&gt;Source: BleepingComputer · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-29.html&quot;&gt;Nov 29, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Palo Alto firewalls attacked via chained Fragnesia kernel flaw</title>
-      <link>https://www.bleepingcomputer.com/news/security/palo-alto-networks-warns-of-fragnesia-flaw-exploited-in-pan-os-attacks/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/palo-alto-networks-warns-of-fragnesia-flaw-exploited-in-pan-os-attacks/</guid>
-      <pubDate>Sun, 29 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Network Security</category>
-      <description>&lt;p&gt;Palo Alto Networks confirmed active exploitation of CVE-2026-46300 (Fragnesia), a Linux kernel vulnerability in the XFRM ESP-in-TCP subsystem allowing local privilege escalation to root. Threat actors chain this exploit with the previously disclosed PHP2Shell vulnerabilities to compromise PAN-OS devices with internet-exposed management interfaces.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Rated CVSS 9.2, this represents a second major patch cycle in a month for PAN-OS. Organizations using internet-exposed firewall management interfaces are immediately compromised; this requires a two-stage exploit chain but affects PA-Series, VM-Series, and Panorama.&lt;/p&gt;&lt;p&gt;Source: BleepingComputer · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-29.html&quot;&gt;Nov 29, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Azure SRE agents gain power to create cloud resources</title>
-      <link>https://www.storagereview.com/news/microsoft-ignite-2026-azure-agentic-operations-arm-mcp-server-sre-agent</link>
-      <guid isPermaLink="true">https://www.storagereview.com/news/microsoft-ignite-2026-azure-agentic-operations-arm-mcp-server-sre-agent</guid>
-      <pubDate>Sun, 29 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Agentic AI &amp; MCP</category>
-      <description>&lt;p&gt;Microsoft moved Azure SRE Agent from read-only to resource-creating capabilities at Ignite 2026, with ARM MCP Server covering 3,500+ resource types. Internal deployments grew 7x to 11,000 agents; remediation time fell from 100+ minutes to 4 minutes.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Infrastructure teams get a production-tested SRE agent framework with MCP standardization; remediation speed improvements and policy-based guardrails offer a template for scaling agentic operations safely at enterprise scale.&lt;/p&gt;&lt;p&gt;Source: StorageReview.com · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-29.html&quot;&gt;Nov 29, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Asia wins most autonomous network Level 4 certifications</title>
-      <link>https://www.manilatimes.net/2026/11/29/business/sunday-business-it/asia-leads-global-shift-to-autonomous-telecoms/2479382</link>
-      <guid isPermaLink="true">https://www.manilatimes.net/2026/11/29/business/sunday-business-it/asia-leads-global-shift-to-autonomous-telecoms/2479382</guid>
-      <pubDate>Sun, 29 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Telco &amp; Cable AI</category>
-      <description>&lt;p&gt;Asian telecom operators account for 82% of global autonomous network validations and 87% of Level 4 certifications. TM Forum awarded 35+ Autonomous Network Level Assessment Validation certificates to 17 CSPs at Innovate Asia 2026 in Bangkok, with the region poised to exceed Level 4 autonomy.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Network practitioners must understand Asia's operational dominance in AI-driven autonomous networks—the blueprint for scaling Level 4 deployments is being written outside North America and Europe.&lt;/p&gt;&lt;p&gt;Source: Manila Times · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-29.html&quot;&gt;Nov 29, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Paper bounds performance loss from quantized segment routing ratios</title>
-      <link>https://arxiv.org/abs/2611.32838</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.32838</guid>
-      <pubDate>Sun, 29 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Research, Standards &amp; Industry</category>
-      <description>&lt;p&gt;Paper analyzes performance loss from quantizing segment routing splitting ratios to integer multiples of 1/64 using concentration inequalities. Derives upper bounds on performance degradation and validates against real-world topologies and flow statistics.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Segment routing operators need quantitative understanding of hardware constraint trade-offs; provides theoretical bounds to guide implementation decisions on splitting ratio precision.&lt;/p&gt;&lt;p&gt;Source: arXiv · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-29.html&quot;&gt;Nov 29, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Happy Eyeballs v3 draft adds VPN and PvD handling</title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-happy-happyeyeballs-v3/</link>
-      <guid isPermaLink="true">https://datatracker.ietf.org/doc/draft-ietf-happy-happyeyeballs-v3/</guid>
-      <pubDate>Sun, 29 Nov 2026 10:00:00 GMT</pubDate>
-      <category>Research, Standards &amp; Industry</category>
-      <description>&lt;p&gt;IETF draft-ietf-happy-happyeyeballs-v3-06 updated November 26, 2026. Version 3 updates the client connection algorithm to handle modern protocol changes, including PvD (Provisioning Domain) handling, VPN split-horizon DNS, and refined endpoint selection logic.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Network operators and application developers implementing dual-stack clients need updated guidance on connection establishment; affects IPv6 adoption, fallback behavior, and user experience across heterogeneous networks.&lt;/p&gt;&lt;p&gt;Source: IETF · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-29.html&quot;&gt;Nov 29, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI takes over 90% of venture funding growth</title>
-      <link>https://wearethefrontier.org/world/2026/11/28/ai-captures-venture-funding-growth-q3-2026</link>
-      <guid isPermaLink="true">https://wearethefrontier.org/world/2026/11/28/ai-captures-venture-funding-growth-q3-2026</guid>
-      <pubDate>Sun, 29 Nov 2026 10:00:00 GMT</pubDate>
-      <category>AI Industry &amp; Policy</category>
-      <description>&lt;p&gt;AI companies captured more than 90% of year-over-year venture funding increase in Q3 2026. Total Q3 funding fell 25% from Q2's $212 billion, with AI's $50 billion share of $55 billion increase driving capital concentration.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Defense technology and fusion energy drawing capital alongside AI signals broader hard-tech shift—affecting your infrastructure spending roadmaps and competitive positioning as capital concentration intensifies.&lt;/p&gt;&lt;p&gt;Source: We Are The Frontier · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-11-29.html&quot;&gt;Nov 29, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
