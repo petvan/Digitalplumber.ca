@@ -6,158 +6,126 @@
     <atom:link href="https://digitalplumber.ca/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Daily AI-curated briefing for network engineers, NetDevOps and AIOps practitioners.</description>
     <language>en-ca</language>
-    <lastBuildDate>Tue, 08 Dec 2026 13:19:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 21:59:11 GMT</lastBuildDate>
     <item>
-      <title>Nautobot 3.1 Enterprise automates OS upgrades and operational compliance</title>
-      <link>https://buttondown.com/pvo/archive/dec-4-nautobot-31-adds-os-upgrade-and-operational/</link>
-      <guid isPermaLink="true">https://buttondown.com/pvo/archive/dec-4-nautobot-31-adds-os-upgrade-and-operational/</guid>
+      <title>Config changes caused 62% of November's major outages</title>
+      <link>https://buttondown.com/pvo/archive/dec-4-nautobot-31-adds-os-upgrade-and-operational</link>
+      <guid isPermaLink="true">https://buttondown.com/pvo/archive/dec-4-nautobot-31-adds-os-upgrade-and-operational</guid>
       <pubDate>Tue, 08 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Network Automation</category>
-      <description>&lt;p&gt;Nautobot 3.1 Enterprise introduces OS Upgrades app that automates network OS upgrades with pre/post-checks, and Operational Compliance app for designing and analyzing operational commands. Early deployments reduced upgrade time by 80% while delivering complete compliance audit records.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Provides automated pre/post verification and compliance proof for regulated environments; extends NetDevOps discipline into production change validation and audit trails required for SLAs.&lt;/p&gt;&lt;p&gt;Source: Network to Code / Buttondown (Digital Plumber) · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-08.html&quot;&gt;Dec 8, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <category>AIOps &amp; Network Observability</category>
+      <description>&lt;p&gt;Analysis of November 2026 outages including Microsoft 365, FAA air traffic, and AWS reveals 62% of documented outages stem from configuration changes, updates, or maintenance operations, with change risk remaining the primary driver of major infrastructure failures.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; For NOC teams, observability must extend upstream into change orchestration, not just downstream into incident triage.&lt;/p&gt;&lt;p&gt;Source: LogicMonitor · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-08.html&quot;&gt;Dec 8, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Nautobot 3.3.0 adds JSON and YAML import export upsert</title>
-      <link>https://pypi.org/project/nautobot/3.3.0/</link>
-      <guid isPermaLink="true">https://pypi.org/project/nautobot/3.3.0/</guid>
+      <title>Datadog takes observability foundation models to NeurIPS</title>
+      <link>https://www.datadoghq.com/blog/ai/datadog-at-neurips-2026/</link>
+      <guid isPermaLink="true">https://www.datadoghq.com/blog/ai/datadog-at-neurips-2026/</guid>
       <pubDate>Tue, 08 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Network Automation</category>
-      <description>&lt;p&gt;Nautobot 3.3.0 released December 7, 2026, with enhancements to import/export including JSON/YAML formats and upsert functionality for bulk data operations and configuration synchronization.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Improves data import workflows for network operators managing bulk device discovery, source-of-truth synchronization, and infrastructure-as-code integration; reduces friction in onboarding and drift correction.&lt;/p&gt;&lt;p&gt;Source: Network to Code / PyPI · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-08.html&quot;&gt;Dec 8, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <category>AIOps &amp; Network Observability</category>
+      <description>&lt;p&gt;Datadog AI Research presents at NeurIPS 2026 as Platinum sponsor, discussing multimodal foundation models for predicting system behavior, observability-native decision models, and formal verification for AI agents in production observability and security.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Datadog's research on agent verification and formal checking of generated code and agent rules directly addresses NOC and AIOps teams' safety concerns when deploying autonomous agents for network remediation.&lt;/p&gt;&lt;p&gt;Source: Datadog · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-08.html&quot;&gt;Dec 8, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>AI back-end Ethernet switch sales more than double in quarter</title>
-      <link>https://convergedigest.com/delloro-ai-back-end-ethernet-switch-sales-3q26-1-6t/</link>
-      <guid isPermaLink="true">https://convergedigest.com/delloro-ai-back-end-ethernet-switch-sales-3q26-1-6t/</guid>
-      <pubDate>Tue, 08 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Data Center &amp; AI Networking</category>
-      <description>&lt;p&gt;AI back-end Ethernet switch sales more than doubled in Q3 2026, with over 1 million 1.6 Tbps ports shipped in their first volume quarter. Celestica and NVIDIA tied for first place, followed by Arista and Cisco.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; 1.6T port adoption accelerating five times faster than 800G signals permanent shift in AI cluster architecture; impacts purchasing decisions for data center operators choosing between InfiniBand, 800G, and 1.6T Ethernet.&lt;/p&gt;&lt;p&gt;Source: Converge Digest · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-08.html&quot;&gt;Dec 8, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>NVIDIA and Celestica tie atop AI Ethernet switch revenue</title>
-      <link>https://www.kad8.com/network/ai-ethernet-switch-rankings-nvidia-and-celestica-tie-for-first/</link>
-      <guid isPermaLink="true">https://www.kad8.com/network/ai-ethernet-switch-rankings-nvidia-and-celestica-tie-for-first/</guid>
+      <title>Marvell drops UALink switches as Ethernet wins scale-up</title>
+      <link>https://www.thecodew.com/2026/12/networking-watch-december-7.html</link>
+      <guid isPermaLink="true">https://www.thecodew.com/2026/12/networking-watch-december-7.html</guid>
       <pubDate>Tue, 08 Dec 2026 10:00:00 GMT</pubDate>
       <category>Data Center &amp; AI Networking</category>
-      <description>&lt;p&gt;Dell'Oro Q3 2026 data shows NVIDIA and Celestica tied at the top of AI back-end Ethernet switching revenue as 1.6T ports ramp unusually fast and UEC v1.1 adds scale-up Ethernet features.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; 1.6T adoption rate now determines competitive positioning in AI clusters; UEC v1.1 scale-up features shift the question from 'can Ethernet replace InfiniBand' to 'how fast will hyperscalers migrate intra-rack fabrics to 1.6T Ethernet.'&lt;/p&gt;&lt;p&gt;Source: KAD · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-08.html&quot;&gt;Dec 8, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;Lambda deployed NVIDIA Spectrum-X with co-packaged optics in a 10,000-GPU Blackwell cluster, reporting measurable latency and thermal benefits; concurrently, Marvell CEO confirmed discontinuation of native UALink switches as customers decisively shifted to Ethernet-based scale-up architectures, with Teralynx T100 102.4 Tb/s becoming the foundation for future products.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Marks the practical validation of CPO at scale in production clusters and signals the industry consensus that Ethernet scale-up will dominate AI infrastructure over proprietary interconnects.&lt;/p&gt;&lt;p&gt;Source: The CODEW · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-08.html&quot;&gt;Dec 8, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>CoreWeave posts $3.66 billion quarter and $132.5 billion backlog</title>
-      <link>https://www.cenetcapital.com/blog/neocloud</link>
-      <guid isPermaLink="true">https://www.cenetcapital.com/blog/neocloud</guid>
+      <title>Oracle adds multiplanar RDMA fabrics to Acceleron networking suite</title>
+      <link>https://blogs.oracle.com/cloud-infrastructure/oci-2026-gartner-magic-quadrant-scps-dhi</link>
+      <guid isPermaLink="true">https://blogs.oracle.com/cloud-infrastructure/oci-2026-gartner-magic-quadrant-scps-dhi</guid>
       <pubDate>Tue, 08 Dec 2026 10:00:00 GMT</pubDate>
       <category>Data Center &amp; AI Networking</category>
-      <description>&lt;p&gt;CoreWeave reports $3.66 billion quarterly revenue and $132.5 billion backlog as the dominant neocloud; Fluidstack, Nebius, Nscale, Lambda, and Crusoe compete on dedicated GPU capacity and high-performance networking as long-term hyperscaler challengers.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Neoclouds now absorb 60-70% of GPU capacity growth through long-term contracts; network fabric quality and latency directly impact customer churn—prioritize InfiniBand, 800G Ethernet, or 1.6T deployments as competitive moat.&lt;/p&gt;&lt;p&gt;Source: CenetCapital · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-08.html&quot;&gt;Dec 8, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;Oracle announced enhancements to Acceleron (OCI's networking and infrastructure stack) including RDMA-based fabrics, multiplanar network redundancy for failure isolation, and distributed collective communications optimizations for massive AI training clusters exceeding 1 million GPUs.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Provides OCI practitioners with sub-millisecond failure recovery and improved collective operation performance; validates non-oversubscribed RDMA networking as differentiator for hyperscale training workloads.&lt;/p&gt;&lt;p&gt;Source: Oracle Cloud Infrastructure blog · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-08.html&quot;&gt;Dec 8, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Pakistan reroutes 80 percent of traffic during subsea cable repairs</title>
-      <link>https://www.dawn.com/news/2049670/pta-announces-maintenance-of-undersea-internet-cable-system-from-dec-8</link>
-      <guid isPermaLink="true">https://www.dawn.com/news/2049670/pta-announces-maintenance-of-undersea-internet-cable-system-from-dec-8</guid>
-      <pubDate>Tue, 08 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Routing &amp; Internet</category>
-      <description>&lt;p&gt;Pakistan Telecommunication Authority announced maintenance on TW1 undersea cable (Dec 8–19) and repair work on PEACE cable (Dec 1–10), with operators rerouting 80% of traffic through alternative cables to maintain connectivity during the overlap period.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Demonstrates real-time BGP and traffic engineering adjustments needed when major subsea links undergo maintenance; operators must pre-stage alternative routing capacity and monitor failover paths.&lt;/p&gt;&lt;p&gt;Source: DAWN · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-08.html&quot;&gt;Dec 8, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>OpenSSL 4.1.1 fixes 16 flaws including ECH verification bypass</title>
-      <link>https://openssl-library.org/news/secadv/20261201.txt</link>
-      <guid isPermaLink="true">https://openssl-library.org/news/secadv/20261201.txt</guid>
+      <title>Exchange OWA zero-day exploited with no patch available</title>
+      <link>https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday</guid>
       <pubDate>Tue, 08 Dec 2026 10:00:00 GMT</pubDate>
       <category>Network Security</category>
-      <description>&lt;p&gt;OpenSSL 4.1.1 patches 16 security vulnerabilities, including three moderate-severity and 13 low-severity flaws. One critical flaw (CVE-2026-120665) affects server name verification when using Encrypted Client Hello (ECH), possibly allowing an attacker to impersonate a server.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; A heap buffer overflow (CVE-2026-120667) and unrestricted memory consumption during TLS/DTLS handshakes (CVE-2026-123780) can cause denial of service, requiring patching across all OpenSSL 4.x, 3.5, 3.0, and 1.1.1 deployments.&lt;/p&gt;&lt;p&gt;Source: OpenSSL Security Advisory · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-08.html&quot;&gt;Dec 8, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;CVE-2026-145693 is an actively exploited cross-site scripting vulnerability in Microsoft Exchange Server Outlook Web Access that allows unauthenticated attackers to send specially crafted emails that execute attacker-controlled scripts in victim sessions, enabling email theft and impersonation. CISA added it to the Known Exploited Vulnerabilities catalog on December 7 with no permanent patch available as of that date.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; CISA ordered federal agencies to mitigate by December 10, 2026. On-premises Exchange Server SE at all update levels requires immediate verification of emergency mitigation; organizations without it face active exploitation risk.&lt;/p&gt;&lt;p&gt;Source: BleepingComputer / CISA · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-08.html&quot;&gt;Dec 8, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>CISA adds exploited Acronis Backup authorization flaw to KEV</title>
-      <link>https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog</link>
-      <guid isPermaLink="true">https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog</guid>
+      <title>Two exploited PingIDM flaws added to CISA KEV catalog</title>
+      <link>https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html</guid>
       <pubDate>Tue, 08 Dec 2026 10:00:00 GMT</pubDate>
       <category>Network Security</category>
-      <description>&lt;p&gt;CISA added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation: CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Backup systems with improper authorization controls create lateral movement paths to customer data; organizations using Acronis Backup for cPanel, WHM, or Plesk must audit access controls immediately.&lt;/p&gt;&lt;p&gt;Source: CISA · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-08.html&quot;&gt;Dec 8, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;CVE-2026-80325 (CVSS 9.3) allows authenticated users to execute arbitrary scripts on PingIDM servers via policy validation, and CVE-2026-80326 (CVSS 9.3) allows low-privileged users to bypass field-level access control through managed object copying. Both are actively exploited and added to CISA's Known Exploited Vulnerabilities catalog with a December 7, 2026 federal deadline.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Organizations using PingIDM versions 7.3.x through 8.1.x must apply vendor mitigations or discontinue use by December 7. Identity management platform compromise enables complete application control and lateral movement into enterprise IAM infrastructure.&lt;/p&gt;&lt;p&gt;Source: CISA / SecurityWeek · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-08.html&quot;&gt;Dec 8, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Experiential Labs buys Helicone and bundles LLM observability into gateway</title>
-      <link>https://www.experientiallabs.ai/blog/observability-and-helicone</link>
-      <guid isPermaLink="true">https://www.experientiallabs.ai/blog/observability-and-helicone</guid>
+      <title>Azure API Management flaw used against Norwegian energy firms</title>
+      <link>https://securityaffairs.com/204704/hacking/u-s-cisa-adds-microsoft-azure-api-and-ping-identity-pingidm-flaws-to-its-known-exploited-vulnerabilities-catalog.html</link>
+      <guid isPermaLink="true">https://securityaffairs.com/204704/hacking/u-s-cisa-adds-microsoft-azure-api-and-ping-identity-pingidm-flaws-to-its-known-exploited-vulnerabilities-catalog.html</guid>
+      <pubDate>Tue, 08 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Network Security</category>
+      <description>&lt;p&gt;CVE-2026-139934 is an incorrect authorization vulnerability in Microsoft Azure API Management classic tier that allows threat actors to extract access tokens, secrets, and named values. Active exploitation has been confirmed targeting Norwegian critical infrastructure operators including energy companies Equinor and Skagerak Energi.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Only Azure API Management classic tier is affected; v2 and Consumption tiers are not vulnerable. Organizations using APIM classic must immediately audit access logs, rotate secrets, and assess the scope of potential token compromise.&lt;/p&gt;&lt;p&gt;Source: CISA / SecurityAffairs · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-08.html&quot;&gt;Dec 8, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>CrowdStrike to buy Zscaler for $43.9 billion</title>
+      <link>https://channele2e.com/news/what-crowdstrikes-zscaler-acquisition-means-for-msps</link>
+      <guid isPermaLink="true">https://channele2e.com/news/what-crowdstrikes-zscaler-acquisition-means-for-msps</guid>
+      <pubDate>Tue, 08 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Network Security</category>
+      <description>&lt;p&gt;CrowdStrike announced an all-stock acquisition of Zscaler valued at $43.9 billion, unifying endpoint and zero trust network security. Concurrently, Corelight announced NDR (network detection and response) integration with Zscaler to extend visibility into SASE-routed traffic, closing detection gaps in zero trust network architectures.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Organizations using Zscaler must plan for platform consolidation and potential policy migration into CrowdStrike Falcon. Network teams adopting SASE need SOC visibility into zero trust traffic via NDR integration to maintain threat detection efficacy.&lt;/p&gt;&lt;p&gt;Source: CrowdStrike / Corelight · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-08.html&quot;&gt;Dec 8, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Kora Security leaves stealth with $20M for security agents</title>
+      <link>https://thenextweb.com/news/kora-security-20m-seed-team8-striker-ai-security-teams</link>
+      <guid isPermaLink="true">https://thenextweb.com/news/kora-security-20m-seed-team8-striker-ai-security-teams</guid>
       <pubDate>Tue, 08 Dec 2026 10:00:00 GMT</pubDate>
       <category>Startups &amp; Funding</category>
-      <description>&lt;p&gt;Experiential Labs (Y Combinator S26) acquired Helicone, an open-source LLM observability platform, integrating its observability infrastructure with Experiential's AI gateway. The company simultaneously launched Observability across all plans, enabling teams to track cost, latency, failures, and agent traces without setup overhead.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Consolidates LLM ops tooling (gateway + observability) into single platform; practitioners handling AI app deployment can now route and debug in one system instead of chaining tools.&lt;/p&gt;&lt;p&gt;Source: Experiential Labs Blog / Dealroom · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-08.html&quot;&gt;Dec 8, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;Tel Aviv-based Kora Security raised a $20M seed led by Team8 and Striker to build and run AI agents inside corporate security teams. The five-month-old startup embeds engineers with customers to build, run and maintain AI security agents deployed in production.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Early deployments show measurable security operations results: phishing triage agents resolved 74% of alerts saving 300+ analyst hours weekly; detection-to-patch time reduced to under six hours.&lt;/p&gt;&lt;p&gt;Source: The Next Web · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-08.html&quot;&gt;Dec 8, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Viktor raises $100 million Series B at $2 billion valuation</title>
-      <link>https://viktor.com/blog/viktor-series-b</link>
-      <guid isPermaLink="true">https://viktor.com/blog/viktor-series-b</guid>
-      <pubDate>Tue, 08 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Startups &amp; Funding</category>
-      <description>&lt;p&gt;Viktor, the Warsaw-based company behind an AI agent for workplace teams, raised $100 million in Series B funding at a $2 billion valuation in a round led by DST Global, ten months after Viktor launched. The company launched Viktor Jobs, shifting from task-level delegation to multi-day outcome-based execution with human approval gates.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Demonstrates rapid scaling of agentic delegation tooling; practitioners automating team workflows can now hand off multi-step outcomes to AI agents, not just individual tasks—changing how ops teams think about process delegation.&lt;/p&gt;&lt;p&gt;Source: Viktor Blog / Securities.io · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-08.html&quot;&gt;Dec 8, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Gartner names Aria Networks a Market Shaper in AI fabric</title>
-      <link>https://www.financialcontent.com/article/bizwire-2026-12-4-aria-networks-named-market-shaper-and-ranked-highest-for-potential-to-execute-among-ai-network-fabric-startups-in-gartner-emerging-market-quadrant</link>
-      <guid isPermaLink="true">https://www.financialcontent.com/article/bizwire-2026-12-4-aria-networks-named-market-shaper-and-ranked-highest-for-potential-to-execute-among-ai-network-fabric-startups-in-gartner-emerging-market-quadrant</guid>
-      <pubDate>Tue, 08 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Startups &amp; Funding</category>
-      <description>&lt;p&gt;Aria Networks announced that it has been named one of only three Market Shapers among the 13 startup vendors evaluated in the Gartner Emerging Market Quadrant for AI Network Fabric – Startup Vendors, published December 2, 2026 and positioned as the highest on the Potential to Execute axis. The startup, founded in 2025 and backed by series funding, is positioning AI-centric networking as the solution to GPU cluster bottlenecks.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Signals market consolidation around AI-native networking startups; network practitioners building AI infrastructure need to evaluate whether purpose-built AI networking (not generic cloud networking) is now operationally necessary for token efficiency at scale.&lt;/p&gt;&lt;p&gt;Source: Aria Networks Press Release / Business Wire · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-08.html&quot;&gt;Dec 8, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Cambium Networks appoints Sakid Ahmed chief operating officer</title>
-      <link>https://prnewswire.com/news-releases/cambium-networks-appoints-sakid-ahmed-as-chief-operating-officer-302960001.html</link>
-      <guid isPermaLink="true">https://prnewswire.com/news-releases/cambium-networks-appoints-sakid-ahmed-as-chief-operating-officer-302960001.html</guid>
-      <pubDate>Tue, 08 Dec 2026 10:00:00 GMT</pubDate>
-      <category>People Moves</category>
-      <description>&lt;p&gt;Cambium Networks announced the appointment of Sakid Ahmed as Chief Operating Officer on December 8, 2026. Ahmed previously served as Vice President and General Manager, taking on expanded leadership responsibilities to strengthen global operations and advance the company's next phase of growth.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; COO promotion from internal VP/GM elevates operational leadership and signals acceleration of global business consolidation in wireless broadband provider's commercial strategy.&lt;/p&gt;&lt;p&gt;Source: PR Newswire · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-08.html&quot;&gt;Dec 8, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Cisco Live demo puts humans in the loop of agentic SOC</title>
-      <link>https://blogs.cisco.com/security/clapjc-agentic-soc</link>
-      <guid isPermaLink="true">https://blogs.cisco.com/security/clapjc-agentic-soc</guid>
-      <pubDate>Tue, 08 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Agentic AI &amp; MCP</category>
-      <description>&lt;p&gt;Cisco Live APJC demonstrated an agentic SOC that traced clear-text smart home tokens to their owners using Splunk, Endace and OSINT. The setup showed agents preparing findings and humans making approval decisions.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Demonstrates human-in-the-loop agentic operations for security investigation, with agents correlating data across observability and threat intelligence tools to surface actionable leads for human responders.&lt;/p&gt;&lt;p&gt;Source: Cisco Blogs · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-08.html&quot;&gt;Dec 8, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>SmartNIC offload cuts PTP client processing latency by 12,650 times</title>
+      <title>SmartNIC offload cuts PTP client processing latency to near zero</title>
       <link>https://arxiv.org/abs/2612.04149</link>
       <guid isPermaLink="true">https://arxiv.org/abs/2612.04149</guid>
       <pubDate>Tue, 08 Dec 2026 10:00:00 GMT</pubDate>
       <category>Research, Standards &amp; Industry</category>
-      <description>&lt;p&gt;Researchers propose a SmartNIC architecture that offloads the entire IEEE 1588 Precision Time Protocol synchronization pipeline—timestamping, offset computation, and clock correction—into the dataplane using P4-programmable logic and custom RTL. FPGA testbed evaluation shows 12,650x reduction in client-side processing latency and 20.2x faster convergence time compared to host-based PTP.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Network and cloud engineers can achieve sub-microsecond synchronization accuracy in distributed systems by moving PTP processing into NIC hardware, eliminating software latency bottlenecks critical for time-sensitive workloads like financial trading and autonomous systems.&lt;/p&gt;&lt;p&gt;Source: arXiv · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-08.html&quot;&gt;Dec 8, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;Researchers present a P4-programmable SmartNIC architecture that moves the entire IEEE-1588 PTP synchronization loop—timestamping, packet processing, offset computation, and PHC control—into the dataplane. FPGA implementation on a heterogeneous cloud testbed achieves 99.992% reduction in client-side PTP processing latency and 20.2× faster convergence versus host-based PTP.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; For cloud and data center practitioners, this eliminates software-stack latency jitter that degrades time synchronization accuracy across virtualized environments—critical for distributed tracing, microsecond-scale workload coordination, and financial trading systems.&lt;/p&gt;&lt;p&gt;Source: arXiv · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-08.html&quot;&gt;Dec 8, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Synthetic network data beats real augmentation in most tested cases</title>
-      <link>https://arxiv.org/abs/2612.03911</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.03911</guid>
+      <title>MPLS network actions IOAM draft reaches RFC editor queue</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-mpls-mna-ioam/</link>
+      <guid isPermaLink="true">https://datatracker.ietf.org/doc/draft-ietf-mpls-mna-ioam/</guid>
       <pubDate>Tue, 08 Dec 2026 10:00:00 GMT</pubDate>
       <category>Research, Standards &amp; Industry</category>
-      <description>&lt;p&gt;Researchers systematize synthetic data augmentation for networking, running 18,611 augmentation experiments on NetFlow and four other network datasets to establish when synthetic data improves downstream utility for resource optimization, performance prediction, and intrusion detection. Synthetic augmentation wins in 63.8% to 69.2% of paired comparisons with 2.70 to 2.75 ROC-AUC point advantage over real augmentation, though effectiveness depends heavily on data context.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Network practitioners evaluating ML-based anomaly detection, traffic prediction, and resource optimization must understand that synthetic data is not universally beneficial; context matters—your dataset characteristics, task type, and generation strategy determine whether synthetic augmentation helps or hurts model performance.&lt;/p&gt;&lt;p&gt;Source: arXiv · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-08.html&quot;&gt;Dec 8, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;Draft-ietf-mpls-mna-ioam-26 advanced to IESG RFC Editor queue on 2026-12-03, moving toward Proposed Standard status. The 33-page draft defines how MPLS Network Actions (MNA) mechanisms indicate actions to be performed on Label Switched Paths, MPLS packets, and labels, using IOAM telemetry data for in-band network diagnostics.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; MPLS operators now have a standard way to trigger in-band telemetry collection and direct export (IOAM-DEX) on LSPs, enabling non-invasive per-path visibility without external monitoring infrastructure—essential for SLA validation and fast fault detection in carrier and hyperscaler networks.&lt;/p&gt;&lt;p&gt;Source: IETF · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-08.html&quot;&gt;Dec 8, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>RFC 10088 defines proxy configuration in provisioning domains</title>
-      <link>https://www.rfc-editor.org/info/rfc10088/</link>
-      <guid isPermaLink="true">https://www.rfc-editor.org/info/rfc10088/</guid>
+      <title>CVaR tomography balances false positives in congestion diagnosis</title>
+      <link>https://arxiv.org/abs/2612.03575</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.03575</guid>
       <pubDate>Tue, 08 Dec 2026 10:00:00 GMT</pubDate>
       <category>Research, Standards &amp; Industry</category>
-      <description>&lt;p&gt;RFC 10088 defines a mechanism for accessing provisioning domain information associated with a proxy, including other proxy URIs that support different protocols and information about which destinations are accessible using a proxy, leveraging Provisioning Domains (PvDs) as consistent sets of network configuration information.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Network and infrastructure teams implementing multi-proxy or encrypted proxy deployments can now use a standards-based approach to communicate proxy configurations to clients, enabling automatic selection of CONNECT-UDP, TLS, or cleartext proxy protocols based on destination and network context.&lt;/p&gt;&lt;p&gt;Source: RFC Editor · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-08.html&quot;&gt;Dec 8, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;Boolean network tomography infers link congestion indirectly from path-level observations, but suffers from high false-positive rates (increasing investigation costs) or high false-negative rates (increasing undetected-congestion risk). This paper formulates congestion diagnosis as a CVaR (Conditional Value-at-Risk) optimization problem, balancing investigation burden against operational risk.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Network operations teams often face a triage dilemma: aggressive congestion detection triggers too many false alarms (alert fatigue), while conservative thresholds miss real events. This research provides a principled, quantifiable framework using financial risk theory to tune diagnostic sensitivity per business SLA and operational tolerance—applicable to NetDevOps pipelines for autonomous network response.&lt;/p&gt;&lt;p&gt;Source: arXiv · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-08.html&quot;&gt;Dec 8, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>OpenConfig YANG validation blocked by uses-only module handling gaps</title>
-      <link>https://github.com/roc-ops/gottp/issues/631</link>
-      <guid isPermaLink="true">https://github.com/roc-ops/gottp/issues/631</guid>
-      <pubDate>Tue, 08 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Research, Standards &amp; Industry</category>
-      <description>&lt;p&gt;The roc-ops YANG stack achieved loading of the entire OpenConfig release tree and IETF models with IETF RFC 7951 validation working on the yangson port, but identified critical blocking gaps: MakeYangsonLibrary treats uses-only modules as import-only (affecting every OpenConfig model), oc-ext:posix-pattern extensions cause the port to fail while yangson ignores them.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; NetDevOps and automation engineers building OpenConfig-based network configuration platforms must account for YANG validation gaps in existing tools; either extend your YANG processing to handle OpenConfig-specific extensions or implement custom validation logic before integrating standard models into production.&lt;/p&gt;&lt;p&gt;Source: GitHub / roc-ops · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-08.html&quot;&gt;Dec 8, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Anthropic readies 2M context Claude models as Gemini 4 nears</title>
-      <link>https://www.kucoin.com/news/flash/end-of-year-ai-model-race-anthropic-google-xai-deepseek-openai-and-zhipu-to-launch-new-models</link>
-      <guid isPermaLink="true">https://www.kucoin.com/news/flash/end-of-year-ai-model-race-anthropic-google-xai-deepseek-openai-and-zhipu-to-launch-new-models</guid>
+      <title>Cohere releases open-weight Transcribe 2 speech models</title>
+      <link>https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version</guid>
       <pubDate>Tue, 08 Dec 2026 10:00:00 GMT</pubDate>
       <category>AI Model Providers</category>
-      <description>&lt;p&gt;Anthropic is finalizing Claude Sonnet 5.6 and Opus 5.6 with 2 million token context windows; routing configurations already appear in Claude Code source. Starting December 2, developers encountered beta testing with improvements in visual and 3D capabilities, though Anthropic stated November 30 that full public release will be delayed until safety classifier improvements are complete. Google's Gemini 4 Krypton shows signs of imminent release, with an error message revealing a new max thinking tier in the Gemini interface on December 7, unsupported by existing models; the Krypton codename has appeared in Google Cloud plugin code and unit tests.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Doubling context window to 2M tokens expands use cases for multi-document reasoning and long-horizon agentic tasks. New reasoning tiers signal architectural shifts in frontier models' inference strategies.&lt;/p&gt;&lt;p&gt;Source: KuCoin News · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-08.html&quot;&gt;Dec 8, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;Cohere launched Transcribe 2 with a lower word error rate than its previous version, plus a new Nano variant with 450 million parameters that runs on consumer devices. Both models cover 14 languages and add word-level timestamps, automatic language detection and verbatim or clean output.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Developers have increased options for integrating speech recognition into their apps, while gaining more control over costs, performance, and how users' audio data is handled.&lt;/p&gt;&lt;p&gt;Source: TechCrunch · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-08.html&quot;&gt;Dec 8, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Bipartisan SAFE AI Act draft puts frontier models under federal oversight</title>
-      <link>https://alisarmustafa.substack.com/p/the-ai-policy-newsletter-dec-7-2026</link>
-      <guid isPermaLink="true">https://alisarmustafa.substack.com/p/the-ai-policy-newsletter-dec-7-2026</guid>
+      <title>Secret Nvidia deal let DeepSeek obtain Mellanox InfiniBand</title>
+      <link>https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/</guid>
       <pubDate>Tue, 08 Dec 2026 10:00:00 GMT</pubDate>
       <category>AI Industry &amp; Policy</category>
-      <description>&lt;p&gt;A bipartisan draft AI regulation would put frontier models under federal oversight while excluding startups and academic researchers. The proposal would require AI operators to report serious incidents to government and oblige advanced AI service providers like OpenAI and Anthropic to defend against cyberattacks.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Creates a unified federal framework for frontier AI governance, shifting compliance burden from state-by-state enforcement to federal agencies and incident reporting, with direct implications for infrastructure and safety validation requirements.&lt;/p&gt;&lt;p&gt;Source: The AI Policy Newsletter · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-08.html&quot;&gt;Dec 8, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;DeepSeek used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024, specifically employing InfiniBand networking technology from Mellanox. Nvidia signed the agreement to secure approval from China's anti-monopoly regulator, because Mellanox generated hundreds of millions of dollars in Chinese business.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; The developments raise new questions about the efficacy of US restrictions on technology exports to China, directly impacting how infrastructure teams evaluate supply chain risk in AI chip procurement and geopolitical exposure.&lt;/p&gt;&lt;p&gt;Source: TechCrunch · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-08.html&quot;&gt;Dec 8, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>F5 buys Zenity for $700 million to secure AI agents</title>
+      <link>https://www.scworld.com/brief/f5-acquires-zenity-for-700-million-to-bolster-ai-security</link>
+      <guid isPermaLink="true">https://www.scworld.com/brief/f5-acquires-zenity-for-700-million-to-bolster-ai-security</guid>
+      <pubDate>Tue, 08 Dec 2026 10:00:00 GMT</pubDate>
+      <category>AI Industry &amp; Policy</category>
+      <description>&lt;p&gt;On December 3, 2026, F5, Inc. entered into a share purchase agreement to acquire Zenity, Ltd., acquiring all issued and outstanding shares for approximately $700 million on a cash-free, debt-free basis. The acquisition will bring the two companies together in one AI security platform that will secure and govern enterprise AI end to end, protecting the users who direct the work, the models that power it, the agents that take actions, and the apps and APIs they all depend on.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Organizations deploying AI agents now have a consolidated security layer for endpoint, hybrid, and multicloud environments—changing how infrastructure teams must architect access controls and observability for autonomous systems.&lt;/p&gt;&lt;p&gt;Source: SC World · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-08.html&quot;&gt;Dec 8, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Nautobot ships November releases and security patches across apps</title>
@@ -806,6 +774,38 @@
       <pubDate>Wed, 02 Dec 2026 10:00:00 GMT</pubDate>
       <category>Network Security</category>
       <description>&lt;p&gt;CISA added CVE-2026-103406 to its Known Exploited Vulnerabilities catalog on Nov. 25, setting a Nov. 28 remediation deadline for affected US federal civilian agencies. CVE-2026-103406 is an OS command-injection vulnerability in Session Smart Conductor's AutomatedProvisioner component; an attacker can manipulate a Salt minion ID to execute arbitrary OS commands with root privileges.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; The Conductor manages every Session Smart Router in its authority, so root on the Conductor reaches the network it runs. All Juniper Session Smart Conductor and Router versions before 7.0.5, 7.1.7, and 7.2.3 require immediate upgrade; no workaround exists.&lt;/p&gt;&lt;p&gt;Source: SecurityWeek / CISA · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-02.html&quot;&gt;Dec 2, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Weak random number generator lets attackers forge HFS admin sessions</title>
+      <link>https://www.rescana.com/post/rejetto-hfs-cve-2026-61500-exploited-and-in-cisa-kev-forged-admin-sessions-lead-to-rce-update-now</link>
+      <guid isPermaLink="true">https://www.rescana.com/post/rejetto-hfs-cve-2026-61500-exploited-and-in-cisa-kev-forged-admin-sessions-lead-to-rce-update-now</guid>
+      <pubDate>Wed, 02 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Network Security</category>
+      <description>&lt;p&gt;CISA added CVE-2026-61500, a flaw in Rejetto HFS (HTTP File Server) that lets an attacker with no account forge an administrator session and execute code on the server, to its Known Exploited Vulnerabilities catalog on November 30, 2026. The issue affects versions 3.0.0 to 3.2.0 and stems from use of a cryptographically weak pseudo-random number generator (PRNG) to generate the session cookie signing key.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Rejetto HFS derives its session-cookie signing key from the non-cryptographic Math.random() generator and discloses outputs to unauthenticated clients during login. A remote attacker can collect login responses, reconstruct the generator's state, recover the signing key, and forge an administrator session cookie, leading to full administrative access and remote code execution via the server_code configuration feature. Organizations must upgrade to 3.2.1 by December 3.&lt;/p&gt;&lt;p&gt;Source: CISA / Risky.biz · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-02.html&quot;&gt;Dec 2, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Loren Jarrett becomes Progress Software chief executive</title>
+      <link>https://www.sec.gov/Archives/edgar/data/0000876167/000155278126000571/e26461_ex99-1.htm</link>
+      <guid isPermaLink="true">https://www.sec.gov/Archives/edgar/data/0000876167/000155278126000571/e26461_ex99-1.htm</guid>
+      <pubDate>Wed, 02 Dec 2026 10:00:00 GMT</pubDate>
+      <category>People Moves</category>
+      <description>&lt;p&gt;Progress Software appointed Loren Jarrett as President &amp;amp; CEO effective December 1, 2026, succeeding Yogesh Gupta who is retiring after a decade leading the AI infrastructure software vendor. Jarrett, an internal promotion from EVP and GM of Digital Experience, has spent ten years at Progress managing large global teams and leading major growth initiatives.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Internal CEO succession at an AI infrastructure software provider signals continuity during market consolidation; Jarrett's decade-long tenure and P&amp;amp;L leadership across product, sales, and engineering teams establish operational credibility for navigating enterprise AI platform competition.&lt;/p&gt;&lt;p&gt;Source: Progress Software (SEC Filing &amp;amp; Press Release) · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-02.html&quot;&gt;Dec 2, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Only 13% of firms ready for agentic network operations</title>
+      <link>https://www.cybersecurityinstitute.com/blog/?p=6353</link>
+      <guid isPermaLink="true">https://www.cybersecurityinstitute.com/blog/?p=6353</guid>
+      <pubDate>Wed, 02 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Agentic AI &amp; MCP</category>
+      <description>&lt;p&gt;Industry analysis of agentic NetOps adoption showing Cisco positioning agentic operations as a margin story for channel partners, Extreme Networks declaring a network refresh super cycle, and Auvik extending automation to MSPs. Only 13% of organizations report infrastructure readiness despite 83% planning agent deployment within a year.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Reveals the operational readiness gap: most network teams lack the infrastructure and governance maturity for agent deployment, creating a critical planning window for observability, policy, and integration work before go-live.&lt;/p&gt;&lt;p&gt;Source: Cybersecurity Institute · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-02.html&quot;&gt;Dec 2, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Verizon deploys Ericsson Intelligent Controller across US network</title>
+      <link>https://tecknexus.com/verizon-ericsson-ai-ran-intelligent-controller-rollout/</link>
+      <guid isPermaLink="true">https://tecknexus.com/verizon-ericsson-ai-ran-intelligent-controller-rollout/</guid>
+      <pubDate>Wed, 02 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Telco &amp; Cable AI</category>
+      <description>&lt;p&gt;Verizon is rolling out the Ericsson Intelligent Controller across its US network to host AI-native rApps from both companies. Field deployments of closed-loop cell shaping reported downlink throughput gains of up to 8.9%.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; This transitions RAN automation from limited pilots to production-scale platform deployment affecting millions of devices, accelerating progress toward Level 4 network autonomy.&lt;/p&gt;&lt;p&gt;Source: TecKNexus · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-02.html&quot;&gt;Dec 2, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
