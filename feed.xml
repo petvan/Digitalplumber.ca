@@ -6,166 +6,174 @@
     <atom:link href="https://digitalplumber.ca/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Daily AI-curated briefing for network engineers, NetDevOps and AIOps practitioners.</description>
     <language>en-ca</language>
-    <lastBuildDate>Wed, 09 Dec 2026 17:30:21 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 18:00:25 GMT</lastBuildDate>
     <item>
-      <title>LogicMonitor's Edwin AI correlates Splunk and Datadog alerts for SAP</title>
-      <link>https://itwire.com/business-it-news/data/logicmonitor-at-elevate-sydney-ending-the-alert-loop-and-teaching-machines-to-run-it</link>
-      <guid isPermaLink="true">https://itwire.com/business-it-news/data/logicmonitor-at-elevate-sydney-ending-the-alert-loop-and-teaching-machines-to-run-it</guid>
+      <title>Configuration changes caused 62% of November's major IT outages</title>
+      <link>https://www.logicmonitor.com/blog/change-risk-recent-outages</link>
+      <guid isPermaLink="true">https://www.logicmonitor.com/blog/change-risk-recent-outages</guid>
       <pubDate>Wed, 09 Dec 2026 10:00:00 GMT</pubDate>
       <category>AIOps &amp; Network Observability</category>
-      <description>&lt;p&gt;LogicMonitor's Edwin AI correlates events from Splunk and Datadog, with customers seeking deeper investigations using third-party data from Dynatrace and Elasticsearch. SAP deployed LogicMonitor across 250 office locations consolidating device monitoring, NetFlow, and syslog into one interface.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Event correlation across heterogeneous observability platforms addresses fragmentation in NOC tooling—critical for practitioners managing multi-vendor stacks.&lt;/p&gt;&lt;p&gt;Source: itwire · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;LogicMonitor analysis of November 2026 major outages found that configuration changes, updates, or maintenance activities drive IT disruption across Microsoft 365, FAA, AWS, and other critical systems. 62% of documented outages stem from configuration changes, updates, or maintenance operations.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Change risk patterns inform how NOC teams should prioritize change validation and observability instrumentation around deployment and config workflows.&lt;/p&gt;&lt;p&gt;Source: LogicMonitor · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>OpenShift 4.22 adds supported NVIDIA Spectrum-X Ethernet fabrics</title>
-      <link>https://fosswire.org/news/red-hat-openshift-422-gains-general-availability-support-for</link>
-      <guid isPermaLink="true">https://fosswire.org/news/red-hat-openshift-422-gains-general-availability-support-for</guid>
+      <title>Oracle picks HPE for gigawatt-scale AI data centre build</title>
+      <link>https://ca.investing.com/news/stock-market-news/hpe-at-barclays-tech-conference-networking-surge-lifts-outlook-93CH-5004850</link>
+      <guid isPermaLink="true">https://ca.investing.com/news/stock-market-news/hpe-at-barclays-tech-conference-networking-surge-lifts-outlook-93CH-5004850</guid>
       <pubDate>Wed, 09 Dec 2026 10:00:00 GMT</pubDate>
       <category>Data Center &amp; AI Networking</category>
-      <description>&lt;p&gt;OpenShift 4.22 now ships a certified stack driven by the NVIDIA Network Operator and NIC configuration operator to run single-plane Spectrum-X Ethernet fabrics for AI training clusters, aimed at AI Factory deployments where distributed GPU servers need high-bandwidth, low-latency interconnect.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; For platform teams running Kubernetes on Red Hat Enterprise Linux, this turns Spectrum-X from a manually integrated fabric into a certified, operator-managed path on OpenShift 4.22, reducing custom glue needed to stand up GPU-dense training clusters.&lt;/p&gt;&lt;p&gt;Source: FossWire · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;Oracle selected HPE for a gigawatt-scale, multi-data center AI deployment, which the company described as a competitive win. HPE increased its fiscal 2026 cumulative Networks for AI orders outlook to more than $3 billion and now expects fiscal 2027 networking revenue growth of high teens to low 20%.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Orders for AI networking reached $1.2 billion in Q4 FY 2026, leaving HPE with a $1.7 billion AI networking backlog. HPE increased networking purchase commitments by more than 25% from the prior quarter to secure supply, signaling sustained demand volatility and supply-chain tightness in AI fabric components.&lt;/p&gt;&lt;p&gt;Source: Investing.com · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>NVIDIA shifts agentic AI storage access to ConnectX SuperNICs</title>
-      <link>https://wisevoter.com/world/2026/12/02/nvidia-ai-storage-access-connectx-spectrum-x</link>
-      <guid isPermaLink="true">https://wisevoter.com/world/2026/12/02/nvidia-ai-storage-access-connectx-spectrum-x</guid>
+      <title>Nscale drops $1.65B Anyscale deal and delays IPO</title>
+      <link>https://explainx.ai/blog/nscale-drops-anyscale-1-65-billion-deal-cash-crunch-ray-users-december-2026</link>
+      <guid isPermaLink="true">https://explainx.ai/blog/nscale-drops-anyscale-1-65-billion-deal-cash-crunch-ray-users-december-2026</guid>
       <pubDate>Wed, 09 Dec 2026 10:00:00 GMT</pubDate>
       <category>Data Center &amp; AI Networking</category>
-      <description>&lt;p&gt;NVIDIA is moving agentic AI storage connections from BlueField-4 data processing units to ConnectX SuperNICs and Spectrum-X Ethernet under its Reference Architecture for Data Processing, with DDN, Dell and HPE announcing support.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; The change targets data movement bottlenecks that can limit AI workloads running on GPU clusters, placing networking hardware at the center of how GPU clusters reach storage, requiring teams building agentic AI systems to evaluate how their storage networks are configured.&lt;/p&gt;&lt;p&gt;Source: Wisevoter Tech Desk · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;Nscale is scrapping its planned $1.65 billion acquisition of Anyscale. Nscale pushed its planned New York listing to 2027 on December 3, with SEC filings changing acquisition payment from cash to Nscale equity, signaling capital constraints.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; The deal collapse and IPO delay signal financing tightness within AI neocloud operators despite massive backlog commitments. Practitioners relying on Nscale infrastructure should monitor contract security, power delivery timelines, and data center build schedules given delayed liquidity.&lt;/p&gt;&lt;p&gt;Source: Explainx · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Network devices still trust forged eMudhra certificates</title>
+      <title>Network devices still trust forged eMudhra certificates after browser blocks</title>
       <link>https://eclypsium.com/blog/emudhra-ca-compromise-network-devices/</link>
       <guid isPermaLink="true">https://eclypsium.com/blog/emudhra-ca-compromise-network-devices/</guid>
       <pubDate>Wed, 09 Dec 2026 10:00:00 GMT</pubDate>
       <category>Network Security</category>
-      <description>&lt;p&gt;Firefox and Chrome blocked the compromised eMudhra certificate authorities, but network devices' trust stores still accepted forged certificates; administrators must test what each device trusts and install vendor fixes. As of December 2, 2026, Cisco and others had published guidance, but Juniper Networks, Citrix, Palo Alto Networks, Dell, Nokia, Ubiquiti and MikroTik had not.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; An intermediate CA compromise creates substantially different risk from ordinary website certificate compromise, requiring operators to verify their firewalls, load balancers, and switches distrust the eight compromised keys.&lt;/p&gt;&lt;p&gt;Source: Eclypsium · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;Eight eMudhra intermediate CA private keys were compromised due to weak key generation; browsers blocked them in hours, but network appliances retain these in their own trust stores. Lab testing shows firewalls, switches, and load balancers from Cisco, Arista, and others still accept forged certificates. No confirmed malicious use yet, but ~30,000 legitimate certificates require replacement.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Network infrastructure device updates lag browser trust-store changes; audit and patch all appliances' certificate trust stores independently, starting with Arista and Cisco advisories.&lt;/p&gt;&lt;p&gt;Source: Eclypsium · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Critical Fortinet flaws expose 3,000 internet-facing management hosts</title>
-      <link>https://cybersecuritynews.com/critical-fortinet-vulnerabilities</link>
-      <guid isPermaLink="true">https://cybersecuritynews.com/critical-fortinet-vulnerabilities</guid>
+      <title>Veeam Service Provider Console flaws exploited in backup attacks</title>
+      <link>https://fieldeffect.com/blog/veeam-service-provider-console-vulnerabilities</link>
+      <guid isPermaLink="true">https://fieldeffect.com/blog/veeam-service-provider-console-vulnerabilities</guid>
       <pubDate>Wed, 09 Dec 2026 10:00:00 GMT</pubDate>
       <category>Network Security</category>
-      <description>&lt;p&gt;Two critical Fortinet vulnerabilities allow remote attackers to run code or commands on vulnerable FortiAnalyzer and FortiManager appliances without logging in. Censys identified 3,065 hosts running the products on the public internet as of December 8, 2026; about half had at least one of the two relevant TCP ports open.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Roughly two-thirds of exposed hosts were FortiAnalyzer systems; about 42% had TCP port 514 open, while about 63% of FortiManager hosts had TCP port 541 open—making internet-facing logging and management appliances accessible to unauthenticated exploitation.&lt;/p&gt;&lt;p&gt;Source: CyberSecurityNews · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;CVE-2026-58072 and CVE-2026-58073 in Veeam Service Provider Console were exploited in the wild beginning December 2, 2026, according to the Canadian Centre for Cyber Security. The two flaws allow unauthenticated attackers to chain together agent credential theft and arbitrary file writes leading to code execution on the console that manages backups for all connected tenants.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Veeam VSPC is a central management point for all backup infrastructure; compromise enables ransomware to disable backup-and-recovery, amplifying damage from simultaneous attacks on production systems.&lt;/p&gt;&lt;p&gt;Source: Field Effect / Canadian Centre for Cyber Security · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Microsoft patches one-request RCE in IIS, SharePoint and Exchange</title>
-      <link>https://www.helpnetsecurity.com/2026/12/09/nemesiis-cve-2026-142748-december-2026-patch-tuesday/</link>
-      <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/09/nemesiis-cve-2026-142748-december-2026-patch-tuesday/</guid>
+      <title>21-year-old Linux Netfilter flaw bypasses IPv6 firewall rules</title>
+      <link>https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/</guid>
       <pubDate>Wed, 09 Dec 2026 10:00:00 GMT</pubDate>
       <category>Network Security</category>
-      <description>&lt;p&gt;NemesIIS (CVE-2026-142748) is a critical unauthenticated RCE bug that affects millions of internet-facing hosts. The vulnerability is entirely logic-based, exploitable with a single HTTP request, affecting IIS instances with ASP.NET Framework ranging from Windows Server 2012 to Windows Server 2025, and watchTowr already flagged exploitation attempts.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; CVE-2026-142748 is a pre-authentication remote code execution vulnerability affecting Microsoft's IIS web server and ASP.NET; since it requires no authentication or memory corruption, mass exploitation is straightforward and fast to weaponize.&lt;/p&gt;&lt;p&gt;Source: Help Net Security · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. The vulnerability, tracked as CVE-2026-139281, has a CVSS severity score of 9.1 and affects the Linux kernel's Netfilter connection tracking (conntrack) subsystem.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Linux-based firewalls and routers worldwide—including industrial appliances—can be circumvented by crafted IPv6 fragment packets; patch all Linux firewall and router infrastructure and disable IPv6 where not essential.&lt;/p&gt;&lt;p&gt;Source: BleepingComputer · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Experiential Labs buys LLM observability startup Helicone</title>
-      <link>https://dealroom.co/news/179168-experiential-labs-acquires-llm-observability-startup-helicone/</link>
-      <guid isPermaLink="true">https://dealroom.co/news/179168-experiential-labs-acquires-llm-observability-startup-helicone/</guid>
+      <title>Netty TLS flaw lets attackers skip client certificates</title>
+      <link>https://github.com/netty/netty/security/advisories/GHSA-6xv6-9mgg-mfvc</link>
+      <guid isPermaLink="true">https://github.com/netty/netty/security/advisories/GHSA-6xv6-9mgg-mfvc</guid>
+      <pubDate>Wed, 09 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Network Security</category>
+      <description>&lt;p&gt;An attacker who can reach a non-mTLS context on the listener can obtain a completed TLS handshake on the 'ClientAuth.REQUIRE' context without presenting any client certificate. CVE-2026-147429 affects Netty 4.2.18.Final (latest at time of report) and 4.1.115.Final with 'netty-tcnative-boringssl-static' (BoringSSL, tcnative 2.0.84) on TLS 1.2 and TLS 1.3.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Applications using Netty for mTLS endpoint protection (gRPC, Kafka, service-to-service auth) can be bypassed; test and upgrade all JVM-based services on Netty immediately to 4.1.140.Final or later.&lt;/p&gt;&lt;p&gt;Source: Netty GitHub security advisory · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Kora Security leaves stealth with $20M for security agents</title>
+      <link>https://techstartups.com/2026/12/08/kora-security-emerges-from-stealth-with-20m-in-seed-funding-to-build-custom-ai-agents-for-cybersecurity-teams/</link>
+      <guid isPermaLink="true">https://techstartups.com/2026/12/08/kora-security-emerges-from-stealth-with-20m-in-seed-funding-to-build-custom-ai-agents-for-cybersecurity-teams/</guid>
       <pubDate>Wed, 09 Dec 2026 10:00:00 GMT</pubDate>
       <category>Startups &amp; Funding</category>
-      <description>&lt;p&gt;Experiential Labs acquired open-source LLM observability startup Helicone on December 6, consolidating gateway and observability infrastructure. The acquisition marks the second ownership change for Helicone in 2026, following Mintlify's March acquisition.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Demonstrates consolidation trend: observability and gateway infrastructure converging into unified platforms—critical pattern for NetDevOps practitioners managing AI workload telemetry and traffic steering across diverse LLM applications.&lt;/p&gt;&lt;p&gt;Source: Dealroom.co · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;Tel Aviv-based Kora Security emerged from stealth on December 7, 2026 with $20M in seed funding led by Team8 and Striker to build and deploy custom AI agents for enterprise security operations. The startup embeds forward-deployed engineers within customer security teams to build, monitor, and manage agents with accountability for real security outcomes.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Demonstrates a new operating model for security automation that shifts from tool-centric to outcome-accountable agent management, relevant to ops teams deploying AI for incident response and threat triage at scale.&lt;/p&gt;&lt;p&gt;Source: TechCrunch / SecurityWeek · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Palo Alto Networks buys Applied Compute for $4.5 billion</title>
-      <link>https://wisevoter.com/world/us/2026/12/04/palo-alto-networks-applied-compute-acquisition/</link>
-      <guid isPermaLink="true">https://wisevoter.com/world/us/2026/12/04/palo-alto-networks-applied-compute-acquisition/</guid>
+      <title>Baseten raises $3B at $30B valuation on inference demand</title>
+      <link>https://www.datacenterdynamics.com/en/news/ai-workload-platform-baseten-secures-3bn-in-series-g-funding-round-following-recent-15bn-raise/</link>
+      <guid isPermaLink="true">https://www.datacenterdynamics.com/en/news/ai-workload-platform-baseten-secures-3bn-in-series-g-funding-round-following-recent-15bn-raise/</guid>
       <pubDate>Wed, 09 Dec 2026 10:00:00 GMT</pubDate>
       <category>Startups &amp; Funding</category>
-      <description>&lt;p&gt;Palo Alto Networks announced a $4.5 billion acquisition of Applied Compute, an AI infrastructure startup focused on training customized open-weight models. The acquisition extends Palo Alto's footprint beyond security into AI training infrastructure.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Marks strategic shift by security vendors into AI infrastructure: signals that secure compute and observability of AI workloads are now inseparable—reshaping competitive dynamics for practitioners managing secure, compliant AI training pipelines.&lt;/p&gt;&lt;p&gt;Source: Wisevoter · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;AI inference platform Baseten announced a $3 billion Series G at a $30 billion valuation on December 3, 2026, led by Sands Capital and Altimeter Capital. The round closed across two tranches at $26B and $30B valuations, with Baseten reporting ARR tripled since June and customer base including Canva, Cognition, Coinbase, Datadog, and HubSpot.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Signals massive investor conviction in managed inference infrastructure; relevant to NetOps practitioners deploying AI workloads and managing inference-layer networking, observability, and cost optimization for AI-native applications.&lt;/p&gt;&lt;p&gt;Source: TechCrunch / DataCenter Dynamics · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Viktor raises $100M for multi-day AI job automation</title>
-      <link>https://aiweekly.co/alerts/viktor-raises-100m-series-b-led-by-dst-at-2b-valuation</link>
-      <guid isPermaLink="true">https://aiweekly.co/alerts/viktor-raises-100m-series-b-led-by-dst-at-2b-valuation</guid>
+      <title>KULR eliminates CTO role in leadership reshuffle</title>
+      <link>https://www.globenewswire.com/news-release/2026/12/08/3417189/0/en/kulr-aligns-leadership-to-scale-battery-production-and-drive-commercial-growth.html</link>
+      <guid isPermaLink="true">https://www.globenewswire.com/news-release/2026/12/08/3417189/0/en/kulr-aligns-leadership-to-scale-battery-production-and-drive-commercial-growth.html</guid>
       <pubDate>Wed, 09 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Startups &amp; Funding</category>
-      <description>&lt;p&gt;Warsaw-based Viktor raised $100M Series B led by DST Global at $2B valuation, reaching from $450M in May. Alongside funding, Viktor launched Viktor Jobs, enabling AI agents to execute multi-day automation workflows with human approval gates for irreversible actions.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Validates market for autonomous workflow agents with multi-step execution and audit controls—a pattern emerging in AIOps: enterprises need agents that can run extended operations while preserving human oversight and compliance logging.&lt;/p&gt;&lt;p&gt;Source: AI Weekly · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <category>People Moves</category>
+      <description>&lt;p&gt;KULR Technology Group appointed Peter J. Hughes as Senior Vice President effective December 4, 2026, with responsibility for engineering, production operations, sales and information systems, eliminating the Chief Technology Officer position. Dr. William Walker, CTO since November 2022, transitioned to Vice President of Advanced Technologies.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; VP-level restructuring consolidates infrastructure and operations under a single SVP, relevant to practitioners overseeing energy systems and AI-enabled manufacturing platforms at scale.&lt;/p&gt;&lt;p&gt;Source: Globe Newswire / KULR Technology Group Press Release · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Red Hat AI 3.6 isolates agent execution with OpenShell</title>
-      <link>https://lifestyleandtech.co.za/ai-cloud/article/2026-12-09/red-hat-brings-autonomous-ai-agents-under-enterprise-control-with-red-hat-ai-3-6</link>
-      <guid isPermaLink="true">https://lifestyleandtech.co.za/ai-cloud/article/2026-12-09/red-hat-brings-autonomous-ai-agents-under-enterprise-control-with-red-hat-ai-3-6</guid>
-      <pubDate>Wed, 09 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Agentic AI &amp; MCP</category>
-      <description>&lt;p&gt;Red Hat announced Red Hat AI 3.6, extending its enterprise AI platform to bring autonomous agents under strict operational control, introducing OpenShell for isolated agent execution and expanding AI gateway capabilities to govern business tools and external models, plus multi-cluster Models-as-a-Service (MaaS) capabilities.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Operations teams using Red Hat infrastructure can now enforce runtime isolation on agents, rate-limit external model calls, and govern cross-cluster agent deployments—critical controls for environments where agents access production infrastructure or sensitive APIs.&lt;/p&gt;&lt;p&gt;Source: Red Hat · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IETF draft gives each AI agent its own OAuth credentials</title>
-      <link>https://labs.cloudsecurityalliance.org/research/frontier-ready-daily-20261209/</link>
-      <guid isPermaLink="true">https://labs.cloudsecurityalliance.org/research/frontier-ready-daily-20261209/</guid>
+      <title>NetBrain cuts token costs for agentic network troubleshooting</title>
+      <link>https://www.sdxcentral.com/news/exclusive-netbrain-to-combat-spiraling-ai-costs-with-token-efficient-network-operations/</link>
+      <guid isPermaLink="true">https://www.sdxcentral.com/news/exclusive-netbrain-to-combat-spiraling-ai-costs-with-token-efficient-network-operations/</guid>
       <pubDate>Wed, 09 Dec 2026 10:00:00 GMT</pubDate>
       <category>Agentic AI &amp; MCP</category>
-      <description>&lt;p&gt;On December 9, 2026, Help Net Security reported Workload Authorization Grant (WAG), an OAuth-based mechanism that lets an agent present a short-lived grant from a workload identity provider. IETF draft backed by five vendors; one large enterprise already uses the mechanism to connect agents to internal MCP servers with per-agent identity isolation.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Operations and SRE teams can now issue per-agent credentials (non-human identities) via OAuth, eliminating shared service accounts and enabling fine-grained access control, audit trails, and revocation per agent instance running in production.&lt;/p&gt;&lt;p&gt;Source: Cloud Security Alliance Labs · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;NetBrain introduced a &amp;quot;token-efficient AI architecture&amp;quot; for its Agentic NetOps Platform that filters LLM inputs down to relevant, current data instead of full configuration files or raw telemetry, cutting the cost of AI-driven network troubleshooting. Once an AI-diagnosed fix is validated by an engineer, it is saved as a reusable runbook capable of running with minimal token use.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; The platform addresses what Gartner coined &amp;quot;context inflation,&amp;quot; offering NetOps teams a practical way to reduce LLM token spend while maintaining agent reasoning accuracy—critical for teams balancing autonomous operations mandates with CFO cost scrutiny.&lt;/p&gt;&lt;p&gt;Source: SDxCentral · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>LangChain publishes guide to building always-on persistent agents</title>
-      <link>https://aitoolly.com/ai-news/2026-12-09</link>
-      <guid isPermaLink="true">https://aitoolly.com/ai-news/2026-12-09</guid>
+      <title>Cisco adds partner agentic workflows to Meraki and Cloud Control</title>
+      <link>https://blogs.cisco.com/networking/drive-netops-efficiency-with-the-cisco-agentic-workflows-ecosystem</link>
+      <guid isPermaLink="true">https://blogs.cisco.com/networking/drive-netops-efficiency-with-the-cisco-agentic-workflows-ecosystem</guid>
       <pubDate>Wed, 09 Dec 2026 10:00:00 GMT</pubDate>
       <category>Agentic AI &amp; MCP</category>
-      <description>&lt;p&gt;LangChain published a new guide titled 'Building Persistent Agents', focusing on AI agents that work toward long-term goals, remain always on, improve over time, and span across various teams and tools. Addresses operationalizing agents beyond single-shot tasks to multi-session, goal-oriented workflows.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Infrastructure teams building custom agent deployments can reference LangChain's architectural patterns for multi-day incident remediation, continuous compliance checking, and cross-team automation workflows—critical for move from chatbot-style tools to truly autonomous operational systems.&lt;/p&gt;&lt;p&gt;Source: LangChain · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;Cisco is bringing its agentic ecosystem into the Cisco App Marketplace with Cisco Agentic Workflows, allowing teams in Cisco Cloud Control and the Meraki dashboard to start with Cisco-verified partner-built workflows from the Workflows Exchange or build their own using adapter actions for the tools they already use.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Cisco Agentic Workflows lets NetOps teams trigger low- and no-code automation across Catalyst Center, Catalyst SD-WAN, ISE and third-party tools via webhooks, schedules or the Cisco AI Assistant, giving operators a governed execution layer for multi-domain automation without custom scripting.&lt;/p&gt;&lt;p&gt;Source: Cisco Blogs · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Bell and Nokia complete first AI-RAN call on commercial 5G</title>
-      <link>https://mobilesyrup.com/2026/12/02/bell-nokia-ai-powered-5g-calls-testing</link>
-      <guid isPermaLink="true">https://mobilesyrup.com/2026/12/02/bell-nokia-ai-powered-5g-calls-testing</guid>
+      <title>Cisco ran a live agentic SOC at Cisco Live Melbourne</title>
+      <link>https://blogs.cisco.com/security/clapjc-agentic-soc</link>
+      <guid isPermaLink="true">https://blogs.cisco.com/security/clapjc-agentic-soc</guid>
       <pubDate>Wed, 09 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Telco &amp; Cable AI</category>
-      <description>&lt;p&gt;Bell and Nokia announced a milestone with the successful completion of a 5G call using AI-RAN (Radio Access Network) technology that integrates AI directly into the radio network, creating a programmable platform that continuously improves. The achievement used Nokia AI-RAN technology and NVIDIA accelerated computing connected to Bell's commercial network.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; AI at the radio layer can dynamically optimize network resources, improve capacity and respond faster to changing traffic patterns, part of the broader journey toward more intelligent and autonomous networks.&lt;/p&gt;&lt;p&gt;Source: Bell Canada / Mobile Syrrup · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Agentic AI &amp; MCP</category>
+      <description>&lt;p&gt;Cisco deployed a full-scale, live Agentic SOC at Cisco Live APJC 2026 in Melbourne, unifying network infrastructure, cloud security controls, and AI-driven analytics into an autonomous defense engine. Multi-agent AI workers autonomously correlated observables, enriched entities with threat intelligence, and evaluated asset criticality in seconds.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Demonstrates production-ready multi-agent architecture combining Cisco Cloud Control, Splunk Enterprise Security, Endace packet analysis, and autonomous reasoning—a blueprint for how operations teams can architect agent-driven incident detection and response at scale.&lt;/p&gt;&lt;p&gt;Source: Cisco Blogs · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>SK Telecom adds AI computing to existing 5G base stations</title>
-      <link>https://en.sedaily.com/business/2026/12/09/koreas-big-three-telecoms-race-for-physical-ai-ahead-of-6g</link>
-      <guid isPermaLink="true">https://en.sedaily.com/business/2026/12/09/koreas-big-three-telecoms-race-for-physical-ai-ahead-of-6g</guid>
-      <pubDate>Wed, 09 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Telco &amp; Cable AI</category>
-      <description>&lt;p&gt;South Korea's three mobile carriers showcased next-generation network technologies that merge AI computing with existing networks, along with physical AI services built on them, at '6G Vision Fest 2026' held on Dec. 9. SK Telecom unveiled its 'Hyper AI Network' technology, which adds AI computing capability to existing telecom base stations.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; South Korea's three mobile carriers are combining artificial intelligence computing functions with their existing telecom infrastructure in a bid to seize an early lead in the physical AI market. This directly impacts North American operators' competitive positioning in edge compute infrastructure.&lt;/p&gt;&lt;p&gt;Source: Seoul Economic Daily · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>T-Mobile uses AI to predict outages from network upgrades</title>
-      <link>https://www.axios.com/2026/12/08/us-telecom-ai-cyberattacks</link>
-      <guid isPermaLink="true">https://www.axios.com/2026/12/08/us-telecom-ai-cyberattacks</guid>
-      <pubDate>Wed, 09 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Telco &amp; Cable AI</category>
-      <description>&lt;p&gt;America's telecom giants are working at breakneck speeds to fend off a new wave of AI-powered hackers. T-Mobile is already using AI to predict whether updating network equipment could inadvertently cause an outage. AI tools that automatically stop attacks and fix software flaws are lagging behind AI hacking tools.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; AI security operations have to figure out how to keep up with the speed of AI attackers. This directly impacts network resilience strategy and incident response automation for telco infrastructure teams.&lt;/p&gt;&lt;p&gt;Source: Axios · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>New RFC lets YANG servers flag immutable configuration nodes</title>
-      <link>https://www.rfc-editor.org/info/rfc10099/</link>
-      <guid isPermaLink="true">https://www.rfc-editor.org/info/rfc10099/</guid>
+      <title>SmartNIC dataplane PTP slashes clock correction latency</title>
+      <link>https://arxiv.org/pdf/2612.04149</link>
+      <guid isPermaLink="true">https://arxiv.org/pdf/2612.04149</guid>
       <pubDate>Wed, 09 Dec 2026 10:00:00 GMT</pubDate>
       <category>Research, Standards &amp; Industry</category>
-      <description>&lt;p&gt;This RFC defines a mechanism to formally document system-provided nodes that are immutable using a YANG metadata annotation called 'immutable' to flag which nodes are immutable. Clients can use the 'immutable' annotations provided by the server to know beforehand why certain configuration requests will fail; the flag is descriptive, not prescriptive.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Updates RFC 8040 and RFC 8526; enables automated network management clients to discover immutable config elements upfront, reducing failed transactions and improving NETCONF/RESTCONF reliability in production systems.&lt;/p&gt;&lt;p&gt;Source: IETF · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;Proposes SmartNIC architecture for in-network PTP processing that integrates P4-programmable pipeline and custom RTL logic, moving the entire synchronization loop into the dataplane. Demonstrates up to 12,650x (99.992%) reduction in PHC correction latency, achieving faster convergence and higher synchronization quality than host-based PTP.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Convergence time reduced from ~4.3s to 0.2s across synchronization rates, enabling sub-millisecond precision time synchronization for latency-sensitive distributed cloud workloads and AI training clusters.&lt;/p&gt;&lt;p&gt;Source: arXiv · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>No synthetic network data strategy works across all tasks</title>
+      <title>No synthetic data augmentation strategy wins across network tasks</title>
       <link>https://arxiv.org/abs/2612.03911</link>
       <guid isPermaLink="true">https://arxiv.org/abs/2612.03911</guid>
       <pubDate>Wed, 09 Dec 2026 10:00:00 GMT</pubDate>
       <category>Research, Standards &amp; Industry</category>
-      <description>&lt;p&gt;Researchers including Zerui Chen and Vyas Sekar ran 18,611 downstream training runs using seven generative models and five network datasets including telemetry, NetFlow and packet captures to evaluate synthetic data augmentation. Synthetic augmentation has no universally effective strategy; historical augmentation leads in classification gains while local augmentation limits average losses most in anomaly detection and regression.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Provides practitioners evidence-based guidance on when synthetic network data actually improves model performance for security and performance tasks; addresses long-standing uncertainty in the community about data augmentation effectiveness.&lt;/p&gt;&lt;p&gt;Source: arXiv · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;Systematizes synthetic network data augmentation by evaluating strategies across seven generative models, five datasets, and 18,611 downstream training runs. Finds no single strategy wins universally: Cross-Time augmentation achieves 2.23 percentage point macro-F1 improvement for classification, while no-augmentation baseline remains important for anomaly detection and regression.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Strategy choice, not generator choice alone, is central to data augmentation decisions for networking applications—practitioners must match augmentation approach to task type rather than applying one-size-fits-all solutions.&lt;/p&gt;&lt;p&gt;Source: arXiv · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Anthropic loss curves show unreleased models ahead of OpenAI</title>
-      <link>https://agihunt.info/en/daily/2026-12-06</link>
-      <guid isPermaLink="true">https://agihunt.info/en/daily/2026-12-06</guid>
+      <title>RFC 10099 defines immutable flag for YANG configuration nodes</title>
+      <link>https://www.rfc-editor.org/info/rfc10099/</link>
+      <guid isPermaLink="true">https://www.rfc-editor.org/info/rfc10099/</guid>
+      <pubDate>Wed, 09 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Research, Standards &amp; Industry</category>
+      <description>&lt;p&gt;Defines YANG metadata annotation called 'immutable' to formally document server-provided data nodes that cannot be modified after initialization. Uses RFC 7952 YANG metadata to attach boolean immutable flags to configuration nodes, enabling clients to discover immutability constraints at the instance level.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Provides NetDevOps automation platforms with a standard YANG mechanism to discover immutable configuration nodes, enabling smarter orchestration that skips modification attempts on locked system parameters and predefined rules.&lt;/p&gt;&lt;p&gt;Source: RFC Editor · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>OpenAI retires GPT-5 and o3 API models December 11</title>
+      <link>https://fourweekmba.com/ai-openai-shuts-off-gpt-5-o3-and-4-other-api-models-on-dec-11/</link>
+      <guid isPermaLink="true">https://fourweekmba.com/ai-openai-shuts-off-gpt-5-o3-and-4-other-api-models-on-dec-11/</guid>
       <pubDate>Wed, 09 Dec 2026 10:00:00 GMT</pubDate>
       <category>AI Model Providers</category>
-      <description>&lt;p&gt;Anthropic co-founder Jared Kaplan disclosed pretraining loss trends from Claude 1 through three unreleased internal models, with the strongest internal model reaching ~187 on the Epoch scale—approximately 6 points ahead of the strongest released Claude and showing ~4–5 months of head start over OpenAI's best model.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Provides concrete capability metrics for frontier models, informing infrastructure planning and cost/performance decisions for teams evaluating Claude vs GPT deployments.&lt;/p&gt;&lt;p&gt;Source: AGI HUNT · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;OpenAI will shut down six API models on December 11, 2026: gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 and o3-pro. Listed replacements: gpt-6.2-sol for gpt-5 and o3; gpt-6.1-terra for gpt-5-mini; gpt-6-luna for gpt-5-nano.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Organizations using gpt-5 or o3 must migrate to GPT-6 equivalents by Dec 11; model families have breaking API changes in replacements (tool calling, reasoning modes).&lt;/p&gt;&lt;p&gt;Source: FourWeekMBA · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Microsoft president asks Washington to gain power to block AI releases</title>
-      <link>https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html</link>
-      <guid isPermaLink="true">https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html</guid>
+      <title>Google DeepMind releases Nano Banana 3 for layered editing</title>
+      <link>https://journalarta.com/en/2026/12/09/ai-news-december-9-2026/</link>
+      <guid isPermaLink="true">https://journalarta.com/en/2026/12/09/ai-news-december-9-2026/</guid>
       <pubDate>Wed, 09 Dec 2026 10:00:00 GMT</pubDate>
-      <category>AI Industry &amp; Policy</category>
-      <description>&lt;p&gt;Microsoft's Brad Smith recommended limits on the development and use of advanced AI, giving the federal government the power to block releases. Smith wrote that AI is slipping beyond control, citing rogue AI agents and rising data breaches.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; The proposal targets dangerous AI, safety regulations for advanced models, misuse prevention, incident response capabilities, and international collaboration—a direct signal that enterprise governance frameworks will face federal mandates soon.&lt;/p&gt;&lt;p&gt;Source: CNBC · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <category>AI Model Providers</category>
+      <description>&lt;p&gt;Google DeepMind released Nano Banana 3 on December 8, an image model adapted from Gemini 3.6 Flash designed for step-by-step editing rather than full regeneration. It changes one object at a time, splits images into editable layers, outputs transparent backgrounds, and upscales to 8K.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Provides an alternative image editing workflow for practitioners needing granular, layer-based control over generated images without full regeneration overhead.&lt;/p&gt;&lt;p&gt;Source: journalarta.com · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>EU now requires machine-readable marking of older generative AI</title>
-      <link>https://www.lexology.com/library/detail.aspx?g=bdb45329-1395-494b-837e-9f0cf28a1fa6</link>
-      <guid isPermaLink="true">https://www.lexology.com/library/detail.aspx?g=bdb45329-1395-494b-837e-9f0cf28a1fa6</guid>
+      <title>Cohere releases open-weight Transcribe 2 and Nano speech models</title>
+      <link>https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/</link>
+      <guid isPermaLink="true">https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/</guid>
+      <pubDate>Wed, 09 Dec 2026 10:00:00 GMT</pubDate>
+      <category>AI Model Providers</category>
+      <description>&lt;p&gt;Cohere released Transcribe 2 and Nano, two downloadable speech recognition models supporting 14 languages with automatic language detection, word-level timestamps, and word-for-word or cleaned-up transcript options. Transcribe 2 achieved 4.39% word error rate on English test datasets; both are Apache 2.0 licensed.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Provides on-premises speech-to-text options for practitioners who need local inference without API dependencies or licensing friction; Nano variant enables device-local deployment.&lt;/p&gt;&lt;p&gt;Source: The Neuron · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>F5 buys AI agent security startup Zenity for $700M</title>
+      <link>https://www.sdxcentral.com/news/f5-to-acquire-ai-agent-security-startup-zenity-for-700m/</link>
+      <guid isPermaLink="true">https://www.sdxcentral.com/news/f5-to-acquire-ai-agent-security-startup-zenity-for-700m/</guid>
       <pubDate>Wed, 09 Dec 2026 10:00:00 GMT</pubDate>
       <category>AI Industry &amp; Policy</category>
-      <description>&lt;p&gt;As of December 2, 2026, new provisions of the EU AI Regulation took effect, including labeling requirements for generative AI systems placed on the market before August 2, 2026. Two new prohibitions also became effective on December 2, 2026.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Organizations should treat the December 2, 2026 date as an immediate compliance trigger—vendors selling into EU must immediately implement machine-readable detection markers and prohibited-use enforcement or face enforcement action.&lt;/p&gt;&lt;p&gt;Source: Lexology · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;F5 plans to acquire AI agent security startup Zenity for $700 million, snapping up an upstart building a platform for securing agents and mapping their behaviors inside enterprise networks, with integration into F5's AI Security Platform extending agent controls to apps, APIs, and models.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; 47% of organizations reported a security incident involving an AI agent in the past year, making Zenity's behavioral agent mapping and F5's inline enforcement a concrete technical solution for enterprise AIOps security posture.&lt;/p&gt;&lt;p&gt;Source: SDxCentral · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Goldman Sachs names AI swing states with critical leverage</title>
+      <link>https://www.goldmansachs.com/what-we-do/goldman-sachs-global-institute/articles/the-ai-swing-states-bargaining-for-power-in-the-ai-economy</link>
+      <guid isPermaLink="true">https://www.goldmansachs.com/what-we-do/goldman-sachs-global-institute/articles/the-ai-swing-states-bargaining-for-power-in-the-ai-economy</guid>
+      <pubDate>Wed, 09 Dec 2026 10:00:00 GMT</pubDate>
+      <category>AI Industry &amp; Policy</category>
+      <description>&lt;p&gt;A Goldman Sachs Global Institute report argues the AI race has concentrated power in the US and China while creating leverage for a small group of AI swing states that possess capabilities or capital that Washington, Beijing, and AI companies need but cannot readily reproduce.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; These AI swing states have a short window to turn the world's dependence on their resources into lasting economic and political influence. For infrastructure teams, this signals geopolitical risks to AI supply chains: semiconductor allocation, data-center siting, and power sourcing decisions now depend on diplomatic bargaining, not just engineering or cost efficiency.&lt;/p&gt;&lt;p&gt;Source: Goldman Sachs Global Institute · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-09.html&quot;&gt;Dec 9, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Config changes caused 62% of November's major outages</title>
@@ -798,14 +806,6 @@
       <pubDate>Thu, 03 Dec 2026 10:00:00 GMT</pubDate>
       <category>AIOps &amp; Network Observability</category>
       <description>&lt;p&gt;Datadog announced autonomous Bits AI capabilities enabling detection, investigation, and remediation without manual triage, plus AI Observability and AI Control Plane for governing agent behavior. Bits AI Agent Observability integrates production feedback, evaluation scoring, and automated agent improvement.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Shifts NOC workflows from alert triage to autonomous remediation; Bits AI moves teams toward hands-off operations while maintaining policy-driven guardrails, reducing MTTR and manual investigation overhead.&lt;/p&gt;&lt;p&gt;Source: Datadog News · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-03.html&quot;&gt;Dec 3, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>BGP hijack diverts hashrate from 1,000 Bitcoin mining sites</title>
-      <link>https://hwbusters.com/news/forged-bgp-route-diverted-up-to-1-9-eh-s-from-bitcoin-miners-and-their-rigs-never-noticed/</link>
-      <guid isPermaLink="true">https://hwbusters.com/news/forged-bgp-route-diverted-up-to-1-9-eh-s-from-bitcoin-miners-and-their-rigs-never-noticed/</guid>
-      <pubDate>Thu, 03 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Routing &amp; Internet</category>
-      <description>&lt;p&gt;Attackers diverted up to 1.9 EH/s of Bitcoin mining hashrate using BGP hijacking against unencrypted Stratum V1 connections across 1,000+ mining sites. Braiins documented 19 episodes in Latin America between November 7–12 and four episodes mostly in Europe on November 20, lasting 6–49 minutes each and catching 1,050–1,600 sites per episode.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Networks enforcing RPKI validation rejected the forged route, but widespread RPKI deployment remains incomplete. Mining infrastructure's reliance on unencrypted pool connections is now proven exploitable via BGP hijacking at layer 7.&lt;/p&gt;&lt;p&gt;Source: Hardware Busters · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-03.html&quot;&gt;Dec 3, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
