@@ -6,7 +6,111 @@
     <atom:link href="https://digitalplumber.ca/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Daily AI-curated briefing for network engineers, NetDevOps and AIOps practitioners.</description>
     <language>en-ca</language>
-    <lastBuildDate>Sun, 13 Dec 2026 02:04:53 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 01:49:05 GMT</lastBuildDate>
+    <item>
+      <title>Network monitoring tools shift from SNMP to service-aware visibility</title>
+      <link>https://sematext.com/blog/top-network-monitoring-tools/</link>
+      <guid isPermaLink="true">https://sematext.com/blog/top-network-monitoring-tools/</guid>
+      <pubDate>Sun, 13 Dec 2026 10:00:00 GMT</pubDate>
+      <category>AIOps &amp; Network Observability</category>
+      <description>&lt;p&gt;Comparative analysis of 2026 network monitoring landscape covering ThousandEyes, Datadog, LogicMonitor, Dynatrace and others; emphasizes shift from SNMP-only tools to service-aware visibility with tight correlation across logs, metrics, and traces. Edwin AI for anomaly detection and event correlation highlighted.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Provides NOC operators with current evaluation criteria for observability platforms—shift from device-centric to service-aware correlation and cloud-native integration essential for 2026 deployments.&lt;/p&gt;&lt;p&gt;Source: Sematext · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-13.html&quot;&gt;Dec 13, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Nscale pauses 8GW Anthropic data center over Nvidia financing</title>
+      <link>https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/</guid>
+      <pubDate>Sun, 13 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Data Center &amp; AI Networking</category>
+      <description>&lt;p&gt;Nscale is pausing construction on its 8-gigawatt West Virginia data center for Anthropic due to financing delays with NVIDIA, expected to resume in Q1 2027. The halt reflects broader challenges in securing capital for hyperscale AI infrastructure buildout amid NVIDIA's strategic lending constraints.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Neocloud expansion and GPU cluster deployment timelines directly impact network infrastructure procurement; delays cascade through Ethernet fabric, optics, and cooling supply chains.&lt;/p&gt;&lt;p&gt;Source: TechCrunch · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-13.html&quot;&gt;Dec 13, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Attackers exploit authentication bypasses in FortiManager and PAN-OS</title>
+      <link>https://dwightsamuels1.substack.com/p/two-security-tools-became-the-way</link>
+      <guid isPermaLink="true">https://dwightsamuels1.substack.com/p/two-security-tools-became-the-way</guid>
+      <pubDate>Sun, 13 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Network Security</category>
+      <description>&lt;p&gt;Fortinet disclosed a critical 9.6-rated authentication bypass in FortiManager and FortiAnalyzer that lets attackers run commands without a password via crafted web requests, with active exploitation already confirmed. Palo Alto Networks published CVE-2026-0342, an SAML signature verification bypass in PAN-OS, with both vendors' advisories released December 9, 2026.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; These exploit consoles and gateways controlling other security gear; patches exist for all three vendors' flaws but federal agencies have only until December 13 for mandatory remediation with forensic triage.&lt;/p&gt;&lt;p&gt;Source: Security advisory synthesis (Fortinet PSIRT FG-IR-26-290, Palo Alto CVE-2026-0342, CISA KEV) · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-13.html&quot;&gt;Dec 13, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>CISA orders federal fixes for four exploited vulnerabilities</title>
+      <link>https://wisevoter.com/world/us/2026/12/11/cisa-adds-four-exploited-vulnerabilities</link>
+      <guid isPermaLink="true">https://wisevoter.com/world/us/2026/12/11/cisa-adds-four-exploited-vulnerabilities</guid>
+      <pubDate>Sun, 13 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Network Security</category>
+      <description>&lt;p&gt;CISA added four vulnerabilities to its Known Exploited Vulnerabilities catalog on December 11, covering CVE-2026-0342 (Palo Alto PAN-OS), CVE-2026-105519 (Microsoft Windows IIS), CVE-2026-136858 (JetBrains TeamCity), and CVE-2026-147577 (Fortinet FortiAnalyzer/FortiManager). Federal agencies must remediate the first two critical flaws by December 13 with mandatory forensic triage.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Network operators managing firewall consoles and IIS-based infrastructure have only 2–3 days to patch and investigate compromise with forensic triage; CVE-2026-105519 triggered an emergency out-of-band Microsoft update due to active exploitation.&lt;/p&gt;&lt;p&gt;Source: CISA Known Exploited Vulnerabilities catalog · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-13.html&quot;&gt;Dec 13, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Formal raises $35M to police AI agents at network layer</title>
+      <link>https://siliconangle.com/2026/12/08/formal-raises-35m-to-enforce-least-privilege-security-for-ai-agents-at-the-network-layer/</link>
+      <guid isPermaLink="true">https://siliconangle.com/2026/12/08/formal-raises-35m-to-enforce-least-privilege-security-for-ai-agents-at-the-network-layer/</guid>
+      <pubDate>Sun, 13 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Startups &amp; Funding</category>
+      <description>&lt;p&gt;Formal announced a $35 million Series A led by Andreessen Horowitz to enforce least-privilege security for AI agents' access to enterprise data via network-layer access control, announced December 8, 2026. The startup's programmable proxy sits between agents, people and the systems they access, applying security policies at the network layer without relying on the agent to enforce them.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Network and security teams can now enforce zero-trust access policies for AI agents at the network perimeter, moving access control from endpoint or identity tools to a dedicated infrastructure layer; treats agent-access security as its own product category.&lt;/p&gt;&lt;p&gt;Source: SiliconANGLE · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-13.html&quot;&gt;Dec 13, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Brain Co. raises $150M for auditable agents in regulated work</title>
+      <link>https://dealroom.co/news/180078-brain-co-lands-150m-series-b-at-1b-valuation-to-scale-ai-agents/</link>
+      <guid isPermaLink="true">https://dealroom.co/news/180078-brain-co-lands-150m-series-b-at-1b-valuation-to-scale-ai-agents/</guid>
+      <pubDate>Sun, 13 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Startups &amp; Funding</category>
+      <description>&lt;p&gt;Brain Co., a San Francisco startup building secure, auditable AI agents for regulated industries, raised $150 million in a Series B round led by Kleiner Perkins at a $1 billion valuation on December 8, 2026. The company embeds engineers and domain experts with customer teams to turn general-purpose AI into working systems for insurers, financial institutions, real estate firms, and state and local governments.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Infrastructure and operations teams in regulated industries (finance, insurance, government) can now deploy AI agents with built-in auditability and governance; establishes that investors fund operational AI with accountability, not just model access or chat interfaces.&lt;/p&gt;&lt;p&gt;Source: Dealroom · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-13.html&quot;&gt;Dec 13, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>New Relic names Michelle Murphy to lead EMEA</title>
+      <link>https://securitybrief.co.uk/story/new-relic-names-michelle-murphy-to-lead-emea-growth</link>
+      <guid isPermaLink="true">https://securitybrief.co.uk/story/new-relic-names-michelle-murphy-to-lead-emea-growth</guid>
+      <pubDate>Sun, 13 Dec 2026 10:00:00 GMT</pubDate>
+      <category>People Moves</category>
+      <description>&lt;p&gt;New Relic appointed Michelle Murphy as Senior Vice President and General Manager of EMEA, overseeing European, Middle Eastern and African operations. Murphy previously held Global Chief Revenue Officer roles at CoachHub and held senior leadership at Splunk, Flexera, and Microsoft with over 25 years in technology.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; VP-level regional leadership hire signals New Relic's focus on EMEA compliance, data sovereignty, and growth as customers face tighter observability and AI governance requirements.&lt;/p&gt;&lt;p&gt;Source: Security Brief · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-13.html&quot;&gt;Dec 13, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Gartner says standalone agentic NetOps vendors must prove more</title>
+      <link>https://www.cybersecurityinstitute.com/blog/?p=6436</link>
+      <guid isPermaLink="true">https://www.cybersecurityinstitute.com/blog/?p=6436</guid>
+      <pubDate>Sun, 13 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Agentic AI &amp; MCP</category>
+      <description>&lt;p&gt;Gartner warned that independent agentic NetOps vendors must prove more than multivendor support or lose ground to infrastructure-embedded platforms and observability providers. Network to Code's Nautobot governance app shipped on December 10 and NetClaw 2.0 on December 11.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Nautobot's governance app and NetClaw 2.0 set a public baseline: agent identity, scope limits, change windows, approvals and audit, directly shaping how ops teams implement production autonomous workflows.&lt;/p&gt;&lt;p&gt;Source: CyberSecurity Institute · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-13.html&quot;&gt;Dec 13, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Verizon deploys Ericsson intelligent controller across nationwide RAN</title>
+      <link>https://the-mobile-network.com/2026/12/intelligent-ran-the-coming-shift/</link>
+      <guid isPermaLink="true">https://the-mobile-network.com/2026/12/intelligent-ran-the-coming-shift/</guid>
+      <pubDate>Sun, 13 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Telco &amp; Cable AI</category>
+      <description>&lt;p&gt;Verizon announced a November 2026 nationwide rollout of Ericsson's Intelligent Controller as part of the Ericsson Intelligent Automation Platform, supporting AI-native rApps developed by both Ericsson and Verizon. The platform deploys specialized AI agents and sub-agents to monitor network performance, identify anomalies, and undertake root-cause analysis.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Moves Verizon's 60,000-site vRAN from pilot to production autonomous operations; operationalizes agentic AI for multi-layer network optimization across radio, transport, and core.&lt;/p&gt;&lt;p&gt;Source: The Mobile Network · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-13.html&quot;&gt;Dec 13, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AutoNetSim agents turn plain English into wireless simulations</title>
+      <link>https://arxiv.org/abs/2612.15513</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.15513</guid>
+      <pubDate>Sun, 13 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Research, Standards &amp; Industry</category>
+      <description>&lt;p&gt;Self-evolving LLM-agent system for wireless network simulation converts natural-language requests into executable cross-layer simulations. Achieves 95.5% average pass rate across ray-tracing, physical-layer, and system-level simulation families versus &amp;lt;70% for baselines.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Automates complex wireless network design and optimization tasks; reduces domain expertise barriers for network operations teams building multi-layer simulations.&lt;/p&gt;&lt;p&gt;Source: arXiv · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-13.html&quot;&gt;Dec 13, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>PROTEUS underwater optical protocol hits 2 Mbps in fjord test</title>
+      <link>https://arxiv.org/abs/2612.15502</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.15502</guid>
+      <pubDate>Sun, 13 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Research, Standards &amp; Industry</category>
+      <description>&lt;p&gt;Open lightweight physical- and data-link-layer protocol for underwater optical point-to-point links with 15-byte frame overhead. Field-tested in Norwegian fjord with LED-based modems achieving 2 Mbps throughput.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Fills standardization gap for undersea communications used in deep-sea infrastructure monitoring and submarine cable installations; reduces protocol overhead versus forwarded Ethernet/IP stacks.&lt;/p&gt;&lt;p&gt;Source: arXiv · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-13.html&quot;&gt;Dec 13, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Irish regulator stops model training on private messages</title>
+      <link>https://techieray.substack.com/p/top-10-enforcement-patterns-in-ai</link>
+      <guid isPermaLink="true">https://techieray.substack.com/p/top-10-enforcement-patterns-in-ai</guid>
+      <pubDate>Sun, 13 Dec 2026 10:00:00 GMT</pubDate>
+      <category>AI Industry &amp; Policy</category>
+      <description>&lt;p&gt;Ireland's data-protection regulator secured commitments from technology companies that they would not train models on private messages that agents can read, using data-protection law that predates AI. The analysis tracks 10 key patterns showing how AI enforcement is actually happening globally, including agent failures creating incident-reporting duties, chip controls at Southeast Asian transit hubs, courts deciding AI copyright by training-data acquisition, and product-liability law—not AI law—shifting developer liability.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Enforcement is running primarily through existing data protection and cybersecurity regimes, not AI-specific statutes—a critical shift in how compliance obligations will actually manifest for enterprises and developers.&lt;/p&gt;&lt;p&gt;Source: Techie Ray / Ctrl+AI+Reg · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-13.html&quot;&gt;Dec 13, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>EU AI Act deadlines pass without a confirmed fine</title>
+      <link>https://cubbbix.com/blog/ai-regulation-december-2026-global-update</link>
+      <guid isPermaLink="true">https://cubbbix.com/blog/ai-regulation-december-2026-global-update</guid>
+      <pubDate>Sun, 13 Dec 2026 10:00:00 GMT</pubDate>
+      <category>AI Industry &amp; Policy</category>
+      <description>&lt;p&gt;As of December 12, 2026, no confirmed EU AI Act fine had been announced despite December 2 prohibition deadlines and the marking deadline. The analysis covers the status of AI regulation globally after the EU's Digital Omnibus prohibitions took effect December 2, with updates on 15 countries' enforcement posture and the lack of enforcement actions despite binding obligations.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Despite legally binding deadlines, no AI Act fines have been issued yet—signaling enforcement is in information-gathering phase, giving enterprises a narrow window before escalation.&lt;/p&gt;&lt;p&gt;Source: Cubbbix Tools · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-13.html&quot;&gt;Dec 13, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>HashiCorp breach exposes Terraform and Vault signing credentials</title>
       <link>https://ipnetworkbasics.com/2026/12/09/hashicorp-security-incident-ci-breach/</link>
@@ -702,110 +806,6 @@
       <pubDate>Mon, 07 Dec 2026 10:00:00 GMT</pubDate>
       <category>AI Model Providers</category>
       <description>&lt;p&gt;Mistral announced Crashtral as an early-preview physics foundation model for full-vehicle frontal-impact simulation. Pre-trained on 40,000+ simulations across 8 vehicle designs with sizes from 29M to 1.5B parameters, using an Armadillo multi-scale transformer with geodesic patches.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Replaces finite-element runs taking hours or days on compute clusters; at 1.5B parameters, cross-vehicle model beat specialist models by 2.7% on displacement while requiring 44 simulations vs. 108 for single-vehicle training.&lt;/p&gt;&lt;p&gt;Source: Forkast · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-07.html&quot;&gt;Dec 7, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Alibaba releases open-weight Qwen4-35B-A3B under Apache 2.0</title>
-      <link>https://theparameter.com/a/alibaba-qwen4-35b-a3b-open-weights/</link>
-      <guid isPermaLink="true">https://theparameter.com/a/alibaba-qwen4-35b-a3b-open-weights/</guid>
-      <pubDate>Mon, 07 Dec 2026 10:00:00 GMT</pubDate>
-      <category>AI Model Providers</category>
-      <description>&lt;p&gt;Alibaba's Qwen team released Qwen4-35B-A3B on December 4 as the first open-weight Qwen4 model: 35B total / 3B active parameters, native multimodal (text, image, video), 1M-token context, Apache 2.0 license, with day-zero support in Transformers, vLLM, SGLang, llama.cpp, and MLX.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; First production Qwen4 release brings long-context multimodal inference to on-premise and edge deployments with permissive licensing; MoE architecture enables 1M context on well-equipped desktops with hundreds of quantized versions available within days.&lt;/p&gt;&lt;p&gt;Source: The Parameter · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-07.html&quot;&gt;Dec 7, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Network automation ROI needs hard savings and AI token costs</title>
-      <link>https://packetpushers.net/podcasts/heavy-networking/hn853-proving-automation-roi-to-the-business/</link>
-      <guid isPermaLink="true">https://packetpushers.net/podcasts/heavy-networking/hn853-proving-automation-roi-to-the-business/</guid>
-      <pubDate>Sun, 06 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Network Automation</category>
-      <description>&lt;p&gt;Jonathon Davis discusses quantifying network automation savings with hard financial metrics for business approval, covering distinctions between hard and soft savings and hidden AI token costs.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Provides concrete framework for justifying automation investments to finance teams—critical for securing budget and stakeholder buy-in on NetDevOps programs.&lt;/p&gt;&lt;p&gt;Source: Packet Pushers Heavy Networking · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-06.html&quot;&gt;Dec 6, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Nautobot 3.1 adds Professional tier for faster source-of-truth setup</title>
-      <link>https://networktocode.com/blog/nautobot31/</link>
-      <guid isPermaLink="true">https://networktocode.com/blog/nautobot31/</guid>
-      <pubDate>Sun, 06 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Network Automation</category>
-      <description>&lt;p&gt;Nautobot 3.1 release includes Nautobot Professional for rapid NSoT deployment with operational workflows; enables faster automation foundation setup for enterprises.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Nautobot Professional lowers barrier for teams adopting source-of-truth-driven NetDevOps by bundling preconfigured workflows and best practices, reducing deployment time from months to weeks.&lt;/p&gt;&lt;p&gt;Source: Network to Code Blog · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-06.html&quot;&gt;Dec 6, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>APNIC and NNIX launch RPKI mirror in China</title>
-      <link>https://blog.apnic.net/2026/12/03/apnic-and-nnix-launch-rpki-repository-mirror-and-local-training-environment-in-china/</link>
-      <guid isPermaLink="true">https://blog.apnic.net/2026/12/03/apnic-and-nnix-launch-rpki-repository-mirror-and-local-training-environment-in-china/</guid>
-      <pubDate>Sun, 06 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Routing &amp; Internet</category>
-      <description>&lt;p&gt;APNIC and NNIX launched a new RPKI repository mirror and demonstrated a locally hosted APNIC Academy training environment in Hangzhou, China. The initiatives aim to improve access to RPKI data and practical technical training for network engineers to deploy IPv6 and RPKI. China has actively deployed ROAs in 2026, increasing its deployment to close to 90% (as of November 2026).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Local RPKI mirrors reduce latency and dependency on remote infrastructure for route validation; this deployment model is relevant for operators in regions with high latency or unreliable paths to global RPKI repositories, directly impacting ROV performance and regional routing security.&lt;/p&gt;&lt;p&gt;Source: APNIC Blog · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-06.html&quot;&gt;Dec 6, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Chrome to reject P-256 CA keys behind quarter of certificates</title>
-      <link>https://dev.to/mingmingcodes/chromes-2027-p-256-ca-change-and-how-to-check-your-site-282m</link>
-      <guid isPermaLink="true">https://dev.to/mingmingcodes/chromes-2027-p-256-ca-change-and-how-to-check-your-site-282m</guid>
-      <pubDate>Sun, 06 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Network Security</category>
-      <description>&lt;p&gt;On December 3, 2026, Chrome announced plans to reject TLS certificate paths rooted in the Chrome Root Store if they rely on ECDSA P-256 CA keys, affecting approximately 330 subordinate CA certificates and 3 root CA certificates accounting for roughly 25% of unexpired TLS certificates trusted by Chrome. Chrome will display a full-screen security warning starting March 15, 2027, giving administrators about three months to replace affected certificates.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Sites whose certificate traces back to P-256 CAs will need new certificates issued by CAs that do not use P-256, requiring immediate inventory and migration planning for infrastructure and security teams managing TLS endpoints.&lt;/p&gt;&lt;p&gt;Source: Chrome Security Blog · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-06.html&quot;&gt;Dec 6, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>NSA tells national security systems to accelerate post-quantum crypto</title>
-      <link>https://www.konfirmity.com/advisories/december-2026-post-quantum-cryptography-advisory</link>
-      <guid isPermaLink="true">https://www.konfirmity.com/advisories/december-2026-post-quantum-cryptography-advisory</guid>
-      <pubDate>Sun, 06 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Network Security</category>
-      <description>&lt;p&gt;On December 2, 2026, the National Security Agency (NSA) advised owners, operators, and vendors of National Security Systems to immediately accelerate their transition to post-quantum cryptography (PQC). Network security vendors such as Palo Alto Networks, Fortinet, and Cisco have added hybrid ML-KEM key exchange to firewalls, VPNs, and secure routers through software releases.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; The advisory requires network teams to prioritize PQC-capable TLS 1.3 upgrades on edge devices, load balancers, and VPN concentrators, plus cryptographic inventory across IPsec, SSH, and PKI infrastructure before CNSA 2.0 becomes mandatory January 1, 2027.&lt;/p&gt;&lt;p&gt;Source: NSA Cybersecurity Advisory PP-26-4956 · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-06.html&quot;&gt;Dec 6, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Critical Linux netfilter flaw bypasses firewalls via IPv6 fragments</title>
-      <link>https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html</link>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html</guid>
-      <pubDate>Sun, 06 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Network Security</category>
-      <description>&lt;p&gt;A critical Linux kernel vulnerability tracked as CVE-2026-139281 affecting the Linux kernel's Netfilter connection tracking (conntrack) subsystem has a CVSS severity score of 9.1. The flaw allows remote attackers to bypass stateful firewall rules using crafted IPv6 fragments. The one-line upstream fix reached mainline Linux in 7.4-rc1 on November 1, and Red Hat rated the flaw Critical.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Network teams running Linux-based firewalls, edge routers, or Netfilter-dependent packet filtering must immediately apply kernel patches to close the IPv6 firewall bypass; unpatched systems can be circumvented by specially crafted IPv6 fragment chains, defeating stateful filtering rules.&lt;/p&gt;&lt;p&gt;Source: The Hacker News · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-06.html&quot;&gt;Dec 6, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CISA orders Azure API Management and PingIDM fixes by Sunday</title>
-      <link>https://mlq.ai/news/microsoft-azure-apim-flaw-gets-dec-7-federal-secret-rotation-mandate/</link>
-      <guid isPermaLink="true">https://mlq.ai/news/microsoft-azure-apim-flaw-gets-dec-7-federal-secret-rotation-mandate/</guid>
-      <pubDate>Sun, 06 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Network Security</category>
-      <description>&lt;p&gt;CISA added two Ping Identity PingIDM vulnerabilities (CVE-2026-80325 and CVE-2026-80326) and Microsoft Azure API Management flaw CVE-2026-139934 to its Known Exploited Vulnerabilities catalog on December 4, 2026, with a December 7 remediation deadline for federal civilian agencies. Azure APIM flaw (CVSS 9.8) allows unauthenticated attackers to perform administrative operations including secrets management.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Organizations running PingIDM or Azure API Management must immediately audit systems for active exploitation, apply vendor mitigations, and rotate credentials by December 7; this represents a mass-exploitation window on critical identity and API gateway infrastructure.&lt;/p&gt;&lt;p&gt;Source: CISA KEV Catalog · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-06.html&quot;&gt;Dec 6, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Dynatrace names Brian Mulroy chief financial officer</title>
-      <link>https://ir.dynatrace.com/news-events/press-releases/detail/448/dynatrace-appoints-brian-mulroy-as-chief-financial-officer</link>
-      <guid isPermaLink="true">https://ir.dynatrace.com/news-events/press-releases/detail/448/dynatrace-appoints-brian-mulroy-as-chief-financial-officer</guid>
-      <pubDate>Sun, 06 Dec 2026 10:00:00 GMT</pubDate>
-      <category>People Moves</category>
-      <description>&lt;p&gt;Dynatrace appointed Brian Mulroy as Executive Vice President, Chief Financial Officer and Treasurer effective December 1, 2026. Mulroy previously served as CFO of Semrush and held senior finance roles at Microsoft and Nuance Communications.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; As AI transforms how software is built and operated, Dynatrace is strengthening its finance leadership to execute strategy and scale the observability business—critical for AIOps practitioners relying on Dynatrace for telemetry infrastructure.&lt;/p&gt;&lt;p&gt;Source: Dynatrace (Business Wire) · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-06.html&quot;&gt;Dec 6, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Progress Software appoints Loren Jarrett as chief executive</title>
-      <link>https://www.globenewswire.com/news-release/2026/11/30/3412460/0/en/progress-software-announces-ceo-succession.html</link>
-      <guid isPermaLink="true">https://www.globenewswire.com/news-release/2026/11/30/3412460/0/en/progress-software-announces-ceo-succession.html</guid>
-      <pubDate>Sun, 06 Dec 2026 10:00:00 GMT</pubDate>
-      <category>People Moves</category>
-      <description>&lt;p&gt;Progress Software announced that its Board of Directors has appointed Loren Jarrett as President &amp;amp; Chief Executive Officer and a member of the Board of Directors, effective December 1, 2026. Jarrett succeeds Yogesh Gupta, who is retiring as CEO after a decade of leadership and transformation.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Progress Software is a leading provider of AI infrastructure software that delivers the context and control for AI so organizations can achieve their business goals with confidence—directly relevant to infrastructure teams managing AI operations and observability.&lt;/p&gt;&lt;p&gt;Source: Progress Software (Globe Newswire) · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-06.html&quot;&gt;Dec 6, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Framework scores AI SRE agents on safety and reliability</title>
-      <link>https://dev.to/naveedkumbhar/how-to-evaluate-an-ai-sre-agent-for-production-incident-response-17ii</link>
-      <guid isPermaLink="true">https://dev.to/naveedkumbhar/how-to-evaluate-an-ai-sre-agent-for-production-incident-response-17ii</guid>
-      <pubDate>Sun, 06 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Agentic AI &amp; MCP</category>
-      <description>&lt;p&gt;A practical framework for evaluating AI SRE agents using historical incidents, staging failures, read-only access and measurable safety checks. An investigation agent should test hypotheses instead of immediately recommending action, with output helping engineers distinguish between observations, hypotheses and conclusions.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; The goal of AI SRE agents should be reducing time engineers spend finding reliable answers without introducing another unpredictable component into already complicated incidents—a critical operational consideration for production reliability.&lt;/p&gt;&lt;p&gt;Source: DEV Community · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-06.html&quot;&gt;Dec 6, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Bell and Nokia complete 5G call over AI-RAN</title>
-      <link>https://communicationstoday.co.in/bell-nokia-deploy-ai-powered-technology-on-commercial-5g-network</link>
-      <guid isPermaLink="true">https://communicationstoday.co.in/bell-nokia-deploy-ai-powered-technology-on-commercial-5g-network</guid>
-      <pubDate>Sun, 06 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Telco &amp; Cable AI</category>
-      <description>&lt;p&gt;Bell and Nokia announced a milestone in bringing artificial intelligence into the mobile network with the successful completion of a 5G call using AI-RAN (Radio Access Network) technology on December 2, 2026. The milestone combines Bell's network, Nokia's AI-native anyRAN software, Red Hat OpenShift and NVIDIA Aerial RAN Computer.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; The move places AI tools on a live, customer-serving network rather than keeping them in lab or pilot environments, signaling production-grade AI-RAN deployment readiness for Canadian operators.&lt;/p&gt;&lt;p&gt;Source: Communications Today · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-06.html&quot;&gt;Dec 6, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CRTC proposes opening Rogers radio advertising to rivals</title>
-      <link>https://planhub.ca/blog/en/crtc-rogers-telus-radio-advertising</link>
-      <guid isPermaLink="true">https://planhub.ca/blog/en/crtc-rogers-telus-radio-advertising</guid>
-      <pubDate>Sun, 06 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Telco &amp; Cable AI</category>
-      <description>&lt;p&gt;On December 4, 2026, the CRTC proposed requiring Rogers and its subsidiaries to offer radio advertising to unaffiliated providers on commercially reasonable terms after a Telus complaint. Comments are due February 2, 2027.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Regulatory intervention in Canadian telecom's control of advertising channels signals intensifying competition pressure and potential precedent for multi-vendor network access and infrastructure-sharing obligations.&lt;/p&gt;&lt;p&gt;Source: PlanHub · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-06.html&quot;&gt;Dec 6, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
