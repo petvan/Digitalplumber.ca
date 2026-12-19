@@ -6,7 +6,135 @@
     <atom:link href="https://digitalplumber.ca/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Daily AI-curated briefing for network engineers, NetDevOps and AIOps practitioners.</description>
     <language>en-ca</language>
-    <lastBuildDate>Fri, 18 Dec 2026 16:17:40 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:34:44 GMT</lastBuildDate>
+    <item>
+      <title>OpsMill takes over Nornir and plans async execution stack</title>
+      <link>https://speakerdeck.com/dgarros/chnug4-nornir-update-and-roadmap</link>
+      <guid isPermaLink="true">https://speakerdeck.com/dgarros/chnug4-nornir-update-and-roadmap</guid>
+      <pubDate>Sat, 19 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Network Automation</category>
+      <description>&lt;p&gt;OpsMill takes stewardship of Nornir framework with published 2026 roadmap proposing async/await support throughout the execution stack—asyncio runner, async inventory protocol for HTTP/GraphQL sources of truth, and async processors—keeping code backward compatible.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Nornir gaining async support addresses scaling challenges for teams querying NetBox/Nautobot/Infrahub constantly; enables integration with async applications and faster inventory refresh cycles without blocking.&lt;/p&gt;&lt;p&gt;Source: OpsMill / CHNUG · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-19.html&quot;&gt;Dec 19, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cisco links ThousandEyes MCP and Cisco IQ for MSPs</title>
+      <link>https://blogs.cisco.com/partner/your-eyes-can-deceive-you-scaling-multi-mcp-assurance-with-thousandeyes-and-cisco-iq</link>
+      <guid isPermaLink="true">https://blogs.cisco.com/partner/your-eyes-can-deceive-you-scaling-multi-mcp-assurance-with-thousandeyes-and-cisco-iq</guid>
+      <pubDate>Sat, 19 Dec 2026 10:00:00 GMT</pubDate>
+      <category>AIOps &amp; Network Observability</category>
+      <description>&lt;p&gt;ThousandEyes MCP and Cisco IQ integrate to build self-healing NOCs for MSPs by combining outside-in digital path telemetry with inside-out device posture, using read-only diagnostic agents to eliminate phantom remediation and accelerate root cause identification across thousands of devices.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Demonstrates how MCP-based integration between ThousandEyes and Cisco IQ enables NOC teams to shift from reactive firefighting to agentic operations with deterministic diagnosis before prescription, reducing false remediation.&lt;/p&gt;&lt;p&gt;Source: Cisco Blogs · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-19.html&quot;&gt;Dec 19, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Broadcom AI chip revenue hits $22.3bn as Tomahawk 6 ramps</title>
+      <link>https://aimagazine.com/artificial-intelligence-ai/articles/broadcom-ai-chip-revenue-climbs-245-to-us-22-3bn-in-q4</link>
+      <guid isPermaLink="true">https://aimagazine.com/artificial-intelligence-ai/articles/broadcom-ai-chip-revenue-climbs-245-to-us-22-3bn-in-q4</guid>
+      <pubDate>Sat, 19 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Data Center &amp; AI Networking</category>
+      <description>&lt;p&gt;Broadcom AI chip revenue reached $22.3bn in Q4 FY2026, with total revenue up 97% to $35.4bn. Tomahawk 6 Ethernet switches (102.4Tbps) began shipping in June 2025 and are now ramping into production volume deployments, with AI networking revenue running 2.5x the prior-year level.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Tomahawk 6 is ramping faster than any prior generation; this directly impacts your 1.6T and 102.4T fabric planning for clusters above 10,000 XPUs.&lt;/p&gt;&lt;p&gt;Source: AI Magazine · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-19.html&quot;&gt;Dec 19, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>CoreWeave borrows $4.3bn against a single customer contract</title>
+      <link>https://www.kirupa.com/ai_fundamentals/neoclouds.htm</link>
+      <guid isPermaLink="true">https://www.kirupa.com/ai_fundamentals/neoclouds.htm</guid>
+      <pubDate>Sat, 19 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Data Center &amp; AI Networking</category>
+      <description>&lt;p&gt;CoreWeave announced a $4.3 billion loan backed by a customer contract with an investment-grade rating in December 2026, with a $132.5 billion signed-contract backlog and H100 rents rising 57% in a year.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; NVIDIA invested $2 billion in CoreWeave in January 2026; the neocloud financing model signals sustained capital deployment for GPU infrastructure. Understand CoreWeave's footprint and networking strategy if you're planning multi-cloud or private infrastructure.&lt;/p&gt;&lt;p&gt;Source: What Are Neoclouds? · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-19.html&quot;&gt;Dec 19, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>RIPE RPKI outage briefly exposed thousands of invalid BGP routes</title>
+      <link>https://mlq.ai/news/cloudflare-and-ripe-ncc-trace-thousands-of-invalid-bgp-routes-exposed-during-november-rpki-outage/</link>
+      <guid isPermaLink="true">https://mlq.ai/news/cloudflare-and-ripe-ncc-trace-thousands-of-invalid-bgp-routes-exposed-during-november-rpki-outage/</guid>
+      <pubDate>Sat, 19 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Routing &amp; Internet</category>
+      <description>&lt;p&gt;On November 18, 2026, a 15-minute premature RPKI trust anchor renewal at RIPE NCC broke validation on unpatched Routinator instances, exposing thousands of normally blocked invalid BGP routes and knocking up to 85 valid prefixes offline. Total BGP UPDATE volumes spiked far above normal baselines as newly visible invalid prefixes propagated.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; The incident revealed that storing RPKI validation states in transitive BGP attributes creates routing churn; networks tagging validation state into BGP and propagating externally caused unnecessary instability.&lt;/p&gt;&lt;p&gt;Source: mlq.ai · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-19.html&quot;&gt;Dec 19, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Seven in ten IPv4 routes now covered by ROAs</title>
+      <link>https://noise.getoto.net/2026/12/16/a-year-in-milliseconds-2026-radar-year-in-review/</link>
+      <guid isPermaLink="true">https://noise.getoto.net/2026/12/16/a-year-in-milliseconds-2026-radar-year-in-review/</guid>
+      <pubDate>Sat, 19 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Routing &amp; Internet</category>
+      <description>&lt;p&gt;RPKI coverage grew significantly in 2026: seven in 10 IPv4 routes are now covered by a Route Origin Authorization (ROA), up from under six in 10 at the start of the year. While ROAs confirm route origin, they don't verify how traffic reached there; Autonomous System Provider Authorization (ASPA) extends RPKI to allow networks to publish their upstream providers, making leaked or manipulated paths easier to spot.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; RPKI adoption gained 10+ percentage points in a single year—a critical milestone for route security. ASPA deployment will address path-level hijacks that ROV alone cannot prevent, closing a major gap in BGP security defenses.&lt;/p&gt;&lt;p&gt;Source: Cloudflare Radar · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-19.html&quot;&gt;Dec 19, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>CISA flags 22 exploited flaws including maximum-severity Cisco ASA bug</title>
+      <link>https://cybersecuritynews.com/cisa-warns-exploiting-22-security-flaws/</link>
+      <guid isPermaLink="true">https://cybersecuritynews.com/cisa-warns-exploiting-22-security-flaws/</guid>
+      <pubDate>Sat, 19 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Network Security</category>
+      <description>&lt;p&gt;CISA added 22 security flaws to its Known Exploited Vulnerabilities catalog on December 16, 2026, affecting Cisco, Fortinet, Microsoft, Apple, Apache, Veeam, SAP, and other products. Cisco's CVE-2026-131524 carries a severity score of 10 out of 10 and affects the VPN web server in Cisco Secure Firewall ASA and FTD software.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Cisco learned of active exploitation in November and released its advisory on December 16; there is no workaround and the company recommends upgrading to a fixed release. Network teams running ASA/FTD must patch immediately to avoid compromise.&lt;/p&gt;&lt;p&gt;Source: CISA / CyberSecurityNews · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-19.html&quot;&gt;Dec 19, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>NetBox Labs raises $85 million Series C</title>
+      <link>https://netboxlabs.com/blog/netbox-labs-85m-series-c-funding/</link>
+      <guid isPermaLink="true">https://netboxlabs.com/blog/netbox-labs-85m-series-c-funding/</guid>
+      <pubDate>Sat, 19 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Startups &amp; Funding</category>
+      <description>&lt;p&gt;NetBox Labs raised $85 million in Series C funding led by Lead Edge Capital, with strategic investors including Grafana Labs, Cisco, IBM, Comcast, and Schneider Electric, bringing total funding to $140 million. The funding goes into expanding the infrastructure intelligence platform and growing the commercial business.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; NetBox addresses the need for infrastructure intelligence as AI datacenters strain corporate networks beyond spreadsheet tracking capabilities. This directly impacts network automation practitioners managing scale-up infrastructure.&lt;/p&gt;&lt;p&gt;Source: NetBox Labs Blog / AIwire · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-19.html&quot;&gt;Dec 19, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Azure networking agents cut fix time by half</title>
+      <link>https://telecomreseller.com/2026/12/17/ai-agents-in-the-network-have-to-earn-it/</link>
+      <guid isPermaLink="true">https://telecomreseller.com/2026/12/17/ai-agents-in-the-network-have-to-earn-it/</guid>
+      <pubDate>Sat, 19 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Agentic AI &amp; MCP</category>
+      <description>&lt;p&gt;Microsoft and Omdia published findings on agentic AI in network operations, showing that agents already coordinate fiber repairs and network fixes against live telemetry. Azure Networking agents reduce fix time by 50% with 78% less manual work, with all risky actions still requiring human approval.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Demonstrates governance patterns for agentic NetOps at scale—agents earn autonomy incrementally rather than receiving blanket authority, directly applicable to your incident remediation and change workflows.&lt;/p&gt;&lt;p&gt;Source: Telecom Reseller · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-19.html&quot;&gt;Dec 19, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Node.js JSON.parse flaw exposes MCP servers and agent gateways</title>
+      <link>https://labs.cloudsecurityalliance.org/research/alt-ciso-briefing-2026-12-19/</link>
+      <guid isPermaLink="true">https://labs.cloudsecurityalliance.org/research/alt-ciso-briefing-2026-12-19/</guid>
+      <pubDate>Sat, 19 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Agentic AI &amp; MCP</category>
+      <description>&lt;p&gt;A critical Node.js 26 JSON.parse remote code execution vulnerability (all releases through 26.15.0) impacts MCP servers and agent gateways because they parse untrusted JSON by design. Immediate patching to 26.15.1+ is required; ServiceNow CVE-2026-138442 is a second exploited sandbox escape affecting enterprise AI agent integrations.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; MCP servers and agent gateways are inherently exposed to this RCE via JSON-RPC parsing—a core operational function, not an edge case—requiring immediate runtime inventory and patching across all infrastructure running agents and MCP connectors.&lt;/p&gt;&lt;p&gt;Source: Cloud Security Alliance CISO Daily Briefing · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-19.html&quot;&gt;Dec 19, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AT&amp;T carries 70% of wireless traffic on open platforms</title>
+      <link>https://about.att.com/story/2026/att-achieves-open-ran-goal.html</link>
+      <guid isPermaLink="true">https://about.att.com/story/2026/att-achieves-open-ran-goal.html</guid>
+      <pubDate>Sat, 19 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Telco &amp; Cable AI</category>
+      <description>&lt;p&gt;AT&amp;amp;T achieved its goal of having 70% of wireless network traffic flow across open-capable platforms by late 2026. AT&amp;amp;T demonstrated interoperability between 1Finity radios and Ericsson's Intelligent Automation Platform, leveraging 1Finity EdgeIQ to improve network monitoring, accelerate troubleshooting and streamline operations.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Open RAN, Cloud RAN and automation are expected to make AT&amp;amp;T's network more reliable and efficient while helping it adopt new technologies faster. Multi-vendor radio interoperability with unified automation establishes a repeatable process for tech integration and reduces lock-in.&lt;/p&gt;&lt;p&gt;Source: AT&amp;amp;T · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-19.html&quot;&gt;Dec 19, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Microsoft uses LLMs to write log alert rules automatically</title>
+      <link>https://arxiv.org/abs/2612.27255</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.27255</guid>
+      <pubDate>Sat, 19 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Research, Standards &amp; Industry</category>
+      <description>&lt;p&gt;Microsoft Azure researchers present Prospector, which uses LLMs to synthesize log alerting rules from unstructured logs at scale, processing 70+ billion logs per day from physical networking infrastructure. The system learns to identify anomalous patterns and generates candidate alert rules automatically.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Demonstrates practical automation of alert rule creation at scale, reducing manual log analysis toil and improving signal-to-noise in alert management for large network operators and SRE teams.&lt;/p&gt;&lt;p&gt;Source: arXiv · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-19.html&quot;&gt;Dec 19, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Mistral releases open-weight Flash and Nano models with Nvidia</title>
+      <link>https://www.mistral.ai</link>
+      <guid isPermaLink="true">https://www.mistral.ai</guid>
+      <pubDate>Sat, 19 Dec 2026 10:00:00 GMT</pubDate>
+      <category>AI Model Providers</category>
+      <description>&lt;p&gt;Mistral AI and NVIDIA unveiled open-weight Mistral 5 Flash (422B/24B active) and Mistral 5 Nano (95B/6.7B active), 1M-context multimodal preview models priced at $0.21/$0.60 and $0.105/$0.30 per 1M tokens. Flash is designed for finance and agentic workflows with architecture optimized for long/agentic sequences.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Open-weight models with committed NVIDIA partnership offer a production alternative for cost-sensitive and on-premise agentic deployments, but serving performance and production-readiness details remain unclear.&lt;/p&gt;&lt;p&gt;Source: Mistral AI · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-19.html&quot;&gt;Dec 19, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Google releases Gemini Helium as cheap subagent worker model</title>
+      <link>https://deepmind.google/discover/blog/</link>
+      <guid isPermaLink="true">https://deepmind.google/discover/blog/</guid>
+      <pubDate>Sat, 19 Dec 2026 10:00:00 GMT</pubDate>
+      <category>AI Model Providers</category>
+      <description>&lt;p&gt;Google DeepMind released Gemini Helium on December 18, a small fast multimodal model that matches Claude Opus 5.5 performance at roughly one-third the cost per task. Designed as a worker model to run under Gemini 4 Neon for parallel subagents, scoped code edits, and high-volume enterprise workflows.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Provides a cost-effective routing target for agentic systems with constrained budgets—enables practitioners to split reasoning-heavy and high-throughput tasks across model tiers rather than running everything on frontier models.&lt;/p&gt;&lt;p&gt;Source: Google DeepMind · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-19.html&quot;&gt;Dec 19, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Anthropic seeks $17bn to buy Nvidia chips</title>
+      <link>https://www.faf.ae/home/2026/12/17/who-owns-the-machine-wall-street-washington-and-beijing-race-to-control-artificial-intelligence</link>
+      <guid isPermaLink="true">https://www.faf.ae/home/2026/12/17/who-owns-the-machine-wall-street-washington-and-beijing-race-to-control-artificial-intelligence</guid>
+      <pubDate>Sat, 19 Dec 2026 10:00:00 GMT</pubDate>
+      <category>AI Industry &amp; Policy</category>
+      <description>&lt;p&gt;Anthropic entered talks to raise $17 billion to buy Nvidia chips under a new $500B Nvidia financing platform; OpenAI proposed a federal AI agency with inspection powers; Google agreed to pay $1B to the FTC and restrict AI features in Search for schools.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; The economics of frontier AI changed fundamentally between 2023 and 2026, shifting from venture funding to asset-backed financing and regulatory frameworks that will shape enterprise AI deployment timelines and cost structures.&lt;/p&gt;&lt;p&gt;Source: Foreign Affairs Forum · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-19.html&quot;&gt;Dec 19, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>China says it leads 78 international AI standards efforts</title>
+      <link>https://www.faf.ae/home/2026/12/19/the-rulebook-war-america-builds-the-machines-china-writes-the-laws</link>
+      <guid isPermaLink="true">https://www.faf.ae/home/2026/12/19/the-rulebook-war-america-builds-the-machines-china-writes-the-laws</guid>
+      <pubDate>Sat, 19 Dec 2026 10:00:00 GMT</pubDate>
+      <category>AI Industry &amp; Policy</category>
+      <description>&lt;p&gt;Twenty-nine countries signed the World Artificial Intelligence Cooperation Organization (WAICO) agreement in Shanghai in July 2026; China announced it now leads development of 78 international AI standards, including 29 foundational standards and the first international standards proposal for generative AI governance.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; The US and Europe lack a shared governance vision for AI, with China asserting leadership in standards-setting that will influence enterprise implementation, interoperability, and cross-border compliance requirements.&lt;/p&gt;&lt;p&gt;Source: Foreign Affairs Forum · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-19.html&quot;&gt;Dec 19, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>STMicroelectronics launches ST Lumiere optical engine platform for data centres</title>
       <link>https://superpowerdaily.com/posts/stmicroelectronics-launches-light-based-ai-connection-platform-with-almae-laser-technology</link>
@@ -678,134 +806,6 @@
       <pubDate>Mon, 14 Dec 2026 10:00:00 GMT</pubDate>
       <category>Startups &amp; Funding</category>
       <description>&lt;p&gt;ZaiNar announced a $190 million Series A2 on December 10, 2026 at a $3.5 billion post-money valuation, up from a valuation above $1 billion in February. ZaiNar's patented software turns existing compatible 5G and Wi-Fi networks into three-dimensional spatial sensors without requiring new network hardware, device applications or additional battery consumption.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; By turning wireless networks into spatial intelligence platforms, they can offer new services to enterprise and physical AI customers, with the network acting as the central nervous system for physical AI; for network operators and AI infrastructure teams, this creates new use cases for existing carrier infrastructure.&lt;/p&gt;&lt;p&gt;Source: Unite AI · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-14.html&quot;&gt;Dec 14, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Cisco names Sarah Walker EMEA partner sales chief</title>
-      <link>https://cxtoday.com/in-brief/cisco-appoints-sarah-walker-as-vp-of-partner-sales-and-routes-to-market-for-emea</link>
-      <guid isPermaLink="true">https://cxtoday.com/in-brief/cisco-appoints-sarah-walker-as-vp-of-partner-sales-and-routes-to-market-for-emea</guid>
-      <pubDate>Mon, 14 Dec 2026 10:00:00 GMT</pubDate>
-      <category>People Moves</category>
-      <description>&lt;p&gt;Cisco appointed Sarah Walker as VP of Partner Sales and Routes to Market for EMEA, succeeding retiring José van Dijk. Additionally, Adele Every was appointed VP and Chief Executive of Cisco UK &amp;amp; Ireland. Both roles take effect in Q3 of Cisco's fiscal 2027.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Partner channel reorganization at Cisco signals strategic shift in EMEA go-to-market for networking and infrastructure; impacts network operators and telcos on partner ecosystem and procurement pathways.&lt;/p&gt;&lt;p&gt;Source: CXtoday · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-14.html&quot;&gt;Dec 14, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Survey of 17 AI SRE agents maps where autonomy stops</title>
-      <link>https://dev.to/moruku36/i-surveyed-17-ai-sre-agent-product-lines-the-real-difference-is-where-each-one-stops-52l4</link>
-      <guid isPermaLink="true">https://dev.to/moruku36/i-surveyed-17-ai-sre-agent-product-lines-the-real-difference-is-where-each-one-stops-52l4</guid>
-      <pubDate>Mon, 14 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Agentic AI &amp; MCP</category>
-      <description>&lt;p&gt;A comprehensive survey of 17 commercial and open-source AI SRE agent products as of December 10, 2026, comparing how far each agent goes: from diagnosis to recommendation to execution and validation. AWS Ops Agent was renamed from AWS DevOps Agent on December 2 with code-change risk analysis reaching GA.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; This is the most recent operational breakdown of the SRE agent landscape. Use it to baseline what 'autonomous' actually means per vendor—some diagnose only, others execute and validate; this matters when choosing agents for your operations.&lt;/p&gt;&lt;p&gt;Source: DEV Community · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-14.html&quot;&gt;Dec 14, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Agentic NetOps needs a loop back to deterministic automation</title>
-      <link>https://www.sdxcentral.com/opinions/how-enterprises-can-prepare-now-for-agentic-netops/</link>
-      <guid isPermaLink="true">https://www.sdxcentral.com/opinions/how-enterprises-can-prepare-now-for-agentic-netops/</guid>
-      <pubDate>Mon, 14 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Agentic AI &amp; MCP</category>
-      <description>&lt;p&gt;SDxCentral outlines the first steps to build agentic NetOps: establish a proactive learning loop that captures what an agentic layer resolves and turns it into deterministic automation. The piece frames agentic NetOps as a layered architecture combining probabilistic reasoning with deterministic execution.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; This clarifies the operational model teams need to adopt: agentic agents solve novel problems, then the organization codifies the solution into deterministic automation—a feedback loop that matures your operations over time and reduces toil.&lt;/p&gt;&lt;p&gt;Source: SDxCentral · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-14.html&quot;&gt;Dec 14, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Comcast weighs hosting Nvidia AI chips in cable headends</title>
-      <link>https://www.bizpacreview.com/2026/12/08/cable-giant-could-make-big-play-into-data-centers-1670352/</link>
-      <guid isPermaLink="true">https://www.bizpacreview.com/2026/12/08/cable-giant-could-make-big-play-into-data-centers-1670352/</guid>
-      <pubDate>Mon, 14 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Telco &amp; Cable AI</category>
-      <description>&lt;p&gt;Comcast said it would host Nvidia AI chips across major cities such as Philadelphia, Washington, D.C., and San Francisco to support high-end AI usage. The company said it could use its underutilized facilities to host data centers.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Cable operators are monetizing existing cable headend infrastructure and power budgets for AI compute workloads, turning last-mile infrastructure into distributed data center capacity without greenfield builds—a critical strategy for operators competing against hyperscaler capital spending.&lt;/p&gt;&lt;p&gt;Source: BizPac Review / Light Reading · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-14.html&quot;&gt;Dec 14, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AT&amp;T chief says AI agents will force pricing transparency</title>
-      <link>https://rcrtech.com/analyst-angle/att-agents-choose-the-network/</link>
-      <guid isPermaLink="true">https://rcrtech.com/analyst-angle/att-agents-choose-the-network/</guid>
-      <pubDate>Mon, 14 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Telco &amp; Cable AI</category>
-      <description>&lt;p&gt;AT&amp;amp;T CEO John Stankey sees agentic AI-mediated purchases as potentially pushing operators toward greater transparency around pricing and performance, suggesting that if AI agents increasingly mediate purchasing decisions, operators could find themselves competing in a market characterized by greater transparency around pricing, performance and the relationship between the two.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; If AI agents increasingly mediate purchasing decisions, operators could find themselves competing in a market characterized by greater transparency around pricing, performance and the relationship between the two, requiring operators to expose network functionality through APIs and provide reliable information about service availability, achievable performance, pricing and contractual conditions. This signals telcos must operationalize network APIs and telemetry as machine-readable service contracts.&lt;/p&gt;&lt;p&gt;Source: RCRTech · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-14.html&quot;&gt;Dec 14, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>OpenNMS Horizon 37 fixes auth bypass flaws and requires JDK 25</title>
-      <link>https://github.com/OpenNMS/opennms/releases/tag/opennms-37.0.0-1</link>
-      <guid isPermaLink="true">https://github.com/OpenNMS/opennms/releases/tag/opennms-37.0.0-1</guid>
-      <pubDate>Mon, 14 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Research, Standards &amp; Industry</category>
-      <description>&lt;p&gt;OpenNMS Horizon 37.0.0 released with event configuration moved to database, Spring/Hibernate platform upgrades, and fixes for CVE-2026-149771 (Hawtio auth bypass) and CVE-2026-149822 (authorization bypass). Requires JDK 25 and modernizes core application frameworks.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Network operations teams must upgrade to 37.0.0 to close unauthenticated RCE and authorization flaws in Hawtio console; dynamic event configuration simplifies operational workflows by eliminating eventd restarts for event definition changes.&lt;/p&gt;&lt;p&gt;Source: OpenNMS / GitHub Releases · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-14.html&quot;&gt;Dec 14, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Samsung buys cooling maker Modexus for $14.5 billion</title>
-      <link>https://i10x.ai/news/ai-funding-this-week-samsung-modexus-exa-rogo-dec-13-2026</link>
-      <guid isPermaLink="true">https://i10x.ai/news/ai-funding-this-week-samsung-modexus-exa-rogo-dec-13-2026</guid>
-      <pubDate>Mon, 14 Dec 2026 10:00:00 GMT</pubDate>
-      <category>AI Industry &amp; Policy</category>
-      <description>&lt;p&gt;Samsung agreed to buy Modexus, a maker of chillers and liquid cooling, for approximately $14.5 billion. Agent startups captured 64% of $2.3 billion in venture rounds during the same week.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Cooling infrastructure attracted major capital while data center campuses paused for lack of financing, signaling a shift in infrastructure spending priorities.&lt;/p&gt;&lt;p&gt;Source: i10x.ai · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-14.html&quot;&gt;Dec 14, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Britain pushes G20 pact on common AI safety rules</title>
-      <link>https://www.thehawk.in/news/world/geopolitics/uk-seeks-chinas-backing-for-g20-ai-pact</link>
-      <guid isPermaLink="true">https://www.thehawk.in/news/world/geopolitics/uk-seeks-chinas-backing-for-g20-ai-pact</guid>
-      <pubDate>Mon, 14 Dec 2026 10:00:00 GMT</pubDate>
-      <category>AI Industry &amp; Policy</category>
-      <description>&lt;p&gt;Britain is pushing for a Manchester Compact on AI safety as G20 nations seek common rules on artificial intelligence. The initiative comes amid growing concerns among G20 countries over governments' ability to keep pace with AI advances.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; UK leadership is explicitly seeking China's backing for a multilateral AI governance accord, signaling a geopolitical pivot toward coordination rather than fragmentation on AI standards and safety.&lt;/p&gt;&lt;p&gt;Source: The Hawk · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-14.html&quot;&gt;Dec 14, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Network monitoring tools shift from SNMP to service-aware visibility</title>
-      <link>https://sematext.com/blog/top-network-monitoring-tools/</link>
-      <guid isPermaLink="true">https://sematext.com/blog/top-network-monitoring-tools/</guid>
-      <pubDate>Sun, 13 Dec 2026 10:00:00 GMT</pubDate>
-      <category>AIOps &amp; Network Observability</category>
-      <description>&lt;p&gt;Comparative analysis of 2026 network monitoring landscape covering ThousandEyes, Datadog, LogicMonitor, Dynatrace and others; emphasizes shift from SNMP-only tools to service-aware visibility with tight correlation across logs, metrics, and traces. Edwin AI for anomaly detection and event correlation highlighted.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Provides NOC operators with current evaluation criteria for observability platforms—shift from device-centric to service-aware correlation and cloud-native integration essential for 2026 deployments.&lt;/p&gt;&lt;p&gt;Source: Sematext · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-13.html&quot;&gt;Dec 13, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Nscale pauses 8GW Anthropic data center over Nvidia financing</title>
-      <link>https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/</guid>
-      <pubDate>Sun, 13 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Data Center &amp; AI Networking</category>
-      <description>&lt;p&gt;Nscale is pausing construction on its 8-gigawatt West Virginia data center for Anthropic due to financing delays with NVIDIA, expected to resume in Q1 2027. The halt reflects broader challenges in securing capital for hyperscale AI infrastructure buildout amid NVIDIA's strategic lending constraints.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Neocloud expansion and GPU cluster deployment timelines directly impact network infrastructure procurement; delays cascade through Ethernet fabric, optics, and cooling supply chains.&lt;/p&gt;&lt;p&gt;Source: TechCrunch · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-13.html&quot;&gt;Dec 13, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Attackers exploit authentication bypasses in FortiManager and PAN-OS</title>
-      <link>https://dwightsamuels1.substack.com/p/two-security-tools-became-the-way</link>
-      <guid isPermaLink="true">https://dwightsamuels1.substack.com/p/two-security-tools-became-the-way</guid>
-      <pubDate>Sun, 13 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Network Security</category>
-      <description>&lt;p&gt;Fortinet disclosed a critical 9.6-rated authentication bypass in FortiManager and FortiAnalyzer that lets attackers run commands without a password via crafted web requests, with active exploitation already confirmed. Palo Alto Networks published CVE-2026-0342, an SAML signature verification bypass in PAN-OS, with both vendors' advisories released December 9, 2026.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; These exploit consoles and gateways controlling other security gear; patches exist for all three vendors' flaws but federal agencies have only until December 13 for mandatory remediation with forensic triage.&lt;/p&gt;&lt;p&gt;Source: Security advisory synthesis (Fortinet PSIRT FG-IR-26-290, Palo Alto CVE-2026-0342, CISA KEV) · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-13.html&quot;&gt;Dec 13, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CISA orders federal fixes for four exploited vulnerabilities</title>
-      <link>https://wisevoter.com/world/us/2026/12/11/cisa-adds-four-exploited-vulnerabilities</link>
-      <guid isPermaLink="true">https://wisevoter.com/world/us/2026/12/11/cisa-adds-four-exploited-vulnerabilities</guid>
-      <pubDate>Sun, 13 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Network Security</category>
-      <description>&lt;p&gt;CISA added four vulnerabilities to its Known Exploited Vulnerabilities catalog on December 11, covering CVE-2026-0342 (Palo Alto PAN-OS), CVE-2026-105519 (Microsoft Windows IIS), CVE-2026-136858 (JetBrains TeamCity), and CVE-2026-147577 (Fortinet FortiAnalyzer/FortiManager). Federal agencies must remediate the first two critical flaws by December 13 with mandatory forensic triage.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Network operators managing firewall consoles and IIS-based infrastructure have only 2–3 days to patch and investigate compromise with forensic triage; CVE-2026-105519 triggered an emergency out-of-band Microsoft update due to active exploitation.&lt;/p&gt;&lt;p&gt;Source: CISA Known Exploited Vulnerabilities catalog · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-13.html&quot;&gt;Dec 13, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Formal raises $35M to police AI agents at network layer</title>
-      <link>https://siliconangle.com/2026/12/08/formal-raises-35m-to-enforce-least-privilege-security-for-ai-agents-at-the-network-layer/</link>
-      <guid isPermaLink="true">https://siliconangle.com/2026/12/08/formal-raises-35m-to-enforce-least-privilege-security-for-ai-agents-at-the-network-layer/</guid>
-      <pubDate>Sun, 13 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Startups &amp; Funding</category>
-      <description>&lt;p&gt;Formal announced a $35 million Series A led by Andreessen Horowitz to enforce least-privilege security for AI agents' access to enterprise data via network-layer access control, announced December 8, 2026. The startup's programmable proxy sits between agents, people and the systems they access, applying security policies at the network layer without relying on the agent to enforce them.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Network and security teams can now enforce zero-trust access policies for AI agents at the network perimeter, moving access control from endpoint or identity tools to a dedicated infrastructure layer; treats agent-access security as its own product category.&lt;/p&gt;&lt;p&gt;Source: SiliconANGLE · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-13.html&quot;&gt;Dec 13, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Brain Co. raises $150M for auditable agents in regulated work</title>
-      <link>https://dealroom.co/news/180078-brain-co-lands-150m-series-b-at-1b-valuation-to-scale-ai-agents/</link>
-      <guid isPermaLink="true">https://dealroom.co/news/180078-brain-co-lands-150m-series-b-at-1b-valuation-to-scale-ai-agents/</guid>
-      <pubDate>Sun, 13 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Startups &amp; Funding</category>
-      <description>&lt;p&gt;Brain Co., a San Francisco startup building secure, auditable AI agents for regulated industries, raised $150 million in a Series B round led by Kleiner Perkins at a $1 billion valuation on December 8, 2026. The company embeds engineers and domain experts with customer teams to turn general-purpose AI into working systems for insurers, financial institutions, real estate firms, and state and local governments.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Infrastructure and operations teams in regulated industries (finance, insurance, government) can now deploy AI agents with built-in auditability and governance; establishes that investors fund operational AI with accountability, not just model access or chat interfaces.&lt;/p&gt;&lt;p&gt;Source: Dealroom · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-13.html&quot;&gt;Dec 13, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>New Relic names Michelle Murphy to lead EMEA</title>
-      <link>https://securitybrief.co.uk/story/new-relic-names-michelle-murphy-to-lead-emea-growth</link>
-      <guid isPermaLink="true">https://securitybrief.co.uk/story/new-relic-names-michelle-murphy-to-lead-emea-growth</guid>
-      <pubDate>Sun, 13 Dec 2026 10:00:00 GMT</pubDate>
-      <category>People Moves</category>
-      <description>&lt;p&gt;New Relic appointed Michelle Murphy as Senior Vice President and General Manager of EMEA, overseeing European, Middle Eastern and African operations. Murphy previously held Global Chief Revenue Officer roles at CoachHub and held senior leadership at Splunk, Flexera, and Microsoft with over 25 years in technology.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; VP-level regional leadership hire signals New Relic's focus on EMEA compliance, data sovereignty, and growth as customers face tighter observability and AI governance requirements.&lt;/p&gt;&lt;p&gt;Source: Security Brief · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-13.html&quot;&gt;Dec 13, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Gartner says standalone agentic NetOps vendors must prove more</title>
-      <link>https://www.cybersecurityinstitute.com/blog/?p=6436</link>
-      <guid isPermaLink="true">https://www.cybersecurityinstitute.com/blog/?p=6436</guid>
-      <pubDate>Sun, 13 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Agentic AI &amp; MCP</category>
-      <description>&lt;p&gt;Gartner warned that independent agentic NetOps vendors must prove more than multivendor support or lose ground to infrastructure-embedded platforms and observability providers. Network to Code's Nautobot governance app shipped on December 10 and NetClaw 2.0 on December 11.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Nautobot's governance app and NetClaw 2.0 set a public baseline: agent identity, scope limits, change windows, approvals and audit, directly shaping how ops teams implement production autonomous workflows.&lt;/p&gt;&lt;p&gt;Source: CyberSecurity Institute · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-13.html&quot;&gt;Dec 13, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
