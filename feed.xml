@@ -6,7 +6,119 @@
     <atom:link href="https://digitalplumber.ca/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Daily AI-curated briefing for network engineers, NetDevOps and AIOps practitioners.</description>
     <language>en-ca</language>
-    <lastBuildDate>Tue, 22 Dec 2026 17:36:41 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 17:18:51 GMT</lastBuildDate>
+    <item>
+      <title>NetBox 4.7.8 fixes API permissions and reuses Redis connections</title>
+      <link>https://releasealert.dev/pypi/netbox</link>
+      <guid isPermaLink="true">https://releasealert.dev/pypi/netbox</guid>
+      <pubDate>Wed, 23 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Network Automation</category>
+      <description>&lt;p&gt;NetBox v4.7.8 released December 22, 2026, addressing permission handling for related objects in REST API serializers and improving performance by reusing Redis connections for search, webhooks, and job enqueueing.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Essential security fix for teams running custom scripts or bulk imports outside web requests; Redis connection pooling improves API write throughput at scale.&lt;/p&gt;&lt;p&gt;Source: NetBox Labs · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-23.html&quot;&gt;Dec 23, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>HPE puts Marvis agents in charge of network operations</title>
+      <link>https://www.thecodew.com/2026/12/networking-watch-december-21-2026.html</link>
+      <guid isPermaLink="true">https://www.thecodew.com/2026/12/networking-watch-december-21-2026.html</guid>
+      <pubDate>Wed, 23 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Network Automation</category>
+      <description>&lt;p&gt;HPE introduced agentic networking at Discover Barcelona 2026, shifting from rule-based automation to agent-based operations with Marvis harness coordinating specialized agents, executing actions, verifying outcomes, and adapting within policy guardrails.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Marks conceptual shift in network operations: agentic systems make judgment calls within boundaries rather than following static rules, requiring new approaches to validation, approval workflows, and guardrails in NetDevOps CI/CD pipelines.&lt;/p&gt;&lt;p&gt;Source: The CODEW (Networking Watch) · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-23.html&quot;&gt;Dec 23, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Amdocs and Nvidia build telecom-specific AI agents for automation</title>
+      <link>https://www.thecodew.com/2026/12/telecom-watch-december-22-2026.html</link>
+      <guid isPermaLink="true">https://www.thecodew.com/2026/12/telecom-watch-december-22-2026.html</guid>
+      <pubDate>Wed, 23 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Network Automation</category>
+      <description>&lt;p&gt;Amdocs and Nvidia announced December 2026 collaboration on specialized AI agents for telecom network automation, addressing the limitation that generic LLMs cannot distinguish normal from anomalous conditions in networks (cell outages, handover failures, signaling storms) without domain knowledge.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Demonstrates that domain-specific LLMs trained on network semantics outperform generic models for network operations; relevant for teams evaluating AI agents for infrastructure automation—off-the-shelf LLMs require fine-tuning on network state and operations data.&lt;/p&gt;&lt;p&gt;Source: The CODEW (Telecom Watch) · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-23.html&quot;&gt;Dec 23, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Observability platforms converge on OpenTelemetry and eBPF</title>
+      <link>https://www.e-spincorp.com/ai-driven-observability-nms-evolution/</link>
+      <guid isPermaLink="true">https://www.e-spincorp.com/ai-driven-observability-nms-evolution/</guid>
+      <pubDate>Wed, 23 Dec 2026 10:00:00 GMT</pubDate>
+      <category>AIOps &amp; Network Observability</category>
+      <description>&lt;p&gt;Modern observability platforms ingest and correlate logs, metrics, events, and traces—increasingly standardized around OpenTelemetry and eBPF—to quantify end-user impact, pinpoint root causes, and monitor AI agents and LLM workloads.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Standards convergence around OpenTelemetry and eBPF simplifies telemetry collection and reduces vendor lock-in for NOC teams building unified observability and AIOps stacks across hybrid infrastructure.&lt;/p&gt;&lt;p&gt;Source: E-SPIN Corp · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-23.html&quot;&gt;Dec 23, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Marvell drops UALink switching to focus on Ethernet</title>
+      <link>https://network-switch.com/blogs/news/global-ai-network-infrastructure-news-dec</link>
+      <guid isPermaLink="true">https://network-switch.com/blogs/news/global-ai-network-infrastructure-news-dec</guid>
+      <pubDate>Wed, 23 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Data Center &amp; AI Networking</category>
+      <description>&lt;p&gt;Marvell abandons native UALink switch development to focus on Ethernet platforms; HPE validates AMD Helios with Juniper QFX5252 switches and adds ProLiant Gen13 models. Shift consolidates Ethernet as the standard for AI scale-up fabric.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; UALink retreat signals Ethernet has won the scale-up networking competition, changing which switch platforms and NIC validation paths enterprises should pursue for 2027 AI deployments.&lt;/p&gt;&lt;p&gt;Source: Network-Switch · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-23.html&quot;&gt;Dec 23, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Oracle adds streaming tables and IPv6 to AI infrastructure</title>
+      <link>https://docs.oracle.com/en-us/iaas/releasenotes/services/generative-ai/ and https://blogs.oracle.com/ai-and-datascience/whats-new-in-ai-december-2026</link>
+      <guid isPermaLink="true">https://docs.oracle.com/en-us/iaas/releasenotes/services/generative-ai/ and https://blogs.oracle.com/ai-and-datascience/whats-new-in-ai-december-2026</guid>
+      <pubDate>Wed, 23 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Data Center &amp; AI Networking</category>
+      <description>&lt;p&gt;OCI expanded Resource Analytics 2.10 to cover networking, AI, compute, and migration resources; released new Lightning Tables streaming layer for real-time AI agent queries at 100ms latency. IPv6 support added to Enterprise AI APIs across commercial regions.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; OCI's Acceleron networking enhancements with RDMA fabrics, multiplanar networking, and distributed collective communications provide infrastructure for scaling heterogeneous GPU/TPU/CPU clusters; Lightning Tables enable sub-100ms data freshness for agentic AI workloads at scale.&lt;/p&gt;&lt;p&gt;Source: Oracle Cloud Infrastructure Release Notes &amp;amp; AI Blog · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-23.html&quot;&gt;Dec 23, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Broadcom ships 102.4T Tomahawk 6 co-packaged optics switch</title>
+      <link>https://www.broadcom.com/company/news/product-releases/63626 and https://www.sdxcentral.com/news/broadcom-bets-big-on-ai-with-new-cpo/</link>
+      <guid isPermaLink="true">https://www.broadcom.com/company/news/product-releases/63626 and https://www.sdxcentral.com/news/broadcom-bets-big-on-ai-with-new-cpo/</guid>
+      <pubDate>Wed, 23 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Data Center &amp; AI Networking</category>
+      <description>&lt;p&gt;Broadcom confirmed production shipment of Tomahawk 6 Davisson, third-generation co-packaged optics (CPO) Ethernet switch with 102.4 Tb/s and 16× 6.4T silicon photonics engines. Reports show 90% training efficiency gains via CPO deployment at Meta.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Tomahawk 6 Davisson CPO availability accelerates transition from pluggable to integrated optics; measured 90% training efficiency improvement and reduced power consumption (3.95 kW per CPO switch vs. 7 kW traditional) justify CPO capital investment for hyperscale AI clusters.&lt;/p&gt;&lt;p&gt;Source: Broadcom / SDxCentral · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-23.html&quot;&gt;Dec 23, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>BoringSSL certificate flaw exposed Apple devices since 2018</title>
+      <link>https://onejailbreak.com/blog/boringssl-cert-fix-backports-apple-patch-to-jailbroken-ios/</link>
+      <guid isPermaLink="true">https://onejailbreak.com/blog/boringssl-cert-fix-backports-apple-patch-to-jailbroken-ios/</guid>
+      <pubDate>Wed, 23 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Network Security</category>
+      <description>&lt;p&gt;CVE-2026-114015 in BoringSSL carries a CVSS score of 8.1 and is classified as CWE-295, improper certificate validation. The certificate validation issue in BoringSSL could allow an attacker in a privileged network position to intercept network traffic. Security researcher Alex Radocea estimates the BoringSSL defect has been present in production devices since 2018, when BoringSSL became the default.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; BoringSSL is Google's fork of OpenSSL, and Apple has used it as a default TLS implementation across its platforms since roughly 2018. This affects TLS inspection, certificate pinning validation, and encrypted traffic integrity on millions of Apple endpoints; remediation requires immediate patching across all affected OS versions and architectures.&lt;/p&gt;&lt;p&gt;Source: Apple Security Releases / The CyberSec Guru / multiple independent technical analysis · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-23.html&quot;&gt;Dec 23, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cisco ASA flaw rated 10.0 exploited since November</title>
+      <link>https://socprime.com/blog/cve-2026-131524-and-cve-2026-142383-analysis/</link>
+      <guid isPermaLink="true">https://socprime.com/blog/cve-2026-131524-and-cve-2026-142383-analysis/</guid>
+      <pubDate>Wed, 23 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Network Security</category>
+      <description>&lt;p&gt;On December 16, 2026, Cisco disclosed CVE-2026-131524, a critical remote code execution vulnerability affecting ASA and FTD software with active exploitation confirmed. Cisco's Product Security Incident Response Team (PSIRT) became aware of exploitation in November 2026. This heap-based buffer overflow in the VPN web server carries a CVSS v3.1 score of 10.0, the maximum severity rating.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Censys counted about 132,000 ASA/FTD hosts reachable from the internet on December 16, around 88,000 of them showing the VPN web server. CISA added the CVE to its Known Exploited Vulnerabilities catalog on December 16 with a December 19 federal remediation deadline and forensic triage required under BOD 26-04. This is a network perimeter device under active attack with unauthenticated RCE; every exposed ASA/FTD must be patched or disconnected immediately.&lt;/p&gt;&lt;p&gt;Source: CISA / Cisco / BleepingComputer / Rapid7 · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-23.html&quot;&gt;Dec 23, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Oracle networking chief Eddie Goziker joins Stripe</title>
+      <link>https://www.sdxcentral.com/news/oracle-networking-vp-leaves-for-stripe/</link>
+      <guid isPermaLink="true">https://www.sdxcentral.com/news/oracle-networking-vp-leaves-for-stripe/</guid>
+      <pubDate>Wed, 23 Dec 2026 10:00:00 GMT</pubDate>
+      <category>People Moves</category>
+      <description>&lt;p&gt;Eddie Goziker, SVP overseeing Oracle Cloud Infrastructure network operations, observability and automation, departed Oracle after nine years to become Stripe's global networks lead, replacing Prasad Krishnan. Goziker brings OCI experience spanning network operations, NOVA analytics, NCP automation, and previously worked at F5 Networks and Microsoft.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Signals hyperscaler expertise in network observability and automation now focused on fintech infrastructure; potential shift of cloud networking architecture patterns into payment-platform operations.&lt;/p&gt;&lt;p&gt;Source: SDxCentral · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-23.html&quot;&gt;Dec 23, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>RFC 10101 defines VPN prefix outbound route filter</title>
+      <link>https://www.rfc-editor.org/info/rfc10101/</link>
+      <guid isPermaLink="true">https://www.rfc-editor.org/info/rfc10101/</guid>
+      <pubDate>Wed, 23 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Research, Standards &amp; Industry</category>
+      <description>&lt;p&gt;RFC 10101 published December 2026 defines VPN Prefix Outbound Route Filter (VPN Prefix ORF), a new ORF type for controlling VPN route distribution. The VPN Prefix ORF mechanism is applicable when VPN routes from different VRF instances are exchanged through a single shared BGP session.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; VPN Prefix ORF controls the overload of VPN routes based on Route Distinguisher (RD), Route Target (RT), and other attributes. Allows operators to filter VPN routes per VRF at the protocol level rather than via downstream policy.&lt;/p&gt;&lt;p&gt;Source: RFC Editor / IETF · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-23.html&quot;&gt;Dec 23, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>OpenTelemetry semantic conventions docs now cover registry v2</title>
+      <link>https://opentelemetry.io/docs/concepts/semantic-conventions/</link>
+      <guid isPermaLink="true">https://opentelemetry.io/docs/concepts/semantic-conventions/</guid>
+      <pubDate>Wed, 23 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Research, Standards &amp; Industry</category>
+      <description>&lt;p&gt;OpenTelemetry semantic conventions documentation was last modified December 17, 2026 to support semconv registry v1 and v2 links; conventions are available for traces, metrics, logs, profiles and resources. OpenTelemetry defines Semantic Conventions that specify common names for different kinds of operations and data, standardizing naming across codebases, libraries, and platforms.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Support for versioned registry links allows SRE and observability teams to manage semantic convention evolution—critical as applications transition from traces-only instrumentation to full observability (traces, metrics, logs, profiles) and avoid breaking existing dashboards and queries.&lt;/p&gt;&lt;p&gt;Source: OpenTelemetry project / CNCF · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-23.html&quot;&gt;Dec 23, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Anthropic releases Claude 5.6 models with better spatial reasoning</title>
+      <link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
+      <guid isPermaLink="true">https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</guid>
+      <pubDate>Wed, 23 Dec 2026 10:00:00 GMT</pubDate>
+      <category>AI Model Providers</category>
+      <description>&lt;p&gt;Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on December 21, 2026, two models for coding, analysis and design. Opus 5.6 shows particular improvements in spatial reasoning, simulation-building, and producing visual artifacts by writing code.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Opus 5.6 matches Astra's best result on the Artificial Analysis Intelligence Index for about a third of the cost, directly affecting model selection for infrastructure automation and observability workflows.&lt;/p&gt;&lt;p&gt;Source: Anthropic · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-23.html&quot;&gt;Dec 23, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>OpenAI opens GPT-Ada to select enterprise partners</title>
+      <link>https://openai.com/voyager</link>
+      <guid isPermaLink="true">https://openai.com/voyager</guid>
+      <pubDate>Wed, 23 Dec 2026 10:00:00 GMT</pubDate>
+      <category>AI Model Providers</category>
+      <description>&lt;p&gt;OpenAI extended the frontier of AI beyond its lab with OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier, with GPT-Ada as the first model available through Voyager. Named for Ada Lovelace, GPT-Ada has worked on chip design, robotics, video games and large software projects inside OpenAI.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; GPT-Ada agents increased GPT-6.3 Astra's throughput in Codex by over 30% at comparable latency, directly relevant for evaluating frontier models for DevOps automation and infrastructure code generation.&lt;/p&gt;&lt;p&gt;Source: OpenAI · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-23.html&quot;&gt;Dec 23, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Co-packaged optics move into production in AI data centers</title>
       <link>https://www.fierce-network.com/cloud/new-optical-tech-poised-rule-data-center-npo-cpo-explained</link>
@@ -694,118 +806,6 @@
       <pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate>
       <category>Agentic AI &amp; MCP</category>
       <description>&lt;p&gt;AI agents dominated re:Invent for the second consecutive year, but the conversation shifted: where 2025 introduced the concept, 2026 was the year organizations put AI agents to work running real operations. More than 2,200 sessions covered running agents safely and securely, showing real business results, and organizations are deploying AI agents at scale with new emphasis on security and governance.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; AI-assisted operations are moving from demonstration to measurable tooling, and AWS Assurance reaches general availability with AI-powered compliance scanning that extends to AI agents on Amazon Bedrock AgentCore, marking infrastructure-layer support for agentic operations compliance.&lt;/p&gt;&lt;p&gt;Source: The New Stack / AWS Coverage · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-17.html&quot;&gt;Dec 17, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Cisco SDK enforces policy on multi-framework AI agents</title>
-      <link>https://www.runlayer.com/llms/tools-that-layer-policy-enforcement-over-mcp-oauth-flows-for-agentic-ai-compared-by-enforcement-point-and-policy-model</link>
-      <guid isPermaLink="true">https://www.runlayer.com/llms/tools-that-layer-policy-enforcement-over-mcp-oauth-flows-for-agentic-ai-compared-by-enforcement-point-and-policy-model</guid>
-      <pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Agentic AI &amp; MCP</category>
-      <description>&lt;p&gt;Cisco's Agent Runtime SDK, announced at RSAC 2026, adds policy enforcement for AI agents at build time, with support for MCP, LangChain, Azure AI Foundry, Google Vertex Agent Builder, and AWS Bedrock AgentCore. The SDK also has new Duo IAM capabilities that integrate with MCP policy enforcement and intent-aware monitoring in Cisco Secure Access.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; OWASP's Agent Control Standard, released September 1, 2026, makes the point that production AI agents need to be inspectable, traceable, instrumentable, and subject to policy enforcement at runtime—and Cisco's SDK delivers that for multi-vendor agent frameworks in a single policy plane.&lt;/p&gt;&lt;p&gt;Source: RunLayer / Cisco RSAC 2026 · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-17.html&quot;&gt;Dec 17, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Telecom operators outpace other industries on AI maturity</title>
-      <link>https://finance.yahoo.com/technology/ai/articles/telecom-operators-lead-ai-maturity-115700427.html</link>
-      <guid isPermaLink="true">https://finance.yahoo.com/technology/ai/articles/telecom-operators-lead-ai-maturity-115700427.html</guid>
-      <pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Telco &amp; Cable AI</category>
-      <description>&lt;p&gt;52% of telecom executives describe their organizations as scaling AI or AI-native, compared with 44% across industries. 77% of respondents raised their AI spending over the past year, yet 27% name attribution as the most frequent hurdle to measuring its value.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Network resilience, modernization, and new services compete for the same budget; 31% of telecom respondents require a formal ROI model before an AI initiative is approved, while 23% assess return only after implementation.&lt;/p&gt;&lt;p&gt;Source: HTEC / Business Wire · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-17.html&quot;&gt;Dec 17, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Deutsche Telekom puts AI assistant inside its core network</title>
-      <link>https://telcomagazine.com/news/deutsche-telekom-launches-ai-calls-with-openai-elevenlabs/</link>
-      <guid isPermaLink="true">https://telcomagazine.com/news/deutsche-telekom-launches-ai-calls-with-openai-elevenlabs/</guid>
-      <pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Telco &amp; Cable AI</category>
-      <description>&lt;p&gt;Deutsche Telekom's Magenta AI Assistant brings real-time translation and call summaries to mobile calls, built with OpenAI and ElevenLabs. Delivering the assistant required Telekom to integrate AI into its core network for the first time, made possible by its move to cloud infrastructure and automation.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Mavenir supported the network integration with cloud-native solutions. Mavenir is a telecoms software provider that builds cloud-native, AI-by-design network infrastructure, including Open RAN and 5G core. It supported the network integration of the assistant through its cloud-native solutions.&lt;/p&gt;&lt;p&gt;Source: TelcoMagazine · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-17.html&quot;&gt;Dec 17, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>T-Mobile AI-RAN trial cuts edge latency by 45%</title>
-      <link>https://www.thecodew.com/2026/12/telecom-watch-december-16-2026.html</link>
-      <guid isPermaLink="true">https://www.thecodew.com/2026/12/telecom-watch-december-16-2026.html</guid>
-      <pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Telco &amp; Cable AI</category>
-      <description>&lt;p&gt;45% latency reduction from edge AI-RAN versus cloud processing is the key technical proof point. The deal follows an AI-RAN field trial on December 1 at Dignity Health Sports Park in Carson, California, involving T-Mobile, Nokia, NVIDIA, and venue operator AEG.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; If validated at fleet scale, 45% latency reduction demonstrates that telecom networks can serve as the compute layer for physical AI, not just the connectivity layer.&lt;/p&gt;&lt;p&gt;Source: The CODEW / Telecom Watch · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-17.html&quot;&gt;Dec 17, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>RFC 10093 defines BGP next hop-dependent characteristics attribute</title>
-      <link>https://www.rfc-editor.org/info/rfc10093/</link>
-      <guid isPermaLink="true">https://www.rfc-editor.org/info/rfc10093/</guid>
-      <pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Research, Standards &amp; Industry</category>
-      <description>&lt;p&gt;RFC 10093 defines a BGP transitive attribute (NHC) with type code 39 to carry next-hop-dependent characteristics that apply to advertised routes. The standard enables path-specific capability signaling across BGP UPDATE messages, with reserved ranges for private (65400-65499) and experimental (65500-65534) use.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Network operators can now signal peer-specific route characteristics in-band, enabling finer-grained path attribute policies without requiring separate management channels or vendor-specific extensions.&lt;/p&gt;&lt;p&gt;Source: RFC Editor / IETF · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-17.html&quot;&gt;Dec 17, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>RFC 10096 specifies YANG data model for VRRP</title>
-      <link>https://www.rfc-editor.org/info/rfc10096/</link>
-      <guid isPermaLink="true">https://www.rfc-editor.org/info/rfc10096/</guid>
-      <pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Research, Standards &amp; Industry</category>
-      <description>&lt;p&gt;RFC 10096 specifies a YANG data model for the Virtual Router Redundancy Protocol (VRRP), enabling standardized management and configuration of VRRP instances across multi-vendor environments.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Network operators can now use a common YANG schema for VRRP provisioning, state monitoring, and integration with vendor-agnostic management platforms, reducing operational complexity in redundancy configurations.&lt;/p&gt;&lt;p&gt;Source: RFC Editor / IETF · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-17.html&quot;&gt;Dec 17, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>OpenAI ships GPT-6.3 as Anthropic releases Claude Duet</title>
-      <link>https://opendatascience.com/last-week-in-ai-december-7-to-13-2026/</link>
-      <guid isPermaLink="true">https://opendatascience.com/last-week-in-ai-december-7-to-13-2026/</guid>
-      <pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate>
-      <category>AI Model Providers</category>
-      <description>&lt;p&gt;OpenAI released GPT-6.3 Astra on December 11, a model capable of handling tasks spanning over a day of reasoning. Simultaneously, Anthropic moved Claude Duet—an agentic task-picker from email and calendar—out of research preview to Pro, Max, Ultra and Team subscribers, while Google rolled out Gemini agent worldwide with task-specific mini helpers.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; API teams must prepare migration paths: gpt-5 and o3 shut down December 11 with gpt-6.2-sol as the replacement. Claude users gain production agentic automation; Google's enterprise deployment widens agent competition.&lt;/p&gt;&lt;p&gt;Source: Open Data Science · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-17.html&quot;&gt;Dec 17, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI governance now hinges on US and China cooperation</title>
-      <link>https://technologyreview.com/2026/12/17/1153367/charts-ai-2026</link>
-      <guid isPermaLink="true">https://technologyreview.com/2026/12/17/1153367/charts-ai-2026</guid>
-      <pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate>
-      <category>AI Industry &amp; Policy</category>
-      <description>&lt;p&gt;Global AI governance now increasingly depends on the US and China to work together. The analysis covers scaling challenges—infrastructure financing through debt with shrinking returns, geopolitical competition creating two separate AI ecosystems, and regulatory fragmentation across jurisdictions.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Signals structural unsustainability in current AI scaling economics; practitioners must plan for divergent regulatory regimes and reduced capex cycles.&lt;/p&gt;&lt;p&gt;Source: MIT Technology Review · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-17.html&quot;&gt;Dec 17, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>NetBox Labs raises $85 million Series C</title>
-      <link>https://news.sulat.com/2026/12/15/netbox-labs-funding/</link>
-      <guid isPermaLink="true">https://news.sulat.com/2026/12/15/netbox-labs-funding/</guid>
-      <pubDate>Wed, 16 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Network Automation</category>
-      <description>&lt;p&gt;NetBox Labs announced $85M Series C funding on December 14, 2026, bringing total funding to $140M for the open-source network IPAM and DCIM platform used as de-facto standard source of truth across the industry.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Signal that network source of truth platforms are increasingly central to enterprise infrastructure operations; validates investment in NetBox-based automation architectures and suggests continued tooling momentum.&lt;/p&gt;&lt;p&gt;Source: Sulat AI &amp;amp; Tech News · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-16.html&quot;&gt;Dec 16, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Containerlab rated best fit for labs-as-code CI pipelines</title>
-      <link>https://blog.cloudmylab.com/cloud-network-emulation-platform</link>
-      <guid isPermaLink="true">https://blog.cloudmylab.com/cloud-network-emulation-platform</guid>
-      <pubDate>Wed, 16 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Network Automation</category>
-      <description>&lt;p&gt;Comparative analysis of network emulation platforms published December 9, 2026, identifies Containerlab as the strongest choice for teams running labs-as-code in CI pipelines, with EVE-NG and Cisco CML as alternatives for shared team labs.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Practitioners building network automation CI/CD pipelines should use Containerlab for reproducible topology validation; competing platforms serve different use cases (team collaboration, vendor-specific labs).&lt;/p&gt;&lt;p&gt;Source: CloudMyLab · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-16.html&quot;&gt;Dec 16, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Dynatrace groups related infrastructure events into single problems</title>
-      <link>https://www.dynatrace.com/news/blog/dynatrace-release-radar-11-26/</link>
-      <guid isPermaLink="true">https://www.dynatrace.com/news/blog/dynatrace-release-radar-11-26/</guid>
-      <pubDate>Wed, 16 Dec 2026 10:00:00 GMT</pubDate>
-      <category>AIOps &amp; Network Observability</category>
-      <description>&lt;p&gt;Dynatrace released version 11.26 with enhanced event correlation that groups related availability and disk threshold events across hosts into single problems, plus log investigation capabilities integrated into Infrastructure &amp;amp; Operations workflows. The update enables operators to correlate events without leaving investigation context.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Reduces alert noise and incident triage time by automatically correlating related infrastructure events into single actionable problems, directly addressing NOC efficiency in event correlation workflows.&lt;/p&gt;&lt;p&gt;Source: Dynatrace · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-16.html&quot;&gt;Dec 16, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>HPE books record $1.2 billion in AI networking orders</title>
-      <link>https://www.zacks.com/stock/news/3045152/can-rising-ai-driven-networking-demand-help-hpe-stock-move-higher</link>
-      <guid isPermaLink="true">https://www.zacks.com/stock/news/3045152/can-rising-ai-driven-networking-demand-help-hpe-stock-move-higher</guid>
-      <pubDate>Wed, 16 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Data Center &amp; AI Networking</category>
-      <description>&lt;p&gt;HPE's fiscal Q4 networking revenues rose 12.3% year-over-year to $3.1 billion, with AI networking orders hitting a record $1.2 billion in Q4, and networking purchase commitments rising over 25% sequentially. HPE expects data center networking revenue to grow at a low- to high-50% compound annual growth rate from fiscal 2026 through fiscal 2029.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; HPE increased its fiscal 2026 cumulative Networks for AI orders outlook to more than $3 billion and now expects fiscal 2027 networking revenue growth of high teens to low 20%, signaling that Juniper integration is driving hyperscaler and neocloud infrastructure wins.&lt;/p&gt;&lt;p&gt;Source: Zacks · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-16.html&quot;&gt;Dec 16, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ASPA objects pass 4,100 as adoption tracks ROA growth</title>
-      <link>https://blog.apnic.net/2026/12/16/seventy-as-0-aspa-objects-and-the-networks-behind-them/</link>
-      <guid isPermaLink="true">https://blog.apnic.net/2026/12/16/seventy-as-0-aspa-objects-and-the-networks-behind-them/</guid>
-      <pubDate>Wed, 16 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Routing &amp; Internet</category>
-      <description>&lt;p&gt;ASPA deployment tracking shows 4,139 objects from 4,136 ASNs as of mid-November, with weekly growth similar to ROA adoption rates. The analysis examines Autonomous System Provider Authorization objects, including edge cases like AS 0 entries that reveal networks behind them.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; As ASPA deployment grows, understanding partial deployment patterns is critical for operators planning validation rollouts; the consequence of incomplete coverage is narrower than 'ASPA does not work'.&lt;/p&gt;&lt;p&gt;Source: APNIC Blog · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-16.html&quot;&gt;Dec 16, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Azure DNS resolvers failed intermittently in West Europe</title>
-      <link>https://azure.status.microsoft/en-us/status/history/</link>
-      <guid isPermaLink="true">https://azure.status.microsoft/en-us/status/history/</guid>
-      <pubDate>Wed, 16 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Routing &amp; Internet</category>
-      <description>&lt;p&gt;Between 10:55 and 16:00 UTC on December 14, Azure DNS customers experienced intermittent resolution failures and timeouts in West Europe as resolver infrastructure reached operational thresholds. Some queries timed out while retries often succeeded.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Understanding failover dependencies is essential for multi-region DNS design: this incident shows how resolver nodes reaching operational limits can cascade to dependent services without early detection, affecting Front Door and downstream applications.&lt;/p&gt;&lt;p&gt;Source: Azure status (Microsoft) · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-16.html&quot;&gt;Dec 16, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
