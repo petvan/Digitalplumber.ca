@@ -6,7 +6,87 @@
     <atom:link href="https://digitalplumber.ca/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Daily AI-curated briefing for network engineers, NetDevOps and AIOps practitioners.</description>
     <language>en-ca</language>
-    <lastBuildDate>Wed, 23 Dec 2026 17:18:51 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 17:17:29 GMT</lastBuildDate>
+    <item>
+      <title>Forward builds network digital twin for autonomous agentic operations</title>
+      <link>https://techfieldday.com/2026/seeing-double-with-forward/</link>
+      <guid isPermaLink="true">https://techfieldday.com/2026/seeing-double-with-forward/</guid>
+      <pubDate>Thu, 24 Dec 2026 10:00:00 GMT</pubDate>
+      <category>AIOps &amp; Network Observability</category>
+      <description>&lt;p&gt;Forward (formerly Forward Networks) unveiled a digital twin-based tool designed for autonomous network use cases, using header space analysis to trace every possible packet path across the network. It applies proposed changes to the mathematical model of production network including BGP and OSPF control and data plane interactions before validation against the complete Forward Enterprise analysis suite.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Provides NetOps and infrastructure teams a mathematically verified decision layer for autonomous systems, enabling safe delegation of network changes to agents by proving equivalence between intended and actual behavior before deployment.&lt;/p&gt;&lt;p&gt;Source: TechFieldDay · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-24.html&quot;&gt;Dec 24, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cloudflare uses eBPF socket filters to stop UDP floods</title>
+      <link>https://blog.cloudflare.com/dos-protection-stun-turn/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/dos-protection-stun-turn/</guid>
+      <pubDate>Thu, 24 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Routing &amp; Internet</category>
+      <description>&lt;p&gt;After a 2025 UDP flood burst throttled TURN video calls, Cloudflare built kernel-level eBPF socket filters to drop traffic from high-rate sources without adding latency. STUN/TURN services run anycast across 335+ edge cities with 4.2ms average time-to-first-byte.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Per-source eBPF filtering at kernel level prevents shared rate-limit exhaustion; demonstrates practical defense against amplification attacks on public UDP services at scale.&lt;/p&gt;&lt;p&gt;Source: Cloudflare Blog · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-24.html&quot;&gt;Dec 24, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>BoringSSL certificate flaw lets attackers intercept Apple TLS traffic</title>
+      <link>https://www.thehackernews.com/2026/12/apple-patches-iphone-zero-day.html</link>
+      <guid isPermaLink="true">https://www.thehackernews.com/2026/12/apple-patches-iphone-zero-day.html</guid>
+      <pubDate>Thu, 24 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Network Security</category>
+      <description>&lt;p&gt;A certificate validation issue in BoringSSL (CVE-2026-114015, CVSS 8.1) allows an attacker in a privileged network position to intercept network traffic. The flaw causes the security framework to skip malformed certificates silently while BoringSSL authenticates using the attacker's public key, enabling transparent TLS interception.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; The flaw undermines TLS trust checks protecting traffic on shared or untrusted networks—critical for banks, telecoms, and any infrastructure relying on encrypted communications. All managed devices need immediate patching.&lt;/p&gt;&lt;p&gt;Source: Apple Security Updates / The Hacker News · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-24.html&quot;&gt;Dec 24, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Helix reaches defense agencies through AWS Marketplace JWCC contract</title>
+      <link>https://finance.yahoo.com/technology/ai/articles/helix-serviceops-platform-now-available-130000614.html</link>
+      <guid isPermaLink="true">https://finance.yahoo.com/technology/ai/articles/helix-serviceops-platform-now-available-130000614.html</guid>
+      <pubDate>Thu, 24 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Startups &amp; Funding</category>
+      <description>&lt;p&gt;Defense agencies can deploy Helix to modernize IT service desks through existing JWCC task orders, bypassing a lengthy standalone procurement process. With Helix's agentic AI, related alerts are consolidated into a single incident linked to the affected services, allowing for faster resolution through shared knowledge and AI-assisted collaboration.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Helix's open-first platform brings IT services, AIOps, and agentic AI together, with a dynamic fleet of AI agents that augment work across enterprise IT service and operations management to accelerate outcomes for ServiceOps. This directly addresses how defense IT ops teams can consolidate alert management and incident response through agentic AI.&lt;/p&gt;&lt;p&gt;Source: GlobeNewswire / Yahoo Finance · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-24.html&quot;&gt;Dec 24, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Fortinet and Komodor ship agentic operations platforms</title>
+      <link>https://www.thecodew.com/2026/12/infrastructure-software-watch-december-23-2026.html</link>
+      <guid isPermaLink="true">https://www.thecodew.com/2026/12/infrastructure-software-watch-december-23-2026.html</guid>
+      <pubDate>Thu, 24 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Agentic AI &amp; MCP</category>
+      <description>&lt;p&gt;Fortinet entered the agentic operations space with FortiAgent, an AI workspace unifying network and security operations across its Security Fabric, now generally available. Komodor launched an agentic operations platform with 50+ prebuilt SRE, cost and software operations agents with scoped credentials, human approval gates and token budgets.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; The question is no longer whether AI will manage infrastructure, but who will manage the AI that manages infrastructure—platform vendors are shipping agent-native operations layers with governance built in.&lt;/p&gt;&lt;p&gt;Source: The CODEW · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-24.html&quot;&gt;Dec 24, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cisco and OpenAI generate eBPF shields with AI agents</title>
+      <link>https://www.thecodew.com/2026/12/devops-watch-december-24-2026.html</link>
+      <guid isPermaLink="true">https://www.thecodew.com/2026/12/devops-watch-december-24-2026.html</guid>
+      <pubDate>Thu, 24 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Agentic AI &amp; MCP</category>
+      <description>&lt;p&gt;Cisco and OpenAI's Shirudo project uses AI agents to generate eBPF kernel-level Shields that block vulnerability behavior before patches arrive, delivered via signed OCI packages. GitLab has embedded Claude models into its Duo Agent Platform with audit events for every MCP-executed action.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; AI agents are being embedded into every layer of the software lifecycle—and governance is lagging behind; MCP audit trails are becoming a critical control for production agent workflows.&lt;/p&gt;&lt;p&gt;Source: The CODEW · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-24.html&quot;&gt;Dec 24, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Researchers propose AI-native architecture for future networks</title>
+      <link>https://arxiv.org/abs/2612.38674</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.38674</guid>
+      <pubDate>Thu, 24 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Research, Standards &amp; Industry</category>
+      <description>&lt;p&gt;This paper reviews emerging requirements, related research, industrial developments, and standardization efforts and proposes an AI-native network architecture jointly driven by AI for Networking and Networking for AI. The work addresses integration of AI into network architectures, cross-domain resource coordination, and QoS assurance for intelligent workloads.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Network practitioners must understand how AI is being embedded as a core capability rather than an add-on, reshaping architectural decisions for infrastructure supporting modern AI workloads.&lt;/p&gt;&lt;p&gt;Source: arXiv · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-24.html&quot;&gt;Dec 24, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Paper measures network demands of mixture-of-experts inference</title>
+      <link>https://arxiv.org/abs/2612.27520</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.27520</guid>
+      <pubDate>Thu, 24 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Research, Standards &amp; Industry</category>
+      <description>&lt;p&gt;This paper characterizes the communication footprint of aggregated and disaggregated LLM inference across large models on NVIDIA A100 and B200 GPUs. The work measures network communication patterns in distributed LLM serving with mixture-of-experts architectures.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Network engineers sizing infrastructure for AI inference must understand the actual communication demands of MoE models—not all inference communication is equal, and parallelization strategy drives collective communication patterns.&lt;/p&gt;&lt;p&gt;Source: arXiv · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-24.html&quot;&gt;Dec 24, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>White House tells agencies to use existing laws on AI</title>
+      <link>https://williamfedorich.substack.com/p/daily-ai-governance-briefing-wednesday</link>
+      <guid isPermaLink="true">https://williamfedorich.substack.com/p/daily-ai-governance-briefing-wednesday</guid>
+      <pubDate>Thu, 24 Dec 2026 10:00:00 GMT</pubDate>
+      <category>AI Industry &amp; Policy</category>
+      <description>&lt;p&gt;A White House AI Task Force memo (reported Dec 22) instructed federal agencies to police AI dangers with laws already on the books rather than new rules, even as House Democrats prepare to take control of Congress and demand mandatory safety reviews. The Export Controls Modernization Act of 2026, three bills covering chip security and AI oversight, cleared the Senate by unanimous consent Dec 20 and the House unanimously Dec 22.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Defers federal AI safety rulemaking to enforcement of existing statutes; clarifies that Congress will seek mandatory model testing when Democrats take control in January, creating regulatory uncertainty for enterprise AI deployments.&lt;/p&gt;&lt;p&gt;Source: Daily AI Governance Briefing (William Fedorich) · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-24.html&quot;&gt;Dec 24, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>SAP in exclusive talks to buy Pigment for $3 billion</title>
+      <link>https://www.thecodew.com/2026/12/enterprise-software-watch-december-23-2026.html</link>
+      <guid isPermaLink="true">https://www.thecodew.com/2026/12/enterprise-software-watch-december-23-2026.html</guid>
+      <pubDate>Thu, 24 Dec 2026 10:00:00 GMT</pubDate>
+      <category>AI Industry &amp; Policy</category>
+      <description>&lt;p&gt;SAP entered exclusive talks to acquire Pigment, a Paris-based AI-native business planning platform. The AI-native business planning platform would become SAP's &amp;quot;enterprise planning platform of choice,&amp;quot; displacing SAP Analytics Cloud and Integrated Business Planning as the centerpiece. The deal signals enterprise software's shift toward AI-native architecture over retrofitted solutions.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Major ERP vendor consolidates AI-native planning capability; indicates enterprise adoption is forcing architectural replacement rather than incremental AI bolts-on, raising integration complexity for existing SAP deployments.&lt;/p&gt;&lt;p&gt;Source: The CODEW (Enterprise Software Watch) · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-24.html&quot;&gt;Dec 24, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>NetBox 4.7.8 fixes API permissions and reuses Redis connections</title>
       <link>https://releasealert.dev/pypi/netbox</link>
@@ -710,102 +790,6 @@
       <pubDate>Fri, 18 Dec 2026 10:00:00 GMT</pubDate>
       <category>AI Industry &amp; Policy</category>
       <description>&lt;p&gt;At the G20 Leaders' Summit in Miami on 14-15 December 2026, the Trump Administration placed AI and &amp;quot;Super Intelligence&amp;quot; within a broader agenda of innovation and reducing regulatory burdens; the Doral Declaration recognized emerging technologies' revolutionary nature and stressed secure, reliable, human-centric deployment respecting national sovereignty in technology governance. On 16 December 2026, four state attorneys general filed suit against AI companies including OpenAI, Anthropic, Google, Meta and SpaceX, as well as Chinese developers DeepSeek, Alibaba, Moonshot AI and Z.ai.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; The divergence between federal light-touch policy and aggressive state-level enforcement creates legal and operational uncertainty for enterprises deploying AI; the G20 debate demonstrated extreme difficulty in building common international AI policy as the US and China compete for technological dominance.&lt;/p&gt;&lt;p&gt;Source: Modern Diplomacy · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-18.html&quot;&gt;Dec 18, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>NetBox Labs raises $85 million Series C</title>
-      <link>https://www.globenewswire.com/news-release/2026/12/14/3420670/0/en/netbox-labs-raises-85-million-series-c</link>
-      <guid isPermaLink="true">https://www.globenewswire.com/news-release/2026/12/14/3420670/0/en/netbox-labs-raises-85-million-series-c</guid>
-      <pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Network Automation</category>
-      <description>&lt;p&gt;NetBox Labs announced $85M Series C funding led by Lead Edge Capital on December 16, 2026, citing AI and large language model workloads intensifying demands on network infrastructure and the need for infrastructure intelligence automation.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Signal of market validation for network source-of-truth platforms as AI datacenter buildouts accelerate; indicates NetBox Labs' commercial strategy now explicitly positions NetBox as foundational for AI infrastructure operations.&lt;/p&gt;&lt;p&gt;Source: Globe Newswire / NetBox Labs · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-17.html&quot;&gt;Dec 17, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IEEE ratifies 1.6 terabit Ethernet with 200G lanes</title>
-      <link>https://hwbusters.com/news/ieee-approves-802-3dj-doubling-ethernet-to-1-6-tb-s-with-200g-lanes/</link>
-      <guid isPermaLink="true">https://hwbusters.com/news/ieee-approves-802-3dj-doubling-ethernet-to-1-6-tb-s-with-200g-lanes/</guid>
-      <pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Data Center &amp; AI Networking</category>
-      <description>&lt;p&gt;IEEE Standards Board approved IEEE Std 802.3dj-2026 on December 9, bringing 1.6 Tb/s Ethernet as Amendment 13 to the base standard. The spec doubles per-lane speeds to 200 Gb/s across eight lanes, with 97% approval on third recirculation ballot in October 2026.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Vendors can now design for a finalized standard rather than draft specs; copper reach, optics power, and thermal density remain the operational constraints for infrastructure builders planning 1.6T deployments.&lt;/p&gt;&lt;p&gt;Source: Hardware Busters · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-17.html&quot;&gt;Dec 17, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>802.3dj approval reshapes high-speed data center fabrics</title>
-      <link>https://techblog.comsoc.org/2026/12/12/what-the-ieee-802-3dj-standard-and-1-6tbe-mean-for-high-speed-lans-and-infiniband/</link>
-      <guid isPermaLink="true">https://techblog.comsoc.org/2026/12/12/what-the-ieee-802-3dj-standard-and-1-6tbe-mean-for-high-speed-lans-and-infiniband/</guid>
-      <pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Data Center &amp; AI Networking</category>
-      <description>&lt;p&gt;IEEE Standards Board approved IEEE Std 802.3dj-2026 on December 9, establishing MAC parameters for 1.6 Tb/s operation and specifying physical-layer and management parameters for 200 Gb/s, 400 Gb/s, 800 Gb/s and 1.6 Tb/s Ethernet. The Ethernet Alliance's High-Speed Networking Plugfest, held December 7–11, 2026, at Keysight was organized to support completion of the standard and advance ecosystem readiness.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Standard approval unlocks interoperability testing and compliance validation; Ethernet Alliance plugfest in the same window positions equipment vendors for 2027 production ramps and multi-vendor 1.6T fabric deployments.&lt;/p&gt;&lt;p&gt;Source: IEEE ComSoc Technical Blog · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-17.html&quot;&gt;Dec 17, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Oracle AI cloud revenue jumps 146% as Abilene opens</title>
-      <link>https://www.thecodew.com/2026/12/cloud-computing-watch-december-15-2026.html</link>
-      <guid isPermaLink="true">https://www.thecodew.com/2026/12/cloud-computing-watch-december-15-2026.html</guid>
-      <pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Data Center &amp; AI Networking</category>
-      <description>&lt;p&gt;Oracle cloud infrastructure jumped 146% as AI contracts surge, validating its strategy of building dedicated AI capacity for hyperscaler customers. Oracle announced completion of its gigawatt-scale AI data center campus in Abilene, Texas. Spectrum-X platform and co-packaged optics deployments continue to expand, with Lambda reporting measurable latency and thermal benefits from CPO in a 10,000-GPU cluster.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Oracle's BYOH model and completed gigawatt-scale datacenter signal infrastructure operators reaching scale; Lambda's production CPO deployment data validates co-packaged optics reduce latency and thermal costs in AI clusters.&lt;/p&gt;&lt;p&gt;Source: The CODEW / Cloud Computing Watch · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-17.html&quot;&gt;Dec 17, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Spectrum-X comes to OpenShift and scales to 512k GPUs</title>
-      <link>https://www.redhat.com/en/blog/empowering-ai-factories-nvidia-spectrum-x-ethernet-now-supported-red-hat-openshift</link>
-      <guid isPermaLink="true">https://www.redhat.com/en/blog/empowering-ai-factories-nvidia-spectrum-x-ethernet-now-supported-red-hat-openshift</guid>
-      <pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Data Center &amp; AI Networking</category>
-      <description>&lt;p&gt;Red Hat and NVIDIA announced general availability of single-plane NVIDIA Spectrum-X Ethernet on Red Hat OpenShift 4.22. NVIDIA Spectrum-X Multiplane Network Architecture extends AI factory scale to 512k Rubin GPUs at 1.6T scale-out bandwidth per GPU, using 100T switches with 512 ports of 200G laid out as eight planes across four rails.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; OpenShift integration removes deployment friction for enterprises; multiplane architecture proves Ethernet-based scale-out can reach 500k+ GPU clusters, challenging the assumption that only proprietary InfiniBand achieves factory-scale reliability.&lt;/p&gt;&lt;p&gt;Source: Red Hat / ServeTheHome · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-17.html&quot;&gt;Dec 17, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Cloudflare reissues 100 million certificates to P-384 keys</title>
-      <link>https://blog.cloudflare.com/upgrading-your-domain-cryptography</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/upgrading-your-domain-cryptography</guid>
-      <pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Routing &amp; Internet</category>
-      <description>&lt;p&gt;Cloudflare is reissuing over 100 million certificates, moving from P-256 to P-384 CA keys by January 15, 2027, ahead of browser rejections starting March 15. This is a stopgap until post-quantum certificates are trusted by browsers.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Network operators managing Cloudflare-served domains need to understand certificate replacement timelines and origin-connection gaps in post-quantum support adoption.&lt;/p&gt;&lt;p&gt;Source: Cloudflare Blog · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-17.html&quot;&gt;Dec 17, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Cloudflare open-sources Infire inference engine written in Rust</title>
-      <link>https://blog.cloudflare.com/open-sourcing-infire</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/open-sourcing-infire</guid>
-      <pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Routing &amp; Internet</category>
-      <description>&lt;p&gt;Cloudflare open-sourced Infire, a Rust-based GPU inference engine achieving 44% faster prefill than SGLang on Kimi K2.7 Code via disaggregated prefill/decode over RDMA. Released under Apache 2.0 as a research reference, not for production deployment.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Infrastructure and ML operations teams can study disaggregated inference patterns and RDMA-based GPU coordination techniques applicable to multi-GPU deployments and high-throughput inference at scale.&lt;/p&gt;&lt;p&gt;Source: Cloudflare Blog · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-17.html&quot;&gt;Dec 17, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Critical Cisco firewall VPN flaw exploited in the wild</title>
-      <link>https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog</link>
-      <guid isPermaLink="true">https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog</guid>
-      <pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Network Security</category>
-      <description>&lt;p&gt;Cisco confirmed active exploitation of CVE-2026-131524, a critical remote code execution vulnerability in the VPN web server of Cisco Secure Firewall ASA and FTD software. This is a critical heap-based buffer overflow vulnerability with a CVSS v3.1 score of 10.0 affecting 132,000+ exposed hosts.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; An unauthenticated attacker can run code as root on firewalls exposed to the internet with either IKEv2 Remote Access VPN or SSL VPN turned on; no workarounds exist, upgrade required.&lt;/p&gt;&lt;p&gt;Source: Cisco Security Advisory &amp;amp; CISA KEV · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-17.html&quot;&gt;Dec 17, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Runlayer raises $90 million for AI agent governance</title>
-      <link>https://archynewsy.com/runlayer-raises-90m-series-b-to-expand-enterprise-ai-agent-governance-platform</link>
-      <guid isPermaLink="true">https://archynewsy.com/runlayer-raises-90m-series-b-to-expand-enterprise-ai-agent-governance-platform</guid>
-      <pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Startups &amp; Funding</category>
-      <description>&lt;p&gt;Runlayer raised $90 million in Series B funding led by ICONIQ on December 10, 2026, bringing total funding to $132 million. The governance platform for enterprise AI agents marks the startup's third capital raise in 12 months.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; AI agent governance is now critical for infrastructure teams managing agentic automation at scale; this validates market need for visibility and control layers as AI agents take production responsibilities.&lt;/p&gt;&lt;p&gt;Source: Archynewsy · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-17.html&quot;&gt;Dec 17, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Palo Alto Networks reshuffles Cortex and product leadership</title>
-      <link>https://www.govconwire.com/articles/palo-alto-networks-taps-gammeri-sood-temsamani-realignment</link>
-      <guid isPermaLink="true">https://www.govconwire.com/articles/palo-alto-networks-taps-gammeri-sood-temsamani-realignment</guid>
-      <pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate>
-      <category>People Moves</category>
-      <description>&lt;p&gt;Palo Alto Networks announced a leadership reshuffle with Simone Gammeri promoted to president of Cortex and Unit 42, Karim Temsamani named president of emerging products, and Jas Sood elevated to chief partnerships officer. The reorganization aligns leadership structure with platform consolidation and AI-driven security strategy.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; The realignment consolidates security operations and threat intelligence into a single customer-facing unit—a structural choice reflecting how security operations and observability platforms are merging at enterprise scale.&lt;/p&gt;&lt;p&gt;Source: GovConWire · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-17.html&quot;&gt;Dec 17, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Fortinet launches FortiAgent workspace for NOC and SOC teams</title>
-      <link>https://www.globenewswire.com/news-release/2026/12/17/3423571/0/en/fortinet-introduces-fortiagent-to-unify-network-and-security-operations-across-the-security-fabric.html</link>
-      <guid isPermaLink="true">https://www.globenewswire.com/news-release/2026/12/17/3423571/0/en/fortinet-introduces-fortiagent-to-unify-network-and-security-operations-across-the-security-fabric.html</guid>
-      <pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Agentic AI &amp; MCP</category>
-      <description>&lt;p&gt;Fortinet introduced FortiAgent, an agentic AI workspace that brings network and security operations center teams together through one workspace for investigations. The workspace lets network and security teams investigate issues, find root causes and carry out approved changes across supported Fortinet products from a single workspace.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; FortiAgent accelerates investigations, simplifies troubleshooting, and executes changes with human approval, converging traditionally separate NOC and SOC agent workflows into one platform for practitioners managing operational complexity.&lt;/p&gt;&lt;p&gt;Source: Fortinet · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-17.html&quot;&gt;Dec 17, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AWS customers move AI agents into production operations</title>
-      <link>https://www.tsnn.com/trade-shows-conferences/aws-re-invent-2026-highlighted-how-the-tech-giant-s-customers-are-using-agentic-ai</link>
-      <guid isPermaLink="true">https://www.tsnn.com/trade-shows-conferences/aws-re-invent-2026-highlighted-how-the-tech-giant-s-customers-are-using-agentic-ai</guid>
-      <pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Agentic AI &amp; MCP</category>
-      <description>&lt;p&gt;AI agents dominated re:Invent for the second consecutive year, but the conversation shifted: where 2025 introduced the concept, 2026 was the year organizations put AI agents to work running real operations. More than 2,200 sessions covered running agents safely and securely, showing real business results, and organizations are deploying AI agents at scale with new emphasis on security and governance.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; AI-assisted operations are moving from demonstration to measurable tooling, and AWS Assurance reaches general availability with AI-powered compliance scanning that extends to AI agents on Amazon Bedrock AgentCore, marking infrastructure-layer support for agentic operations compliance.&lt;/p&gt;&lt;p&gt;Source: The New Stack / AWS Coverage · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-17.html&quot;&gt;Dec 17, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
