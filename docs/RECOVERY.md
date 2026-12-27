@@ -8,7 +8,7 @@ Last reviewed: 2026-09-28.
 
 ## How it works
 
-1. **GitHub Actions** runs the *Daily News Build* workflow (`.github/workflows/daily-build.yml`) every morning at 10:00 UTC (6 AM Toronto in summer, 5 AM in winter; GitHub often starts scheduled runs late). It can also be started by hand from the Actions tab.
+1. **GitHub Actions** runs the *Daily News Build* workflow (`.github/workflows/daily-build.yml`) once a day, soon after 5 AM Toronto time. GitHub often starts scheduled runs hours late, so it tries twice an hour overnight; the `check` job skips a try that's before 5 AM, or if today's edition is already published or a build already failed today. It can also be started by hand from the Actions tab.
 2. The workflow runs `node build.js`, which calls the Anthropic API: `claude-haiku-4-5` with web search finds and writes up stories for each topic, and `claude-opus-5` picks the top stories and writes headlines.
 3. The build writes the site's pages and commits them to `main` as "Daily news update YYYY-MM-DD".
 4. **Netlify** deploys every push to `main` to digitalplumber.ca.

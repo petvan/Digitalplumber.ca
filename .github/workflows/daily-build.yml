@@ -1,15 +1,68 @@
 name: Daily News Build
 
 on:
-  # Run every day at 6 AM Eastern Time (10 AM UTC)
+  # Goal: one build a day, soon after 5 AM Toronto time. GitHub often starts
+  # scheduled runs hours late, so this tries twice an hour overnight. The "check"
+  # job lets the first try after 5 AM build and makes the others stop in seconds.
   schedule:
-    - cron: '0 10 * * *'
+    - cron: '17,47 2-15 * * *'
 
-  # Allow manual trigger from the GitHub Actions tab
+  # Manual trigger from the GitHub Actions tab: always builds, unless
+  # only_if_needed is ticked, which applies the same rules as a scheduled run
   workflow_dispatch:
+    inputs:
+      only_if_needed:
+        description: Skip if today's edition is already published
+        type: boolean
+        default: false
+
+# One run at a time, so two builds can't both create today's email
+concurrency:
+  group: daily-news-build
+  cancel-in-progress: false
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read
+    outputs:
+      build: ${{ steps.decide.outputs.build }}
+    steps:
+      - name: Decide whether to build
+        id: decide
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          ALWAYS: ${{ github.event_name == 'workflow_dispatch' && !inputs.only_if_needed }}
+        run: |
+          decide() { echo "$2"; echo "build=$1" >> "$GITHUB_OUTPUT"; exit 0; }
+          export TZ=America/Toronto
+          today=$(date +%Y-%m-%d)
+
+          [ "$ALWAYS" = "true" ] && decide true "Started by hand: building"
+          [ "$(date +%H)" -lt 5 ] && decide false "Before 5 AM in Toronto: skipping"
+
+          # If either lookup fails, skip; a later try will check again
+          editions=$(gh api "repos/$REPO/contents/archives/index.json?ref=main" -H "Accept: application/vnd.github.raw") \
+            || decide false "Couldn't read the list of editions: skipping"
+          published=$(echo "$editions" | jq --arg d "$today" 'any(.[]; .date == $d)') \
+            || decide false "Couldn't parse the list of editions: skipping"
+          [ "$published" = "true" ] && decide false "The $today edition is already published: skipping"
+
+          # Don't retry a failed build automatically: it costs money, and if only
+          # the push failed, today's email has already been created
+          since=$(date +%Y-%m-%dT00:00:00%:z | sed 's/+/%2B/')
+          failed=$(gh api "repos/$REPO/actions/workflows/daily-build.yml/runs?status=failure&created=%3E%3D$since" --jq .total_count) \
+            || decide false "Couldn't check for failed builds: skipping"
+          [ "$failed" -gt 0 ] && decide false "A build already failed today: skipping, start one by hand"
+
+          decide true "Building the $today edition"
+
   build:
+    needs: check
+    if: needs.check.outputs.build == 'true'
     runs-on: ubuntu-latest
     permissions:
       contents: write   # needed to push index.html back to the repo
@@ -19,6 +72,9 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          # The latest commit on the branch, not the one from when a waiting run was queued
+          ref: ${{ github.ref_name }}
 
       - name: Set up Node.js
         uses: actions/setup-node@v4

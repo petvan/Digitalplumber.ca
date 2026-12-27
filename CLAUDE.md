@@ -16,6 +16,7 @@ Full setup, accounts, DNS and disaster recovery: `docs/RECOVERY.md`.
 ## Working rules
 
 - Always `git pull --rebase origin main` before pushing: the daily bot commits to `main` every day, often more than once.
+- The workflow is scheduled twice an hour overnight because GitHub starts scheduled runs late; its `check` job lets only the first one after 5 AM Toronto time build. Many short skipped runs a day are normal. A failed build isn't retried automatically: check `archives/emails.json` and Buttondown, then start one by hand.
 - Every build (scheduled or manual) calls the Anthropic API and costs money, replaces today's edition with a fresh fetch, and, with `BUTTONDOWN_MODE=send`, sends today's email if it hasn't gone out yet. Check `archives/emails.json` before starting a build by hand.
 - Test changes offline first: `node tools/offline-build.js` builds a throwaway copy with all network calls stubbed. This Mac has no Node; use `ELECTRON_RUN_AS_NODE=1 "/Applications/Visual Studio Code.app/Contents/MacOS/Code" tools/offline-build.js`.
 - Workflow runs on branches other than `main` build fine but fail at the commit step (shallow checkout), so their pages are lost; use them only to read real API output in the logs.
