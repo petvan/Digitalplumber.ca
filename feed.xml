@@ -6,102 +6,62 @@
     <atom:link href="https://digitalplumber.ca/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Daily AI-curated briefing for network engineers, NetDevOps and AIOps practitioners.</description>
     <language>en-ca</language>
-    <lastBuildDate>Sun, 27 Dec 2026 16:49:36 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 17:01:25 GMT</lastBuildDate>
     <item>
-      <title>Zinkworks lists six guardrails for self-healing network automation</title>
-      <link>https://menafn.com/1112152218/Zinkworks-Highlights-Six-Key-Practices-For-Safer-Self-Healing-Network-Automation</link>
-      <guid isPermaLink="true">https://menafn.com/1112152218/Zinkworks-Highlights-Six-Key-Practices-For-Safer-Self-Healing-Network-Automation</guid>
+      <title>NetBox 4.7.8 fixes concurrent API write lock contention</title>
+      <link>https://github.com/netbox-community/netbox/releases/tag/v4.7.8</link>
+      <guid isPermaLink="true">https://github.com/netbox-community/netbox/releases/tag/v4.7.8</guid>
       <pubDate>Sun, 27 Dec 2026 10:00:00 GMT</pubDate>
       <category>Network Automation</category>
-      <description>&lt;p&gt;Zinkworks published six practices for safely deploying self-healing network automation workflows, addressing the operational risk of autonomous remediation at 3am. Key tenets: focus on one failure class at a time, require change approval even for autonomous workflows, include pilot logs, retain manual kill switches, and maintain weeks of proven stable operation before trusting full autonomy.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; NetOps teams automating self-healing workflows need governance frameworks and rollback safeguards; reinforces that autonomous network remediation requires human oversight, structured testing, and change approval integration regardless of AI or ML involvement.&lt;/p&gt;&lt;p&gt;Source: MENAFN/GetNews · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-27.html&quot;&gt;Dec 27, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;NetBox 4.7.8 released Dec 22 with performance improvements addressing concurrent REST API write lock contention and interface counter caching. Includes GraphQL API permission enforcement fixes and cable path display enhancements for channelized interfaces.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Concurrent API write contention fix directly improves bulk import performance and high-frequency refresh cycles for teams querying NetBox constantly as a network source of truth.&lt;/p&gt;&lt;p&gt;Source: GitHub / NetBox Community · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-27.html&quot;&gt;Dec 27, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>RIPE NCC trust anchor error disrupted RPKI validation worldwide</title>
-      <link>https://hitechub.com/bgp-routing-behavior-observed-during-an-rpki-outage/</link>
-      <guid isPermaLink="true">https://hitechub.com/bgp-routing-behavior-observed-during-an-rpki-outage/</guid>
-      <pubDate>Sun, 27 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Routing &amp; Internet</category>
-      <description>&lt;p&gt;Researchers from Cloudflare and the RIPE NCC report that a mistake during renewal of RIPE NCC's RPKI trust-anchor certificate on November 18, 2026 briefly disrupted route validation across many networks, revealing critical dependencies in deployed RPKI infrastructure.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; RPKI trust-anchor incidents directly impact validation at scale; networks enforcing ROV must understand validator fallback behavior and test trust-anchor renewal disruption scenarios before full enforcement.&lt;/p&gt;&lt;p&gt;Source: HitechHub / Cloudflare and RIPE NCC Research · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-27.html&quot;&gt;Dec 27, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Cloudflare sees incident response calls jump 3,000% on AI attacks</title>
-      <link>https://blog.cloudflare.com/lessons-from-the-front-lines-defending-against-ai-powered-cyber-attacks/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/lessons-from-the-front-lines-defending-against-ai-powered-cyber-attacks/</guid>
-      <pubDate>Sun, 27 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Routing &amp; Internet</category>
-      <description>&lt;p&gt;Cloudflare REACT Incident Response Unit reports 3,000% increase in cyberattack response calls since December 1, 2026, driven by autonomous AI tools attacking non-production environments. Incident response calls have jumped dramatically as attackers deploy agentic frameworks against APIs and stolen tokens.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Infrastructure and security teams must extend production-level monitoring and access controls to non-production systems; shadow IT and legacy domains now represent primary attack surface for AI-driven threat actors.&lt;/p&gt;&lt;p&gt;Source: Cloudflare Blog · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-27.html&quot;&gt;Dec 27, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>BoringSSL certificate flaw lets attackers intercept Apple TLS traffic</title>
-      <link>https://boringssl.googlesource.com/boringssl/+/refs/heads/main/docs/advisories/2026-12-21.md</link>
-      <guid isPermaLink="true">https://boringssl.googlesource.com/boringssl/+/refs/heads/main/docs/advisories/2026-12-21.md</guid>
+      <title>Apple BoringSSL flaw allows silent TLS interception</title>
+      <link>https://www.newsbreak.com/news/5090613891461-apple-s-latest-operating-system-updates-patch-a-longstanding-tls-vulnerability</link>
+      <guid isPermaLink="true">https://www.newsbreak.com/news/5090613891461-apple-s-latest-operating-system-updates-patch-a-longstanding-tls-vulnerability</guid>
       <pubDate>Sun, 27 Dec 2026 10:00:00 GMT</pubDate>
       <category>Network Security</category>
-      <description>&lt;p&gt;CVE-2026-114015 in BoringSSL is the single widest bug in the December 21 wave, appearing across all 15 Apple advisories. The certificate validation bug lets an attacker in a privileged network spot (rogue Wi-Fi, compromised proxy, ISP path) intercept network traffic. The vulnerability allows malformed leaf certificates to be silently skipped, letting an attacker use a malformed leaf certificate containing an attacker-controlled public key to intercept TLS.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Network teams managing edge proxies, load balancers, and monitoring infrastructure must validate that client devices patch this flaw; it affects client trust in HTTPS connections across macOS, iOS, iPadOS, watchOS, tvOS, and HomePod.&lt;/p&gt;&lt;p&gt;Source: Apple Security Updates · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-27.html&quot;&gt;Dec 27, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;Apple published security releases on 21 December 2026 to address CVE-2026-114015, a flaw in the boringssl library. The vulnerability is a certificate-validation logic flaw in Apple's BoringSSL bridge where malformed leaf certificates are silently skipped, allowing attackers with privileged network position to achieve seamless TLS interception by prepending a malformed leaf certificate containing an attacker-controlled public key to a valid upstream certificate chain.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; The BoringSSL flaw appears across all 15 Apple advisories, from iPhone XR and iPad 6th generation up through Vision Pro, Apple Watch, HomePod, and macOS Sonoma, requiring immediate patching on all affected devices. Network teams must audit client certificate chains and monitor for untrusted CA acceptance on company devices.&lt;/p&gt;&lt;p&gt;Source: The Hacker News / Deltabridge AI · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-27.html&quot;&gt;Dec 27, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Palo Alto Networks buys Terra Security for $550 million</title>
-      <link>https://riorundown.substack.com/p/ai-news-dec-24-2026-ai-security-and</link>
-      <guid isPermaLink="true">https://riorundown.substack.com/p/ai-news-dec-24-2026-ai-security-and</guid>
+      <title>Factory buys browser-automation startup Composite for desktop coding agents</title>
+      <link>https://thenextweb.com/news/factory-acquires-composite-browser-agent-droids</link>
+      <guid isPermaLink="true">https://thenextweb.com/news/factory-acquires-composite-browser-agent-droids</guid>
       <pubDate>Sun, 27 Dec 2026 10:00:00 GMT</pubDate>
       <category>Startups &amp; Funding</category>
-      <description>&lt;p&gt;Palo Alto Networks confirmed its agreement to acquire Israeli AI cybersecurity startup Terra Security for approximately $550 million. Terra, founded in 2024, deploys AI agents that continuously simulate cyberattacks against web applications, APIs, cloud infrastructure and identity systems. Terra raised $38 million total, including a $30 million Series A led by Felicis in September 2025.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Major security vendor acquisition validates AI agents as critical for infrastructure attack simulation and vulnerability discovery; signaling enterprise security operations are shifting toward agentic autonomous testing.&lt;/p&gt;&lt;p&gt;Source: Rio Rundown · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-27.html&quot;&gt;Dec 27, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;Factory, which builds AI coding agents for enterprises, acquired Composite, a browser-automation startup founded in 2025. Co-founder Charlie Deane and his team will help Factory's Droids work across desktop environments and browsers to reproduce bugs and interact with legacy tools.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Composite's browser-automation capability enables AI agents to interact with API-less legacy systems, addressing a critical gap where 70% of enterprise security and infrastructure tools lack programmatic interfaces, forcing agents to operate via visual automation.&lt;/p&gt;&lt;p&gt;Source: The Next Web · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-27.html&quot;&gt;Dec 27, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Komodor launches agentic operations platform with 50 SRE agents</title>
-      <link>https://cloudnativenow.com/features/best-of-2026-komodor-extends-ai-sre-reach-for-kubernetes-to-ai-agents/</link>
-      <guid isPermaLink="true">https://cloudnativenow.com/features/best-of-2026-komodor-extends-ai-sre-reach-for-kubernetes-to-ai-agents/</guid>
-      <pubDate>Sun, 27 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Agentic AI &amp; MCP</category>
-      <description>&lt;p&gt;Komodor has launched its Agentic Operations Platform, enabling site reliability engineers (SREs) to deploy and manage agentic AI workflows on Kubernetes using familiar DevOps processes. The platform includes 50+ prebuilt SRE, cost and software operations agents with scoped credentials, human approval gates and token budgets.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; The platform provides out-of-the-box specialist agents, customizable guardrails, and shadow-testing capabilities to help teams safely orchestrate AI agents at scale; enables SREs to become managers of agentic engineering workflows with governance built in.&lt;/p&gt;&lt;p&gt;Source: Cloud Native Now · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-27.html&quot;&gt;Dec 27, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>MCP registry passes 104,000 servers after fivefold growth</title>
-      <link>https://scalix.world/blog/state-of-mcp-ecosystem-yearend-2026</link>
-      <guid isPermaLink="true">https://scalix.world/blog/state-of-mcp-ecosystem-yearend-2026</guid>
-      <pubDate>Sun, 27 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Agentic AI &amp; MCP</category>
-      <description>&lt;p&gt;Between 28 July and 24 December 2026, the official MCP registry grew 5.53x from 18,843 unique servers to 104,119 unique servers across 391,059 version rows and 64,137 namespaces, with 72.3% remote and 98.5% Streamable HTTP. Monthly arrivals jumped 99.4x year over year, from 259 new servers in December 2025 to 25,753 in the first 24 days of December 2026.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Remote-only servers now make up 66.0% of the registry and Streamable HTTP accounts for 98.5% of declared remote endpoints; MCP stateless architecture enables ordinary Kubernetes and serverless infrastructure patterns, making MCP the operational standard for agent-infrastructure communication.&lt;/p&gt;&lt;p&gt;Source: Scalix · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-27.html&quot;&gt;Dec 27, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>InfoQ finds AI gateways and harness engineering leading architecture</title>
-      <link>https://www.infoq.com/articles/architecture-trends-2026/</link>
-      <guid isPermaLink="true">https://www.infoq.com/articles/architecture-trends-2026/</guid>
-      <pubDate>Sun, 27 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Agentic AI &amp; MCP</category>
-      <description>&lt;p&gt;InfoQ's 2026 Architecture and Design Trends Report finds AI dominating the Innovators and Early Adopters categories, with key topics including AI gateways, harness engineering, continuous AI evaluation, AI software factories, and agent interoperability protocols (MCP, A2A). Agentic AI requires increasingly complex logic around LLMs, with relatively simple RAG solutions evolving into Context Engineering and, more recently, Harness Engineering.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; AI gateways intercept and manage AI-agent-initiated traffic in real time; harness engineering is the set of capabilities enabling an agent; as organizations move from standalone AI assistants toward multi-agent systems, interoperability protocols (MCP, A2A) become core architectural concerns.&lt;/p&gt;&lt;p&gt;Source: InfoQ · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-27.html&quot;&gt;Dec 27, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>GSMA and AT&amp;T release four open telecom AI models</title>
-      <link>https://telecomlead.com/news/telecom-news-gsma-att-amdocs-nvidia-ai-technology-deutsche-telekom-openai-elevenlabs-mavenir-129206</link>
-      <guid isPermaLink="true">https://telecomlead.com/news/telecom-news-gsma-att-amdocs-nvidia-ai-technology-deutsche-telekom-openai-elevenlabs-mavenir-129206</guid>
+      <title>Samsung runs AI vRAN natively on Intel Xeon 6</title>
+      <link>https://www.nextgcomm.com/samsung-intel-ai-vran-cpu-ai-ran-analysis/</link>
+      <guid isPermaLink="true">https://www.nextgcomm.com/samsung-intel-ai-vran-cpu-ai-ran-analysis/</guid>
       <pubDate>Sun, 27 Dec 2026 10:00:00 GMT</pubDate>
       <category>Telco &amp; Cable AI</category>
-      <description>&lt;p&gt;GSMA released four telecom-specific AI models developed by AT&amp;amp;T under Open Telco AI 2.5, trained on 3+ trillion tokens. Models support network fault diagnosis, standards interpretation, and network operations automation.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Open-source telecom AI models directly address RAN fault detection and network operations automation—reducing mean-time-to-detect and mean-time-to-repair for operators at scale.&lt;/p&gt;&lt;p&gt;Source: TelecomLead · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-27.html&quot;&gt;Dec 27, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;On December 22, 2026, Intel and Samsung announced that Samsung's commercial-ready AI-powered vRAN runs natively on Intel Xeon 6 SoC processors, removing the need for standalone AI cards in RAN servers. Commercial maturity includes live Verizon Xeon 6 vRAN sites and completed AI-RAN field trials, with KDDI nationwide 2027 rollout announced.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; CPU-native AI-RAN eliminates a major infrastructure bottleneck—discrete accelerator cards—allowing operators to scale AI scheduling and link adaptation using existing server architectures, reducing capital and operational complexity.&lt;/p&gt;&lt;p&gt;Source: NextG Communications · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-27.html&quot;&gt;Dec 27, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Microsoft shows 16 coding agents beat one at same cost</title>
-      <link>https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/</link>
-      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/</guid>
+      <title>New framework routes TSN traffic without global clock sync</title>
+      <link>https://arxiv.org/abs/2612.38120</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.38120</guid>
+      <pubDate>Sun, 27 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Research, Standards &amp; Industry</category>
+      <description>&lt;p&gt;Paper presents ATS routing and scheduling framework integrating Deadline-Decomposition-Aware Route Selection (DDARS), priority assignment (HAPA-ATS), and end-to-end repair mechanisms for Time-Sensitive Networking without global time synchronization.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Addresses deterministic communication trade-offs in industrial TSN deployments; directly applicable to critical infrastructure and factory automation where operators need bounded latency without synchronized clocks.&lt;/p&gt;&lt;p&gt;Source: arXiv · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-27.html&quot;&gt;Dec 27, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Continuous routing repair fixes only violating flows in SDN</title>
+      <link>https://arxiv.org/abs/2612.37291</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.37291</guid>
+      <pubDate>Sun, 27 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Research, Standards &amp; Industry</category>
+      <description>&lt;p&gt;Proposes Continuous Routing Repair, a declarative methodology using continuous reasoning to preserve valid routes and incrementally repair only flows violating bandwidth or latency constraints in dynamic SDN environments.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Enables operators to manage routing in dynamic networks while minimizing unnecessary reconfigurations—critical for reducing churn and maintaining stability during infrastructure changes.&lt;/p&gt;&lt;p&gt;Source: arXiv · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-27.html&quot;&gt;Dec 27, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Anthropic ships Opus 5.6 as OpenAI previews GPT-Ada</title>
+      <link>https://dev.to/felipe0liveira/claudes-flagship-refresh-openais-invite-only-superintelligence-preview-and-an-54bd</link>
+      <guid isPermaLink="true">https://dev.to/felipe0liveira/claudes-flagship-refresh-openais-invite-only-superintelligence-preview-and-an-54bd</guid>
       <pubDate>Sun, 27 Dec 2026 10:00:00 GMT</pubDate>
       <category>AI Model Providers</category>
-      <description>&lt;p&gt;Microsoft Research released Agensh 1.5, an open-source multi-agent harness with no lead agent where 16 Claude agents reached 75.7% on 5 hard ProgramBench tasks at the same cost as a single agent.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Multi-agent swarms outperform single-agent scaling for coding tasks; relevant for teams deploying AI agents for infrastructure automation and code generation workflows.&lt;/p&gt;&lt;p&gt;Source: MarkTechPost · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-27.html&quot;&gt;Dec 27, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI startups raised $701.5 million across eight rounds last week</title>
-      <link>https://aifundingtracker.com/ai-funding-news-december-20-27-2026/</link>
-      <guid isPermaLink="true">https://aifundingtracker.com/ai-funding-news-december-20-27-2026/</guid>
-      <pubDate>Sun, 27 Dec 2026 10:00:00 GMT</pubDate>
-      <category>AI Industry &amp; Policy</category>
-      <description>&lt;p&gt;AI startups raised about $701.5 million across eight rounds of $20 million or more between December 20 and December 27, 2026. SK Hynix's board approved a $10 billion commitment to an external AI and semiconductor fund in December, with quarterly cash contributions planned throughout 2027.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Major chipmaker and AI infrastructure capital commitments signal enterprise resource allocation priorities for 2027; track funding concentration patterns and strategic focus areas.&lt;/p&gt;&lt;p&gt;Source: AI Funding Tracker · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-27.html&quot;&gt;Dec 27, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>China threatens retaliation over pending US chip control law</title>
-      <link>https://enterpriseaiweekly.substack.com/p/enterprise-ai-daily-saturday-26-december</link>
-      <guid isPermaLink="true">https://enterpriseaiweekly.substack.com/p/enterprise-ai-daily-saturday-26-december</guid>
-      <pubDate>Sun, 27 Dec 2026 10:00:00 GMT</pubDate>
-      <category>AI Industry &amp; Policy</category>
-      <description>&lt;p&gt;China threatened retaliation over Washington's pending chip-control law, South Korea disclosed a major customs breach via AI-driven cyberattacks, and three Chinese labs opened new model weights to the public.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Geopolitical chip export restrictions and AI-driven attack sophistication create immediate supply-chain and security governance priorities for enterprises with cross-border infrastructure.&lt;/p&gt;&lt;p&gt;Source: Enterprise AI Weekly · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-27.html&quot;&gt;Dec 27, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;Claude Opus/Sonnet 5.6 shipped on December 21, OpenAI previewed GPT-Ada and a cyber-offense model, and tiny speculative drafters speed up local LLMs, covering releases disclosed between December 19–26 across Anthropic, OpenAI, Google DeepMind, Meta AI, Mistral, Hugging Face.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Claude Opus 5.6 and Sonnet 5.6 launched December 21; OpenAI Voyager with GPT-Ada previewed December 21; GPT-6.2 Cyber released December 21; and Google DeepMind's Gemini Helium (shipped December 18) uses 40% fewer output tokens than its predecessor—your model routing and cost assumptions likely changed this week.&lt;/p&gt;&lt;p&gt;Source: DEV Community · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-27.html&quot;&gt;Dec 27, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Dynatrace bets on Arize to monitor AI model correctness</title>
