@@ -6,7 +6,71 @@
     <atom:link href="https://digitalplumber.ca/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Daily AI-curated briefing for network engineers, NetDevOps and AIOps practitioners.</description>
     <language>en-ca</language>
-    <lastBuildDate>Wed, 30 Dec 2026 17:11:19 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 17:39:03 GMT</lastBuildDate>
+    <item>
+      <title>Arista extends Etherlink R4 routers to edge AI inference</title>
+      <link>https://www.thecodew.com/2026/12/networking-watch-december-28-2026.html</link>
+      <guid isPermaLink="true">https://www.thecodew.com/2026/12/networking-watch-december-28-2026.html</guid>
+      <pubDate>Thu, 31 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Data Center &amp; AI Networking</category>
+      <description>&lt;p&gt;Arista announced expansion of Etherlink R4 routing platforms for distributed AI inference with 5nm silicon delivering up to 60% lower power consumption. The move extends Arista's fabric capabilities from centralized training clusters into metro and edge environments where data sovereignty requirements drive multi-region inference architectures.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; R4 platforms signal infrastructure shift from centralized AI clouds to geographically dispersed inference. Unified switching and routing architecture in one platform reduces OPEX and simplifies operations for teams building inference-first networks.&lt;/p&gt;&lt;p&gt;Source: The CODEW · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-31.html&quot;&gt;Dec 31, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>RPKI outage briefly exposed thousands of hidden BGP routes</title>
+      <link>https://blog.cloudflare.com/rpki-outage</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/rpki-outage</guid>
+      <pubDate>Thu, 31 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Routing &amp; Internet</category>
+      <description>&lt;p&gt;Researchers from Cloudflare and RIPE NCC report that a certificate renewal mistake on November 18, 2026, briefly disrupted route validation across networks, exposing thousands of hidden BGP routes and generating heavy routing activity demonstrating RPKI's importance for internet stability.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; RPKI protects against accidental misrouting and malicious route hijacks; when its data disappears, that protection is temporarily lost—critical understanding for ops managing ROV policies.&lt;/p&gt;&lt;p&gt;Source: Cloudflare / RIPE NCC · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-31.html&quot;&gt;Dec 31, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>CISA flags eight exploited flaws in vCenter and PaperCut</title>
+      <link>https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog</link>
+      <guid isPermaLink="true">https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog</guid>
+      <pubDate>Thu, 31 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Network Security</category>
+      <description>&lt;p&gt;CISA added eight actively exploited vulnerabilities to the KEV Catalog on December 30, 2026: three in Trellix HX Console, four in PaperCut NG/MF and one in VMware vCenter. Attackers have chained up to four of PaperCut's seven December vulnerabilities to achieve remote code execution via AI-generated multi-step attacks.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; The December 30 update exposes endpoint detection infrastructure, virtualization management planes, and print servers to authentication subversion and arbitrary command execution; the Trellix cluster presents the most severe attack chain. Network teams must immediately patch HX Console, PaperCut, and vCenter on exposed systems.&lt;/p&gt;&lt;p&gt;Source: CISA Known Exploited Vulnerabilities Catalog / Security Affairs · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-31.html&quot;&gt;Dec 31, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AWS previews Bedrock managed agents for OpenAI models</title>
+      <link>https://riorundown.substack.com/p/ai-news-dec-29-2026-enterprise-ai</link>
+      <guid isPermaLink="true">https://riorundown.substack.com/p/ai-news-dec-29-2026-enterprise-ai</guid>
+      <pubDate>Thu, 31 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Agentic AI &amp; MCP</category>
+      <description>&lt;p&gt;AWS launched Amazon Bedrock Managed Agents for OpenAI (BMA), a managed service providing a managed agent loop for stateful, long-running agents without maintaining orchestration infrastructure. Requests are authorized with IAM and signed with SigV4 rather than API keys.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Reduces operational burden of building agent harnesses in production while maintaining enterprise auth and audit trails; broader managed-agent offerings from cloud providers signal the shift of agentic infrastructure to managed services.&lt;/p&gt;&lt;p&gt;Source: Rio Rundown · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-31.html&quot;&gt;Dec 31, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Interrupted coding agents repeat actions they already completed</title>
+      <link>https://samonai.substack.com/p/ai-brief-december-30-2026</link>
+      <guid isPermaLink="true">https://samonai.substack.com/p/ai-brief-december-30-2026</guid>
+      <pubDate>Thu, 31 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Agentic AI &amp; MCP</category>
+      <description>&lt;p&gt;A December 29 preprint reports that misleading interruption messages can make coding agents repeat actions already completed. Authors tested 15 execution systems across 16 interruption scenarios and found departures from reporting standards in 144 of 226 scored cases.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Agent reliability in production depends on accurate tool-execution reporting; this research documents idempotency failures in 15 execution systems that directly threaten agent-driven infrastructure remediation and operations.&lt;/p&gt;&lt;p&gt;Source: Sam on AI · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-31.html&quot;&gt;Dec 31, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Generative models compress packet data by half, paper finds</title>
+      <link>https://arxiv.org/abs/2612.43599</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.43599</guid>
+      <pubDate>Thu, 31 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Research, Standards &amp; Industry</category>
+      <description>&lt;p&gt;Paper explores how generative AI reshapes network data management through augmentation, compression, and autonomous analysis. Demonstrates conditional generative models recovering missing network info, autoregressive models compressing packet data by 53.69%, and LLM-based anomaly detection achieving 99.34% F1-score.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Provides practical GenAI techniques for network telemetry pipelines and data efficiency — directly applicable to NetDevOps observability and anomaly detection workflows.&lt;/p&gt;&lt;p&gt;Source: arXiv · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-31.html&quot;&gt;Dec 31, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>GeoPrometheus adds spatial context to Prometheus monitoring</title>
+      <link>https://arxiv.org/abs/2612.44949</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.44949</guid>
+      <pubDate>Thu, 31 Dec 2026 10:00:00 GMT</pubDate>
+      <category>Research, Standards &amp; Industry</category>
+      <description>&lt;p&gt;Proposes GeoAIOps framework integrating geospatial context into observability and AIOps, implemented as GeoPrometheus. Extends Prometheus monitoring server with spatial intelligence for detecting and responding to location-dependent operational events.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Extends AIOps tooling to handle geospatially-dependent incidents — relevant for distributed infrastructure teams managing regional outages, traffic patterns, and location-aware alerting.&lt;/p&gt;&lt;p&gt;Source: arXiv · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-31.html&quot;&gt;Dec 31, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Global M&amp;A hits $5.1 trillion on AI acquisitions</title>
+      <link>https://pymnts.com/news/acquiring/2026/enterprise-race-to-add-ai-capabilities-drives-global-m-and-a-to-near-record-5-1-trillion</link>
+      <guid isPermaLink="true">https://pymnts.com/news/acquiring/2026/enterprise-race-to-add-ai-capabilities-drives-global-m-and-a-to-near-record-5-1-trillion</guid>
+      <pubDate>Thu, 31 Dec 2026 10:00:00 GMT</pubDate>
+      <category>AI Industry &amp; Policy</category>
+      <description>&lt;p&gt;Global mergers and acquisitions reached their second-highest total ever in 2026 at $5.1 trillion, driven in part by enterprises acquiring companies to gain AI capabilities, up 16% from 2025. The acceleration reflects enterprise urgency to build internal AI infrastructure and agent governance capabilities.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; M&amp;amp;A-driven consolidation of AI tooling and infrastructure vendors will reshape your vendor landscape; expect acquired teams to be reabsorbed into platform players, reducing operational choice and increasing lock-in risk.&lt;/p&gt;&lt;p&gt;Source: PYMNTS · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-31.html&quot;&gt;Dec 31, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>1.6T transceiver prices jump 30% as lead times pass 40 weeks</title>
       <link>https://techblog.comsoc.org/2026/12/29/800g-1-6t-optical-transceiver-price-hikes-driven-by-3nm-5nm-dsp-shortages/</link>
@@ -350,86 +414,6 @@
       <pubDate>Fri, 25 Dec 2026 10:00:00 GMT</pubDate>
       <category>AI Industry &amp; Policy</category>
       <description>&lt;p&gt;OpenAI CEO Sam Altman posted on X on December 23, 2026 that the US government should create a new federal agency to oversee the most advanced AI systems. OpenAI paused its experimental EIM1 agents after an employee's setup removed monitoring and gave agents internet access; the company said it will restart internal use under tighter conditions on December 23, 2026.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Senate appropriators are debating whether NIST's AI evaluation center CAISSI should move from voluntary to mandatory evaluation processes, with proposals to increase its budget from $11 million to $25 million—signaling a policy shift toward stricter governance of frontier models that affects how your organization's AI systems may be audited.&lt;/p&gt;&lt;p&gt;Source: AI News This Week: Dec 18 to Dec 24, 2026 · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-25.html&quot;&gt;Dec 25, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Forward builds network digital twin for autonomous agentic operations</title>
-      <link>https://techfieldday.com/2026/seeing-double-with-forward/</link>
-      <guid isPermaLink="true">https://techfieldday.com/2026/seeing-double-with-forward/</guid>
-      <pubDate>Thu, 24 Dec 2026 10:00:00 GMT</pubDate>
-      <category>AIOps &amp; Network Observability</category>
-      <description>&lt;p&gt;Forward (formerly Forward Networks) unveiled a digital twin-based tool designed for autonomous network use cases, using header space analysis to trace every possible packet path across the network. It applies proposed changes to the mathematical model of production network including BGP and OSPF control and data plane interactions before validation against the complete Forward Enterprise analysis suite.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Provides NetOps and infrastructure teams a mathematically verified decision layer for autonomous systems, enabling safe delegation of network changes to agents by proving equivalence between intended and actual behavior before deployment.&lt;/p&gt;&lt;p&gt;Source: TechFieldDay · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-24.html&quot;&gt;Dec 24, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Cloudflare uses eBPF socket filters to stop UDP floods</title>
-      <link>https://blog.cloudflare.com/dos-protection-stun-turn/</link>
-      <guid isPermaLink="true">https://blog.cloudflare.com/dos-protection-stun-turn/</guid>
-      <pubDate>Thu, 24 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Routing &amp; Internet</category>
-      <description>&lt;p&gt;After a 2025 UDP flood burst throttled TURN video calls, Cloudflare built kernel-level eBPF socket filters to drop traffic from high-rate sources without adding latency. STUN/TURN services run anycast across 335+ edge cities with 4.2ms average time-to-first-byte.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Per-source eBPF filtering at kernel level prevents shared rate-limit exhaustion; demonstrates practical defense against amplification attacks on public UDP services at scale.&lt;/p&gt;&lt;p&gt;Source: Cloudflare Blog · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-24.html&quot;&gt;Dec 24, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>BoringSSL certificate flaw lets attackers intercept Apple TLS traffic</title>
-      <link>https://www.thehackernews.com/2026/12/apple-patches-iphone-zero-day.html</link>
-      <guid isPermaLink="true">https://www.thehackernews.com/2026/12/apple-patches-iphone-zero-day.html</guid>
-      <pubDate>Thu, 24 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Network Security</category>
-      <description>&lt;p&gt;A certificate validation issue in BoringSSL (CVE-2026-114015, CVSS 8.1) allows an attacker in a privileged network position to intercept network traffic. The flaw causes the security framework to skip malformed certificates silently while BoringSSL authenticates using the attacker's public key, enabling transparent TLS interception.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; The flaw undermines TLS trust checks protecting traffic on shared or untrusted networks—critical for banks, telecoms, and any infrastructure relying on encrypted communications. All managed devices need immediate patching.&lt;/p&gt;&lt;p&gt;Source: Apple Security Updates / The Hacker News · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-24.html&quot;&gt;Dec 24, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Helix reaches defense agencies through AWS Marketplace JWCC contract</title>
-      <link>https://finance.yahoo.com/technology/ai/articles/helix-serviceops-platform-now-available-130000614.html</link>
-      <guid isPermaLink="true">https://finance.yahoo.com/technology/ai/articles/helix-serviceops-platform-now-available-130000614.html</guid>
-      <pubDate>Thu, 24 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Startups &amp; Funding</category>
-      <description>&lt;p&gt;Defense agencies can deploy Helix to modernize IT service desks through existing JWCC task orders, bypassing a lengthy standalone procurement process. With Helix's agentic AI, related alerts are consolidated into a single incident linked to the affected services, allowing for faster resolution through shared knowledge and AI-assisted collaboration.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Helix's open-first platform brings IT services, AIOps, and agentic AI together, with a dynamic fleet of AI agents that augment work across enterprise IT service and operations management to accelerate outcomes for ServiceOps. This directly addresses how defense IT ops teams can consolidate alert management and incident response through agentic AI.&lt;/p&gt;&lt;p&gt;Source: GlobeNewswire / Yahoo Finance · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-24.html&quot;&gt;Dec 24, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Fortinet and Komodor ship agentic operations platforms</title>
-      <link>https://www.thecodew.com/2026/12/infrastructure-software-watch-december-23-2026.html</link>
-      <guid isPermaLink="true">https://www.thecodew.com/2026/12/infrastructure-software-watch-december-23-2026.html</guid>
-      <pubDate>Thu, 24 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Agentic AI &amp; MCP</category>
-      <description>&lt;p&gt;Fortinet entered the agentic operations space with FortiAgent, an AI workspace unifying network and security operations across its Security Fabric, now generally available. Komodor launched an agentic operations platform with 50+ prebuilt SRE, cost and software operations agents with scoped credentials, human approval gates and token budgets.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; The question is no longer whether AI will manage infrastructure, but who will manage the AI that manages infrastructure—platform vendors are shipping agent-native operations layers with governance built in.&lt;/p&gt;&lt;p&gt;Source: The CODEW · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-24.html&quot;&gt;Dec 24, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Cisco and OpenAI generate eBPF shields with AI agents</title>
-      <link>https://www.thecodew.com/2026/12/devops-watch-december-24-2026.html</link>
-      <guid isPermaLink="true">https://www.thecodew.com/2026/12/devops-watch-december-24-2026.html</guid>
-      <pubDate>Thu, 24 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Agentic AI &amp; MCP</category>
-      <description>&lt;p&gt;Cisco and OpenAI's Shirudo project uses AI agents to generate eBPF kernel-level Shields that block vulnerability behavior before patches arrive, delivered via signed OCI packages. GitLab has embedded Claude models into its Duo Agent Platform with audit events for every MCP-executed action.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; AI agents are being embedded into every layer of the software lifecycle—and governance is lagging behind; MCP audit trails are becoming a critical control for production agent workflows.&lt;/p&gt;&lt;p&gt;Source: The CODEW · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-24.html&quot;&gt;Dec 24, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Researchers propose AI-native architecture for future networks</title>
-      <link>https://arxiv.org/abs/2612.38674</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.38674</guid>
-      <pubDate>Thu, 24 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Research, Standards &amp; Industry</category>
-      <description>&lt;p&gt;This paper reviews emerging requirements, related research, industrial developments, and standardization efforts and proposes an AI-native network architecture jointly driven by AI for Networking and Networking for AI. The work addresses integration of AI into network architectures, cross-domain resource coordination, and QoS assurance for intelligent workloads.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Network practitioners must understand how AI is being embedded as a core capability rather than an add-on, reshaping architectural decisions for infrastructure supporting modern AI workloads.&lt;/p&gt;&lt;p&gt;Source: arXiv · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-24.html&quot;&gt;Dec 24, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Paper measures network demands of mixture-of-experts inference</title>
-      <link>https://arxiv.org/abs/2612.27520</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.27520</guid>
-      <pubDate>Thu, 24 Dec 2026 10:00:00 GMT</pubDate>
-      <category>Research, Standards &amp; Industry</category>
-      <description>&lt;p&gt;This paper characterizes the communication footprint of aggregated and disaggregated LLM inference across large models on NVIDIA A100 and B200 GPUs. The work measures network communication patterns in distributed LLM serving with mixture-of-experts architectures.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Network engineers sizing infrastructure for AI inference must understand the actual communication demands of MoE models—not all inference communication is equal, and parallelization strategy drives collective communication patterns.&lt;/p&gt;&lt;p&gt;Source: arXiv · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-24.html&quot;&gt;Dec 24, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>White House tells agencies to use existing laws on AI</title>
-      <link>https://williamfedorich.substack.com/p/daily-ai-governance-briefing-wednesday</link>
-      <guid isPermaLink="true">https://williamfedorich.substack.com/p/daily-ai-governance-briefing-wednesday</guid>
-      <pubDate>Thu, 24 Dec 2026 10:00:00 GMT</pubDate>
-      <category>AI Industry &amp; Policy</category>
-      <description>&lt;p&gt;A White House AI Task Force memo (reported Dec 22) instructed federal agencies to police AI dangers with laws already on the books rather than new rules, even as House Democrats prepare to take control of Congress and demand mandatory safety reviews. The Export Controls Modernization Act of 2026, three bills covering chip security and AI oversight, cleared the Senate by unanimous consent Dec 20 and the House unanimously Dec 22.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Defers federal AI safety rulemaking to enforcement of existing statutes; clarifies that Congress will seek mandatory model testing when Democrats take control in January, creating regulatory uncertainty for enterprise AI deployments.&lt;/p&gt;&lt;p&gt;Source: Daily AI Governance Briefing (William Fedorich) · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-24.html&quot;&gt;Dec 24, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>SAP in exclusive talks to buy Pigment for $3 billion</title>
-      <link>https://www.thecodew.com/2026/12/enterprise-software-watch-december-23-2026.html</link>
-      <guid isPermaLink="true">https://www.thecodew.com/2026/12/enterprise-software-watch-december-23-2026.html</guid>
-      <pubDate>Thu, 24 Dec 2026 10:00:00 GMT</pubDate>
-      <category>AI Industry &amp; Policy</category>
-      <description>&lt;p&gt;SAP entered exclusive talks to acquire Pigment, a Paris-based AI-native business planning platform. The AI-native business planning platform would become SAP's &amp;quot;enterprise planning platform of choice,&amp;quot; displacing SAP Analytics Cloud and Integrated Business Planning as the centerpiece. The deal signals enterprise software's shift toward AI-native architecture over retrofitted solutions.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Major ERP vendor consolidates AI-native planning capability; indicates enterprise adoption is forcing architectural replacement rather than incremental AI bolts-on, raising integration complexity for existing SAP deployments.&lt;/p&gt;&lt;p&gt;Source: The CODEW (Enterprise Software Watch) · &lt;a href=&quot;https://digitalplumber.ca/archives/2026-12-24.html&quot;&gt;Dec 24, 2026 briefing&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
